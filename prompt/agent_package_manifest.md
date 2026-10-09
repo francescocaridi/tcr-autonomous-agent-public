@@ -98,10 +98,3 @@ The agent-facing package must not contain:
 Researcher-only evaluation material is maintained outside the OpenCode
 experiment workspace.
 
-## Data-access status
-
-The experiment protocols and workspace structure may be prepared locally.
-
-Real DTU project data must not be copied into the local agent-facing input
-directories until an RDM-compliant method of access or transfer has been
-established.
