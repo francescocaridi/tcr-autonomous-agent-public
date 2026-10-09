@@ -1,1 +1,17 @@
+# Research data and generated outputs
+data/
+work/
+results/
+evaluation/
+researcher_only/
 
+# Credentials and local configuration
+.env
+.env.*
+*.key
+*.pem
+
+# Temporary files
+__pycache__/
+*.pyc
+.DS_Store
