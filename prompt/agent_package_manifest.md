@@ -23,6 +23,23 @@ This file defines the agent's persistent scientific behavior, including:
 
 It does not define the scientific task of a specific experimental run.
 
+## Biological background
+
+File:
+
+`background/biological_background_v1.md`
+
+This document provides the biological and immunological context
+originally supplied during the manual-agent pilot.
+
+It is authorized for both Experiment 0.1 and Experiment 0.2.
+
+The agent must read the document in full before planning or
+executing scientific analyses.
+
+The document provides domain knowledge without prescribing
+specific computational methods or revealing previous results.
+
 ## Experiment-specific protocols
 
 Controlled reproduction:
@@ -98,3 +115,39 @@ The agent-facing package must not contain:
 Researcher-only evaluation material is maintained outside the OpenCode
 experiment workspace.
 
+## Data-access status
+
+AIRR-ML-25 `train_dataset_1` is a publicly available
+Kaggle dataset.
+
+### Experiment 0.1
+
+The input files have been transferred to the local
+OpenCode workspace:
+
+`data/experiment_0_1_input/`
+
+The directory is intended to contain:
+- 100 compressed TCR repertoire files (`.tsv.gz`);
+- `metadata.csv.gz`;
+- 50 positive and 50 negative repertoires.
+
+The original subset was verified on the DTU server.
+A SHA-256 manifest is available for checking transfer
+integrity. Local hash comparison remains pending.
+
+### Experiment 0.2
+
+The input directory `data/experiment_0_2_input/`
+has not yet been populated.
+
+### Data governance
+
+Input data must remain read-only and excluded from Git.
+
+Only explicitly authorized data may be used.
+
+Compliance with applicable DTU research data management
+requirements and authorization for remote LLM processing
+must be confirmed before executing experiments with
+the remote model.

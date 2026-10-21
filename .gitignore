@@ -1,17 +1,29 @@
-# Research data and generated outputs
-data/
-work/
-results/
-evaluation/
+# Research data and experiment outputs
+**/data/
+**/work/
+**/results/
+**/staging/
+
+# Researcher-only documentation
 researcher_only/
 
-# Credentials and local configuration
+# Data files
+*.tsv
+*.tsv.gz
+*.csv
+*.csv.gz
+*.parquet
+
+# Credentials and secrets
 .env
 .env.*
-*.key
 *.pem
+*.key
 
-# Temporary files
+# Python and Jupyter
 __pycache__/
 *.pyc
-.DS_Store
+.ipynb_checkpoints/
+
+# Logs
+*.log

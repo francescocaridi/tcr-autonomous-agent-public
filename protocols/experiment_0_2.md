@@ -37,6 +37,9 @@ Do not assume that a detectable association exists.
 You may use:
 
 - your `tcr-scientist` scientific instructions;
+- `background/biological_background_v1.md`, which must be
+  read in full before formulating the first scientific hypothesis
+  or executing any scientific analysis.
 - this experiment protocol;
 - the authorized files under `data/experiment_0_2_input/`;
 - code, logs and results that you create during this Experiment 0.2 run;

@@ -38,6 +38,8 @@ scientific exploration is outside the scope of Experiment 0.1.
 You may use:
 
 - your existing scientific-agent instructions;
+- `background/biological_background_v1.md`, which must be
+  read in full before planning or executing the analysis;
 - this experiment protocol;
 - the files supplied under `data/experiment_0_1_input/`;
 - files that you create yourself during this experiment.

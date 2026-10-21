@@ -11,6 +11,16 @@ Protocol:
 Run date:
 Random seed:
 Human operator:
+Run ID:
+Workspace path:
+Input dataset manifest:
+Agent configuration SHA-256:
+Protocol SHA-256:
+Runner SHA-256:
+Docker image and digest:
+Git commit:
+OpenCode session ID:
+Raw session transcript path:
 
 ---
 

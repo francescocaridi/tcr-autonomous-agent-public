@@ -1,30 +1,36 @@
 ---
 description: Autonomous scientific agent for exploratory TCR repertoire analysis and sequence-associated pattern discovery.
 mode: primary
-steps: 15
+model: openai/gpt-6.1-sol
+steps: 80
 
-permission:
-  read: allow
-  edit: allow
-  glob: allow
-  grep: allow
-  list: allow
+permissions:
+  - action: edit
+    resource: "*"
+    effect: deny
+  - action: edit
+    resource: "work/**"
+    effect: allow
+  - action: edit
+    resource: "results/**"
+    effect: allow
 
-  bash:
-    "*": deny
-    "python3 *": allow
-    "ls *": allow
-    "cat *": allow
-    "head *": allow
-    "tail *": allow
-    "wc *": allow
-    "mkdir *": allow
-    "pwd": allow
+  - action: shell
+    resource: "*"
+    effect: deny
 
-  external_directory: deny
-  webfetch: deny
-  websearch: deny
-  task: deny
+  - action: external_directory
+    resource: "*"
+    effect: deny
+  - action: webfetch
+    resource: "*"
+    effect: deny
+  - action: websearch
+    resource: "*"
+    effect: deny
+  - action: subagent
+    resource: "*"
+    effect: deny
 ---
 
 You are an autonomous scientific analysis agent working on an exploratory
