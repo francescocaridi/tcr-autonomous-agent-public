@@ -28,3 +28,15 @@ Date: 2026-10-19
 - Reconstruct and verify local dataset subset
 - Prepare independent holdout, baselines and controls
 ```
+
+## Update — 2026-10-21: Audit trail design
+
+- Created `researcher_only/audit_trail_procedure.md` (v0.1).
+- Defined run metadata, pre-execution plan checkpoints,
+  execution records, results, and transcript archival.
+- The design follows the proposed architecture with
+  OpenCode running inside an isolated container per run.
+- Plan-before-result enforcement is not yet implemented.
+- OpenCode session export has not yet been validated end-to-end.
+- The launcher and checkpoint mechanism will be implemented
+  after finalizing the container architecture.
