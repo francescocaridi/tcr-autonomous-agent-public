@@ -4,8 +4,6 @@
 **/results/
 **/staging/
 
-# Researcher-only documentation
-researcher_only/
 
 # Data files
 *.tsv
