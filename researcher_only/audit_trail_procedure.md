@@ -141,3 +141,37 @@ The following remain open:
 - Establish recovery behavior for failed or interrupted runs.
 
 Until these checks are completed, this document describes the intended audit process, not a demonstrated enforcement mechanism.
+
+## 10. Phase 4D — Container isolation verification
+
+**Date:** 2026-10-26
+**Status:** Diagnostic isolation checks completed; end-to-end audit enforcement pending.
+
+The containerized OpenCode environment underwent preliminary
+filesystem isolation, run separation, session isolation,
+configuration protection, and input/output integrity checks.
+
+The diagnostic tests confirmed:
+
+- Restricted filesystem paths were unavailable through the tested mounts.
+- Separate runs used independent work and results directories.
+- Previous-run files were not accessible through the tested cross-run mounts.
+- Fresh containers did not inherit previous OpenCode sessions.
+- The staged agent definition remained read-only and discoverable.
+- Original dataset checksums remained unchanged.
+- Synthetic output modifications were detectable through SHA-256 verification.
+
+These results do not demonstrate complete security or end-to-end
+auditability.
+
+The following requirements remain open:
+
+- Runtime enforcement of OpenCode tool permissions.
+- Controlled network access and model authentication.
+- Trusted pre-execution scientific plan checkpoints.
+- Independent preservation of execution transcripts and audit artifacts.
+- Verification of the final autonomous execution launcher.
+
+**Detailed evidence:** `researcher_only/phase_4d_isolation_audit.md`
+
+The existing audit-trail acceptance criteria remain unchanged.

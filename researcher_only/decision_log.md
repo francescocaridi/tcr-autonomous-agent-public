@@ -77,3 +77,28 @@ The existing OpenCode configuration previously allowed 80 agent steps. This must
 - Formal scientific confirmation from Leon where required.
 
 These are working experimental decisions, not a claim that Leon has formally approved every implementation detail.
+
+## Update — 2026-10-26: Containerized OpenCode execution environment
+
+- Built and verified Docker image `tcr-opencode:2.0.18`,
+  containing OpenCode, Python, and pinned scientific libraries.
+- Introduced `experiment_v0_1/infra/run_agent.sh` as a
+  per-run container launcher.
+- Adopted fresh containers with selective read-only input mounts
+  and separate writable work and results directories.
+- Confirmed project-scoped discovery of `tcr-scientist` inside Docker.
+- Prepared experiment-specific runtime configurations for
+  Experiment 0.1, Experiment 0.2A, and Experiment 0.2B.
+- Completed preliminary Phase 4D isolation and integrity tests.
+- Confirmed that diagnostic results do not establish complete
+  runtime security or scientific auditability.
+- Retained the original scientific agent definition unchanged.
+
+The launcher remains diagnostic and does not yet execute
+autonomous scientific analyses.
+
+**Technical evidence:** `researcher_only/phase_4d_isolation_audit.md`
+
+**Next priorities:** Runtime permission enforcement, network controls,
+OpenAI authentication, independent audit preservation, and an
+autonomous smoke test.
