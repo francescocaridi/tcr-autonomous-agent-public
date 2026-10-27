@@ -1,8 +1,9 @@
 # TCR Agentic Research — Audit Trail Procedure
 
-**Version:** 0.1 (design proposal)
+**Version:** 0.2 (implementation in progress)
 **Date:** 2026-10-21
-**Status:** Designed, not yet implemented or validated end-to-end
+**Last updated:** 2026-10-27
+**Status:** Diagnostic components partially validated; end-to-end audit enforcement not yet implemented
 **Scope:** Experiment 0.1, Experiment 0.2, and subsequent agent runs
 
 ## 1. Purpose
@@ -175,3 +176,92 @@ The following requirements remain open:
 **Detailed evidence:** `researcher_only/phase_4d_isolation_audit.md`
 
 The existing audit-trail acceptance criteria remain unchanged.
+
+## 11. Phase 5D — Session and event-capture validation
+
+**Date:** 2026-10-27
+**Status:** Preliminary diagnostic tests completed; automated audit integration pending.
+
+### 11.1 Session export
+
+OpenCode 2.0.18 was tested using disposable Docker containers without model authentication or scientific inputs.
+
+The tests confirmed:
+
+- Synthetic OpenCode sessions can be created through the session API.
+- `opencode session export SESSION_ID` produces valid JSON.
+- Exports contain top-level `info` and `messages` fields.
+- Original exports preserve session metadata, including the title.
+- The `--sanitize` option redacts selected session information.
+- Exported JSON can be captured on the WSL host before container removal.
+
+The exported diagnostic sessions contained no model messages or tool calls.
+
+### 11.2 Structured event stream
+
+A separate synthetic inference was performed using an authenticated OpenCode installation on WSL, outside Docker.
+
+The command used `opencode run --format json`.
+
+The recorded event stream contained:
+
+- One `step_start` event.
+- One `text` event.
+- Session identifiers and timestamps.
+- Structured event-specific metadata.
+
+The two events were successfully parsed as JSON.
+
+This establishes the availability of structured event capture, but does not validate complete tool-call recording or autonomous execution inside Docker.
+
+### 11.3 Outstanding integration requirements
+
+The researcher-controlled execution system must still:
+
+1. Capture run metadata and configuration hashes before execution.
+2. Stream OpenCode events into a researcher-controlled archive.
+3. Preserve original session exports before container destruction.
+4. Record execution failures and interrupted runs.
+5. Implement trusted pre-execution scientific plan checkpoints.
+6. Enforce the checkpoint-before-analysis invariant.
+7. Record code execution, results, and artifact hashes.
+8. Validate transcript completeness and recovery behavior.
+
+The agent must not have write access to the independent audit archive.
+
+**Important:** Structured event capture and post-run export do not, by themselves, prove that a scientific plan was committed before its corresponding analysis.
+
+### 11.4 Authentication dependency
+
+Autonomous Docker execution remains blocked pending an approved LLM authentication method.
+
+The institutional ChatGPT Edu account previously used for OpenCode must not be used for new experimental runs because the account administrator has explicitly prohibited third-party access.
+
+The audit implementation should remain independent of the final LLM provider wherever technically possible.
+
+### Phase 5D.10 — Host-side audit supervisor: diagnostic validation (2026-10-27)
+
+Implemented two host-side components:
+
+- `experiment_v0_1/infra/audit_capture.py`: captures OpenCode-style JSONL events, validates them, and preserves audit artifacts with SHA-256 checksums.
+- `experiment_v0_1/infra/audit_supervisor.sh`: launches an event-producing process, captures its output, records producer and capture exit statuses separately, and generates a final manifest.
+
+Diagnostic tests completed:
+
+1. Valid synthetic JSONL stream: two events captured and checksums verified.
+2. Invalid JSONL stream: nonzero capture exit status, malformed input preserved, failure recorded, and checksums verified.
+3. Synthetic producer failure (exit status 7): capture succeeded, but overall run success was correctly reported as false.
+4. Synthetic producer success (exit status 0): overall run success was true.
+5. Both supervisor scenarios: all six archived files passed SHA-256 verification.
+
+These tests used synthetic processes and did not require LLM authentication or TCR data.
+
+Validation scope and remaining limitations:
+
+- The supervisor has not yet been integrated with a real OpenCode scientific run.
+- Successful process termination does not establish scientific validity.
+- The capture summary does not independently verify producer termination; this is recorded by the supervisor in `process_status.json`.
+- Interrupted-run recovery, complete session export, and protection against all possible archive modifications remain unverified.
+- The scientific plan-before-execution checkpoint and its enforcement mechanism are not yet implemented.
+
+Conclusion: basic host-side event capture, failure reporting, and integrity verification have passed diagnostic testing. This does not constitute validation of the complete scientific audit trail.
