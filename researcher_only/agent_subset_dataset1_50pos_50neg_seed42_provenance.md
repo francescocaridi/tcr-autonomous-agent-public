@@ -16,10 +16,10 @@
 - Initial subset preparation: No sequence deduplication or filtering.
 
 ## Storage
-- Subset directory: `data/agent_subset_dataset1_50pos_50neg_seed42/`
-- Metadata: `metadata.csv.gz`
+- Experiment input directory: `experiment_v0_1/data/experiment_0_1_input/`
+- Metadata: `experiment_v0_1/data/experiment_0_1_input/metadata.csv.gz`
 - Sequence files: 100 compressed `.tsv.gz` files.
-- SHA-256 manifest: `data/agent_subset_dataset1_50pos_50neg_seed42.sha256`
+- SHA-256 manifest: `experiment_v0_1/data/agent_subset_dataset1_50pos_50neg_seed42.sha256`
 
 ## Verification
 Verified on 20 October 2026:
