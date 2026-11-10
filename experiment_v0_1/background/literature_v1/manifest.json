@@ -1,0 +1,70 @@
+{
+  "corpus_id": "tcr_literature_v1",
+  "purpose": "Local scientific reference corpus for Experiment 0.2D",
+  "registered_report_included": false,
+  "papers": [
+    {
+      "id": "1205.6031v2",
+      "pdf": "pdf/1205.6031v2.pdf",
+      "text": "text/1205.6031v2.txt",
+      "pages": 32,
+      "pdf_sha256": "832fe312143d3047d69420a0e6f5973cf800d9418e68f898684ccebd42ca276a",
+      "text_sha256": "62ae1362669bb8407d94b18c696c39d78cb1f3273c3385c7e327b3980bf9301b",
+      "text_bytes": 99788
+    },
+    {
+      "id": "1906.04881v1",
+      "pdf": "pdf/1906.04881v1.pdf",
+      "text": "text/1906.04881v1.txt",
+      "pages": 9,
+      "pdf_sha256": "768ebf0f737da65ed99343cf69a8e93f80cf834cbfc7da3b7dcf0153d30b2a20",
+      "text_sha256": "d7cde1868fe99859f8b50566ddb071eb28e406526795cc1a3bc2c399a5e997cc",
+      "text_bytes": 57549
+    },
+    {
+      "id": "2609.19644v1",
+      "pdf": "pdf/2609.19644v1.pdf",
+      "text": "text/2609.19644v1.txt",
+      "pages": 71,
+      "pdf_sha256": "98fb7802ec28beea159895a3de219307e019867b16296dfe4a79e68daaef9a17",
+      "text_sha256": "1d4a43d2b901f19c133b4dc7375bddf847c151ace808434cfdb725ad9321544d",
+      "text_bytes": 375704
+    },
+    {
+      "id": "IMR-340-0",
+      "pdf": "pdf/IMR-340-0.pdf",
+      "text": "text/IMR-340-0.txt",
+      "pages": 18,
+      "pdf_sha256": "52c5ff71fdb3359b26064d8ff37546efc73b1700f05dc0b4ee292c5dfcb14e78",
+      "text_sha256": "f8f2b0f3c8d44f085470d436d761e2ca34d3d0a2eeb5015c7654d65b710e1f8b",
+      "text_bytes": 128490
+    },
+    {
+      "id": "NIPS-2017-inductive-representation-learning-on-large-graphs-Paper",
+      "pdf": "pdf/NIPS-2017-inductive-representation-learning-on-large-graphs-Paper.pdf",
+      "text": "text/NIPS-2017-inductive-representation-learning-on-large-graphs-Paper.txt",
+      "pages": 11,
+      "pdf_sha256": "6d77db5836cefdea1a1830b802e60996a5c5c85866d5021c24d72c3f26bc1eb8",
+      "text_sha256": "1452b731da228633429aabae373b08633a09fbce3fca0f123afc5dc14f5fa3db",
+      "text_bytes": 45947
+    },
+    {
+      "id": "NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper",
+      "pdf": "pdf/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.pdf",
+      "text": "text/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.txt",
+      "pages": 14,
+      "pdf_sha256": "e8b2c2daf782d2c08df621fac2919e51e13f3c999ce0bc09f3ae942ba9fc1daa",
+      "text_sha256": "fdea83af6baef00d2883ce690f68c28fa2f7f86d9570ecdbccd8f98cce0b3327",
+      "text_bytes": 66918
+    },
+    {
+      "id": "fimmu-12-640725",
+      "pdf": "pdf/fimmu-12-640725.pdf",
+      "text": "text/fimmu-12-640725.txt",
+      "pages": 10,
+      "pdf_sha256": "2395932928e466d9fa49fc5b58d294189098e2e9fb3b4fcb4064bcb33dee4e39",
+      "text_sha256": "1dd16997397fd79d9a5d0642da36c930819320b4e16d66087f060145547dd833",
+      "text_bytes": 60765
+    }
+  ]
+}
