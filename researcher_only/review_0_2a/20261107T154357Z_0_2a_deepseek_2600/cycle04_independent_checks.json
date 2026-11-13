@@ -1,0 +1,23 @@
+{
+  "run_id": "20261107T154357Z_0_2a_deepseek_2600",
+  "review_generated_utc": "2026-11-07T17:33:12.714890+00:00",
+  "input": "/home/francesco/tcr_opencode/experiment_v0_1/results/runs/20261107T154357Z_0_2a_deepseek_2600/experiment_0_2a/cycle04_shared_sequence_stability.csv.gz",
+  "input_sha256": "50168ca9f9c78322b53a45a922646c7e0297ae66270ca60a892e18314a7a69fb",
+  "all_shared_sequence_rows": 149170,
+  "n_candidates_freq_ge_0_5": 30,
+  "spearman_rho_corrected": 0.946369245405256,
+  "spearman_p": null,
+  "candidate_fourmer_mean_jaccard_corrected": 0.037686123612729945,
+  "prevalence_matched_null_mean": 0.03374761660441702,
+  "prevalence_matched_null_draws": 200,
+  "one_sided_p_high_similarity": 0.263681592039801,
+  "seed": 42,
+  "notes": [
+    "Corrected row alignment for w_full and diff; no p-value claimed for Spearman.",
+    "Candidate filter uses selection_freq on the SAME rows as the sequences.",
+    "The 4-mer similarity uses true SET Jaccard (repeated 4-mers deduplicated).",
+    "Null resamples exact-prevalence-matched sequences WITH replacement using Python random.Random.",
+    "Original implementation used NumPy random generator; do not expect identical null draws.",
+    "Exploratory diagnostic only; not independent biological validation."
+  ]
+}
