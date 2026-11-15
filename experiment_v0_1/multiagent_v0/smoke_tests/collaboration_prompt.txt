@@ -1,0 +1,32 @@
+This is a multi-agent scientific collaboration smoke test,
+not a TCR dataset experiment.
+
+Do not access datasets, historical experiment results,
+or the reserved holdout. Do not invent computational results.
+
+As tcr-ma-coordinator, investigate this question:
+
+"What repertoire-level or sequence-associated TCR properties
+might plausibly be associated with disease labels, and how
+could their analysis distinguish biological structure from
+repertoire size or sequencing-depth confounding?"
+
+Delegate to tcr-ma-biology:
+- Generate biologically motivated hypotheses.
+- Perform at least one focused search using the
+  Europe PMC literature_search MCP tool.
+- Report relevant publication identifiers and limitations.
+
+Delegate to tcr-ma-statistics:
+- Critically assess the statistical testability of
+  the proposed hypotheses.
+- Identify possible confounders, leakage risks,
+  and appropriate validation principles.
+- Do not execute analyses without data.
+
+Integrate the specialists' contributions.
+If their assessments disagree, identify the disagreement
+and request clarification when useful.
+
+Report actual delegation and literature-search outcomes.
+Do not claim a tool or agent was used unless it really was.

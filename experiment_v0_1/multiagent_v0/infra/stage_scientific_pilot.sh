@@ -1,0 +1,95 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+ROOT="$(cd "$HERE/.." && pwd)"
+EXP_ROOT="$(cd "$ROOT/.." && pwd)"
+STAGE="${1:?Provide an empty staging directory}"
+
+PROTOCOL="$ROOT/multiagent_pilot_v0.md"
+BACKGROUND="$EXP_ROOT/background/biological_background_v1.md"
+
+# Require the verified scientific data contract.
+grep -q '^## Verified pilot data contract' "$PROTOCOL" || {
+  echo "Verified data contract missing from protocol." >&2
+  exit 1
+}
+
+# Never overwrite an existing staging workspace.
+if [[ ! -d "$STAGE" ]] || [[ -n "$(ls -A "$STAGE")" ]]; then
+  echo "Staging directory must exist and be empty." >&2
+  exit 1
+fi
+
+mkdir -p \
+  "$STAGE/.opencode/agents" \
+  "$STAGE/protocols" \
+  "$STAGE/background" \
+  "$STAGE/tools"
+
+cp "$ROOT/opencode.json" "$STAGE/opencode.json"
+cp "$PROTOCOL" "$STAGE/protocols/"
+cp "$BACKGROUND" "$STAGE/background/"
+
+cp "$ROOT"/.opencode/agents/tcr-ma-*.md \
+   "$STAGE/.opencode/agents/"
+
+cp "$EXP_ROOT/infra/web_0_2c/literature_mcp.py" \
+   "$STAGE/tools/literature_mcp.py"
+
+cp "$EXP_ROOT/infra/web_0_2c/europepmc_gateway.py" \
+   "$STAGE/tools/europepmc_gateway.py"
+
+python3 - "$STAGE" <<'PY'
+import json
+import sys
+from pathlib import Path
+
+stage = Path(sys.argv[1])
+config = json.loads((stage / "opencode.json").read_text())
+
+assert config["default_agent"] == "tcr-ma-coordinator"
+assert "tcr_literature" in config["mcp"]["servers"]
+
+# Preliminary per-session limits, not a global token budget.
+budgets = {
+    "tcr-ma-coordinator": 24,
+    "tcr-ma-biology": 12,
+    "tcr-ma-statistics": 24,
+    "tcr-ma-reviewer": 8,
+}
+
+model = "opencode/deepseek-v4.1-flash-free"
+
+for name, steps in budgets.items():
+    path = stage / ".opencode/agents" / f"{name}.md"
+    text = path.read_text()
+
+    parts = text.split("\n---\n", 1)
+    if len(parts) != 2 or not parts[0].startswith("---\n"):
+        raise RuntimeError(f"Invalid frontmatter: {name}")
+
+    header, body = parts
+
+    lines = [
+        line for line in header.splitlines()
+        if not line.startswith(("model:", "steps:"))
+    ]
+
+    lines.extend([
+        f"model: {model}",
+        f"steps: {steps}"
+    ])
+
+    path.write_text(
+        "\n".join(lines) + "\n---\n" + body
+    )
+
+    print(f"{name}: {steps} steps")
+
+print("Europe PMC: configured")
+print("Dataset: will be mounted read-only by launcher")
+print("Historical results: excluded")
+print("Holdout: excluded")
+print("Scientific staging: READY")
+PY

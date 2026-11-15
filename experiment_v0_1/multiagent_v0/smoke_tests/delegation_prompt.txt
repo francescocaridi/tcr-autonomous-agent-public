@@ -1,0 +1,25 @@
+This is a minimal multi-agent infrastructure smoke test.
+It is NOT a scientific experiment.
+
+Do not access TCR datasets, historical results, or the web.
+Do not execute shell commands or modify files.
+
+You are the tcr-ma-coordinator.
+
+Delegate the following specific task to tcr-ma-reviewer:
+
+"Critically assess this methodological claim:
+A classifier achieves AUC = 0.80 on a held-out set
+of TCR repertoires. Therefore, it has identified
+the disease-specific TCR sequences and demonstrated
+their antigen specificity."
+
+Wait for the reviewer's actual response.
+
+Then report:
+1. Which subagent was invoked.
+2. The reviewer's main conclusion.
+3. Whether the claim is scientifically justified.
+
+Do not invent a reviewer response.
+If delegation fails, state that explicitly.
