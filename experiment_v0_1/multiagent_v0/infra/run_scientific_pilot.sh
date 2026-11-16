@@ -19,7 +19,7 @@ INPUT="$EXP_ROOT/data/experiment_0_2_input"
 MODEL="opencode/deepseek-v4.1-flash-free"
 IMAGE="tcr-opencode-ma:2.0.18-rg"
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-MAX_RUNTIME_SECONDS="${TCR_MA_MAX_RUNTIME_SECONDS:-1800}"
+MAX_RUNTIME_SECONDS="${TCR_MA_MAX_RUNTIME_SECONDS:-5400}"
 RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_ma_scientific_$$"
 STAGE="$(mktemp -d /tmp/tcr-ma-scientific.XXXXXXXX)"
 STATE=""
@@ -29,9 +29,15 @@ NETWORK="tcr_ma_scientific_net_$$"
 PROXY="tcr_ma_scientific_proxy_$$"
 GATEWAY="tcr_ma_scientific_gateway_$$"
 AGENT_BOX="tcr_ma_scientific_agent_$$"
+MONITOR_PID=""
+MONITOR_DIR=""
 
 cleanup() {
   status=$?
+  if [[ -n "$MONITOR_PID" ]]; then
+    kill "$MONITOR_PID" 2>/dev/null || true
+    wait "$MONITOR_PID" 2>/dev/null || true
+  fi
   if (( status != 0 )) && [[ "$MODE" == --run ]]; then
     echo '=== SCIENTIFIC LAUNCHER: SIDE-CAR DIAGNOSTICS ===' >&2
     docker logs "$PROXY" 2>&1 | tail -n 15 || true
@@ -43,8 +49,56 @@ cleanup() {
     docker rm -f "$PROXY" >/dev/null 2>&1 || true
     docker network rm "$NETWORK" >/dev/null 2>&1 || true
   fi
+  if [[ "$MODE" == --run ]]; then
+    local audit_dir="$AUDIT_ROOT/$RUN_ID"
+    local pending
+
+    for pending in "$AUDIT_ROOT"/.pending-"$RUN_ID".*; do
+      [[ -d "$pending" ]] || continue
+
+      mkdir -p -- "$audit_dir"
+      chmod 700 -- "$audit_dir"
+
+      if [[ -e "$audit_dir/pending_capture_logs" ]]; then
+        echo "WARNING: capture archive already exists; retained at $pending" >&2
+      elif mv -- "$pending" "$audit_dir/pending_capture_logs"; then
+        echo "Capture logs preserved: $audit_dir/pending_capture_logs" >&2
+      else
+        echo "WARNING: capture logs retained at $pending" >&2
+      fi
+    done
+  fi
+  if [[ -n "$MONITOR_DIR" && -d "$MONITOR_DIR" ]]; then
+    local dest="$AUDIT_ROOT/$RUN_ID"
+    mkdir -p -- "$dest"
+    chmod 700 -- "$dest"
+
+    if [[ -e "$dest/resource_monitor" ]]; then
+      echo "WARNING: monitor archive exists; retained at $MONITOR_DIR" >&2
+    elif mv -- "$MONITOR_DIR" "$dest/resource_monitor"; then
+      echo "Resource monitor preserved: $dest/resource_monitor" >&2
+    else
+      echo "WARNING: monitor logs retained at $MONITOR_DIR" >&2
+    fi
+  fi
   rm -rf -- "$STAGE"
-  if [[ -n "$STATE" ]]; then rm -rf -- "$STATE"; fi
+  if [[ -n "$STATE" && -d "$STATE" ]]; then
+    if [[ "$MODE" == --run ]]; then
+      local archive="$AUDIT_ROOT/$RUN_ID"
+      mkdir -p -- "$archive"
+      chmod 700 -- "$archive"
+
+      if [[ -e "$archive/opencode_state" ]]; then
+        echo "WARNING: session archive already exists; temporary state retained at $STATE" >&2
+      elif mv -- "$STATE" "$archive/opencode_state"; then
+        echo "OpenCode session state preserved: $archive/opencode_state" >&2
+      else
+        echo "WARNING: state archiving failed; temporary state retained at $STATE" >&2
+      fi
+    else
+      rm -rf -- "$STATE"
+    fi
+  fi
 }
 trap cleanup EXIT
 
@@ -214,6 +268,40 @@ printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
 printf 'Persistent work: %s\nPersistent results: %s\n' "$WORK" "$RESULTS"
 printf 'No holdout or historical results are mounted.\n'
 printf 'Wall-clock timeout: %s seconds. This is NOT a hard token or request cap.\n' "$MAX_RUNTIME_SECONDS"
+
+mkdir -p -- "$AUDIT_ROOT"
+MONITOR_DIR="$(mktemp -d "$AUDIT_ROOT/.monitor-${RUN_ID}.XXXXXXXX")"
+
+(
+  printf 'timestamp_utc|state|cpu|memory|pids\n' \
+    > "$MONITOR_DIR/resources.log"
+
+  while true; do
+    now="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
+
+    if [[ "$(docker inspect --format '{{.State.Running}}' "$AGENT_BOX" 2>/dev/null)" == true ]]; then
+      sample="$(timeout 6s docker stats --no-stream \
+        --format '{{.CPUPerc}}|{{.MemUsage}}|{{.PIDs}}' \
+        "$AGENT_BOX" 2>/dev/null)" || sample="unavailable|unavailable|unavailable"
+
+      printf '%s|running|%s\n' "$now" "$sample" \
+        >> "$MONITOR_DIR/resources.log"
+
+      {
+        printf '\n=== %s ===\n' "$now"
+        timeout 6s docker top "$AGENT_BOX" \
+          -eo pid,comm,etime 2>&1 || true
+      } >> "$MONITOR_DIR/processes.log"
+    else
+      printf '%s|not-running|||\n' "$now" \
+        >> "$MONITOR_DIR/resources.log"
+    fi
+
+    sleep 15
+  done
+) >/dev/null 2>&1 &
+
+MONITOR_PID=$!
 
 set +e
 timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \

@@ -30,5 +30,12 @@
         "codemode": false
       }
     }
+  },
+  "providers": {
+    "opencode": {
+      "settings": {
+        "timeout": 900000
+      }
+    }
   }
 }
