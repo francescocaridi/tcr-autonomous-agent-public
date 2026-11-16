@@ -227,7 +227,7 @@ docker run -d \
   --pids-limit 64 --memory 128m --user 1000:1000 \
   --tmpfs /tmp:rw,nosuid,size=16m \
   --mount "type=bind,src=$STAGE/provider_proxy.py,dst=/proxy.py,readonly" \
-  --env TCR_ALLOWED_HOSTS=opencode.ai,models.dev \
+  --env TCR_ALLOWED_HOSTS=opencode.ai,models.dev,models.opencode.ai \
   "$IMAGE" python3 -u /proxy.py >/dev/null
 docker network connect bridge "$PROXY"
 
