@@ -6,11 +6,24 @@ set -euo pipefail
 MODE="${1:---check}"
 case "$MODE" in
   --check|--run) ;;
-  *) echo "Usage: bash $0 [--check|--run]" >&2; exit 2 ;;
+  *) echo "Usage: bash $0 [--check|--run] [v0|v1]" >&2; exit 2 ;;
+esac
+
+PILOT_VERSION="${2:-v0}"
+case "$PILOT_VERSION" in
+  v0|v1) ;;
+  *) echo "Unsupported pilot version: $PILOT_VERSION" >&2; exit 2 ;;
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
 ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
+PROTOCOL_SOURCE="$ROOT/multiagent_pilot_${PILOT_VERSION}.md"
+if [[ "$PILOT_VERSION" == v1 ]]; then
+  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v1.txt"
+else
+  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt.txt"
+fi
+
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
 HISTORIC="$EXP_ROOT/infra/run_scientific_0_2c_web.sh"
 SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
@@ -103,8 +116,8 @@ cleanup() {
 trap cleanup EXIT
 
 for file in "$HISTORIC" "$SUPERVISOR" "$STAGER" \
-  "$ROOT/scientific_pilot_prompt.txt" "$INPUT/metadata.csv.gz" \
-  "$ROOT/multiagent_pilot_v0.md"; do
+  "$PROMPT_SOURCE" "$INPUT/metadata.csv.gz" \
+  "$PROTOCOL_SOURCE"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
 done
 
@@ -114,17 +127,26 @@ if [[ ! "$MAX_RUNTIME_SECONDS" =~ ^[0-9]+$ ]] || (( MAX_RUNTIME_SECONDS < 60 ));
 fi
 
 # Stage independently of historical agents and without copying any dataset.
-bash "$STAGER" "$STAGE"
+bash "$STAGER" "$STAGE" "$PILOT_VERSION"
 mkdir -p "$STAGE/data/experiment_0_2_input" "$STAGE/work" "$STAGE/results"
-cp "$ROOT/scientific_pilot_prompt.txt" "$STAGE/scientific_pilot_prompt.txt"
+cp "$PROMPT_SOURCE" "$STAGE/scientific_pilot_prompt.txt"
 
-python3 - "$STAGE" "$INPUT" <<'PY_CHECK'
+python3 - "$STAGE" "$INPUT" "$PILOT_VERSION" <<'PY_CHECK'
 import csv
 import gzip
 import json
 import sys
 from pathlib import Path
-stage, data = map(Path, sys.argv[1:])
+stage, data = map(Path, sys.argv[1:3])
+version = sys.argv[3]
+assert (stage / 'protocols' / f'multiagent_pilot_{version}.md').is_file()
+assert f'/workspace/protocols/multiagent_pilot_{version}.md' in (
+    stage / 'scientific_pilot_prompt.txt'
+).read_text()
+reviewer = (
+    stage / '.opencode/agents/tcr-ma-reviewer.md'
+).read_text()
+assert f"steps: {20 if version == 'v1' else 8}" in reviewer
 config = json.loads((stage / 'opencode.json').read_text())
 assert config.get('default_agent') == 'tcr-ma-coordinator'
 assert 'tcr_literature' in config.get('mcp', {}).get('servers', {})
@@ -337,7 +359,7 @@ AUDIT_DIR="$AUDIT_ROOT/$RUN_ID"
 mkdir -p "$AUDIT_DIR"
 cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
-cp "$STAGE/protocols/multiagent_pilot_v0.md" "$AUDIT_DIR/experiment_protocol.md"
+cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"
 cp "$HERE/run_scientific_pilot.sh" "$AUDIT_DIR/runtime_launcher.sh"
 cp "$STAGER" "$AUDIT_DIR/runtime_stager.sh"
@@ -348,6 +370,7 @@ docker logs "$PROXY" > "$AUDIT_DIR/provider_proxy.log" 2>&1 || true
 docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
 {
   printf 'run_id=%s\n' "$RUN_ID"
+  printf 'pilot_version=%s\n' "$PILOT_VERSION"
   printf 'mode=multiagent_scientific_pilot\nmodel=%s\nimage=%s\n' "$MODEL" "$IMAGE"
   printf 'max_wallclock_seconds=%s\n' "$MAX_RUNTIME_SECONDS"
   printf 'input_metadata_sha256=%s\n' "$(sha256sum "$INPUT/metadata.csv.gz" | cut -d' ' -f1)"

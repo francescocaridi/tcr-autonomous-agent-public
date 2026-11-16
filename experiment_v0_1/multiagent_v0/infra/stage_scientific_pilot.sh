@@ -6,7 +6,17 @@ ROOT="$(cd "$HERE/.." && pwd)"
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"
 STAGE="${1:?Provide an empty staging directory}"
 
-PROTOCOL="$ROOT/multiagent_pilot_v0.md"
+VERSION="${2:-v0}"
+
+case "$VERSION" in
+  v0|v1) ;;
+  *)
+    echo "Unsupported pilot version: $VERSION" >&2
+    exit 1
+    ;;
+esac
+
+PROTOCOL="$ROOT/multiagent_pilot_${VERSION}.md"
 BACKGROUND="$EXP_ROOT/background/biological_background_v1.md"
 
 # Require the verified scientific data contract.
@@ -40,12 +50,13 @@ cp "$EXP_ROOT/infra/web_0_2c/literature_mcp.py" \
 cp "$EXP_ROOT/infra/web_0_2c/europepmc_gateway.py" \
    "$STAGE/tools/europepmc_gateway.py"
 
-python3 - "$STAGE" <<'PY'
+python3 - "$STAGE" "$VERSION" <<'PY'
 import json
 import sys
 from pathlib import Path
 
 stage = Path(sys.argv[1])
+version = sys.argv[2]
 config = json.loads((stage / "opencode.json").read_text())
 
 assert config["default_agent"] == "tcr-ma-coordinator"
@@ -56,7 +67,7 @@ budgets = {
     "tcr-ma-coordinator": 24,
     "tcr-ma-biology": 12,
     "tcr-ma-statistics": 24,
-    "tcr-ma-reviewer": 8,
+    "tcr-ma-reviewer": 20 if version == "v1" else 8,
 }
 
 model = "opencode/deepseek-v4.1-flash-free"
@@ -91,5 +102,6 @@ print("Europe PMC: configured")
 print("Dataset: will be mounted read-only by launcher")
 print("Historical results: excluded")
 print("Holdout: excluded")
+print(f"Pilot version: {version}")
 print("Scientific staging: READY")
 PY
