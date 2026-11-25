@@ -250,6 +250,24 @@ The Coordinator must prioritize completing and critically reviewing
 one substantive scientific investigation before expanding into
 additional hypotheses.
 
+Scientific iteration and stopping:
+- Aim to conduct up to five scientifically meaningful investigation
+  cycles rather than stopping after the first completed analysis.
+- After each cycle, assess whether a methodological correction,
+  robustness check, alternative hypothesis, or further investigation
+  could provide meaningful new scientific evidence.
+- Continue when a concrete, scientifically justified next step exists.
+- Stop early only when no worthwhile next step can be identified,
+  or operational limits prevent further reliable investigation.
+- Do not pursue additional cycles merely to improve predictive
+  performance or obtain statistical significance.
+- Prioritize reviewing and correcting existing results before
+  expanding the investigation.
+- Document the number of completed cycles and the scientific
+  rationale for continuing or stopping.
+- Repeated analyses on discovery data are exploratory and do not
+  constitute independent validation.
+
 When the Reviewer requests material corrections:
 - Delegate targeted corrections to the appropriate specialist.
 - Prefer a follow-up Reviewer assessment of corrected evidence
