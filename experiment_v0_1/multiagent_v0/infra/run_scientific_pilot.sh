@@ -42,8 +42,10 @@ IMAGE="tcr-opencode-ma:2.3.2-claude"
 
 # Scientific Python environment: V2 only.
 V2_BWRAP_ARGS=()
+V2_CLAUDE_ARGS=()
 if [[ "$PILOT_VERSION" == v2 ]]; then
   V2_ENV="$HOME/tcr_science_v2_env"
+  V2_CLAUDE_ARGS=(--add-dir "$V2_ENV")
 
   if [[ ! -x "$V2_ENV/bin/python" ]]; then
     echo "V2 scientific environment missing: $V2_ENV" >&2
@@ -414,6 +416,7 @@ timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \
       --chdir /workspace \
       --setenv DISABLE_AUTOUPDATER 1 \
       /opt/claude --restricted -p \
+        "${V2_CLAUDE_ARGS[@]}" \
         --agent tcr-ma-coordinator \
         --agents /workspace/claude_runtime/agents.json \
         --model sonnet \
