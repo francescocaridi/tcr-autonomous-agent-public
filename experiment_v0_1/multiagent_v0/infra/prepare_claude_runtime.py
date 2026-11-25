@@ -47,6 +47,21 @@ def load(role):
             "specified by the current protocol.\n"
         )
 
+    if version == "v2" and role == "statistics":
+        body += (
+            "\n\n## V2 scientific Python runtime\n"
+            "For all Python scripts and library checks, invoke the "
+            "dedicated interpreter explicitly through Bash.\n"
+            "Example: \"$HOME/tcr_science_v2_env/bin/python\" "
+            "/workspace/work/statistics/analysis.py\n"
+            "Do not rely on the default python or python3 commands, "
+            "which may resolve to the system interpreter.\n"
+            "Create scripts using the Write tool, then execute them "
+            "with a simple Bash command.\n"
+            "Do not change sandbox permissions or attempt to "
+            "circumvent permission denials.\n"
+        )
+
     return body
 
 for role, tools in roles.items():

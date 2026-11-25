@@ -90,3 +90,17 @@ assume legacy Docker agent resource limits.
 
 State exactly what was executed, reviewed, corrected, and left
 unresolved. Negative or inconclusive results are acceptable.
+
+V2 execution guidance for Statistics:
+Use the Write tool to save Python scripts before executing them.
+Prefer simple Bash invocations of saved scripts; avoid writing
+scripts through shell redirection or heredocs.
+Do not assume pandas is installed. NumPy, SciPy and scikit-learn
+are provided through the V2 scientific environment.
+Treat .tsv repertoire files as gzip-compressed inputs.
+Do not claim package unavailability without an isolated check.
+Respect permission denials; report any remaining execution blocker.
+
+## V2 execution guidance for Statistics
+
+Use Write to create Python scripts and simple Bash commands to execute them. Do not use shell heredocs or redirections to create scripts. Do not assume pandas is installed. Use gzip.open for compressed repertoire files. Do not infer sequence counts from compressed file sizes or line counts. Respect permission denials.

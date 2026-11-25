@@ -206,3 +206,62 @@ script exists or a specialist said it completed.
 
 Never claim independent biological validation from
 the discovery partition alone.
+
+## V2 computational execution guidance
+
+The repertoire files have .tsv names but contain gzip-compressed
+data. Read them with gzip.open, not plain open, head, or wc -l.
+Do not infer sequence counts from compressed file line counts.
+
+For Python scripts:
+- Use the Write tool to create files in work/statistics/.
+- Do not create scripts using Bash heredocs or shell redirection.
+- Execute saved scripts using a simple Bash command, for example:
+  "$HOME/tcr_science_v2_env/bin/python" /workspace/work/statistics/analysis.py
+- Avoid unnecessary compound Bash commands, pipelines, shell loops,
+  directory changes, and dynamic path discovery.
+- Do not attempt to circumvent permission denials.
+
+The V2 environment provides numpy, scipy, and scikit-learn.
+Pandas is not guaranteed to be installed and is not required.
+
+Test essential libraries individually if imports fail.
+Distinguish missing packages from permission errors.
+If a simple authorized script execution is denied, report
+the exact failure rather than trying increasingly complex
+shell commands.
+
+Prioritize actual scientific execution over environment
+exploration, while respecting all sandbox restrictions.
+
+## V2 investigation completion and coordination
+
+The Coordinator must prioritize completing and critically reviewing
+one substantive scientific investigation before expanding into
+additional hypotheses.
+
+When the Reviewer requests material corrections:
+- Delegate targeted corrections to the appropriate specialist.
+- Prefer a follow-up Reviewer assessment of corrected evidence
+  before starting an optional new investigation, when feasible.
+- If re-review cannot be completed, explicitly classify the
+  corrected results as not independently re-reviewed.
+
+For asynchronous specialist delegations:
+- Use only supported completion notifications and tools.
+- Do not attempt to use unavailable Monitor functionality.
+- Do not poll internal task files using shell sleep/tail commands.
+- Distinguish agent launch acknowledgements from completed work.
+
+For scientific literature retrieval:
+- After two consecutive HTTP 502 or equivalent gateway failures,
+  stop retrying the literature service during that investigation.
+- Continue with supplied biological background where appropriate.
+- Never present unverified literature references as retrieved evidence.
+
+Scientific autonomy remains unchanged:
+- Agents select hypotheses, methods, and analyses.
+- Do not require H2, Hamming-distance methods, or any predetermined
+  positive finding.
+- Prefer a complete reviewed investigation over several unfinished
+  analyses.
