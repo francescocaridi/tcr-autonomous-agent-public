@@ -79,8 +79,13 @@ The discovery data include previously explored repertoires.
 Do not claim that findings on this partition constitute
 independent validation.
 
-Operate within the configured run budget. Target one complete
-investigation and no more than six specialist delegations.
+Operate within the configured run budget. Conduct up to five
+scientifically motivated investigation cycles, using no more than
+20 specialist delegations in total. These are maximum allowances,
+not mandatory targets. Prioritize completed, critically reviewed
+analyses and justified follow-up investigations. Stop earlier
+when further work lacks scientific justification or progress
+cannot be made reliably.
 
 Assess computational feasibility before expensive calculations,
 and preserve sufficient time for critical review and synthesis.

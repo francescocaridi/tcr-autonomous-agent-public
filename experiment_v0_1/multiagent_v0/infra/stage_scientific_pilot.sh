@@ -41,6 +41,17 @@ cp "$ROOT/opencode.json" "$STAGE/opencode.json"
 cp "$PROTOCOL" "$STAGE/protocols/"
 cp "$BACKGROUND" "$STAGE/background/"
 
+# V2-only offline scientific literature. Staged read-only in Bubblewrap.
+if [[ "$VERSION" == v2 ]]; then
+  LIT_SOURCE="$EXP_ROOT/background/literature_v1/text"
+  LIT_STAGE="$STAGE/background/literature"
+  mkdir -p "$LIT_STAGE"
+
+  cp "$LIT_SOURCE/IMR-340-0.txt" "$LIT_STAGE/"
+  cp "$LIT_SOURCE/fimmu-12-640725.txt" "$LIT_STAGE/"
+  cp "$LIT_SOURCE/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.txt" "$LIT_STAGE/"
+fi
+
 cp "$ROOT"/.opencode/agents/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
 

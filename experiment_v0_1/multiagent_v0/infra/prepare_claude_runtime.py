@@ -66,7 +66,11 @@ def load(role):
 
 for role, tools in roles.items():
     agents[f"tcr-ma-{role}"] = {
-        "maxTurns": {"biology": 12, "statistics": 24, "reviewer": 20}[role],
+        "maxTurns": (
+            {"biology": 20, "statistics": 48, "reviewer": 30}
+            if version == "v2"
+            else {"biology": 12, "statistics": 24, "reviewer": 20}
+        )[role],
         "description": f"TCR {role} scientific specialist",
         "prompt": load(role),
         "tools": tools,
@@ -79,7 +83,7 @@ agents["tcr-ma-coordinator"] = {
         "Read", "Grep", "Glob", "Write", "Edit",
         "Agent(tcr-ma-biology,tcr-ma-statistics,tcr-ma-reviewer)"
     ],
-    "maxTurns": 24,
+    "maxTurns": 48 if version == "v2" else 24,
 }
 
 (destination / "agents.json").write_text(

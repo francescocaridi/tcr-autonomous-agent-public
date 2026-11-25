@@ -61,7 +61,14 @@ if [[ "$PILOT_VERSION" == v2 ]]; then
 fi
 
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-MAX_RUNTIME_SECONDS="${TCR_MA_MAX_RUNTIME_SECONDS:-5400}"
+if [[ "$PILOT_VERSION" == v2 ]]; then
+  DEFAULT_MAX_RUNTIME_SECONDS=7200
+  COORDINATOR_MAX_TURNS=48
+else
+  DEFAULT_MAX_RUNTIME_SECONDS=5400
+  COORDINATOR_MAX_TURNS=24
+fi
+MAX_RUNTIME_SECONDS="${TCR_MA_MAX_RUNTIME_SECONDS:-$DEFAULT_MAX_RUNTIME_SECONDS}"
 RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_ma_scientific_$$"
 STAGE="$(mktemp -d /tmp/tcr-ma-scientific.XXXXXXXX)"
 STATE=""
@@ -410,7 +417,7 @@ timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \
         --agent tcr-ma-coordinator \
         --agents /workspace/claude_runtime/agents.json \
         --model sonnet \
-        --max-turns 24 \
+        --max-turns "$COORDINATOR_MAX_TURNS" \
         --tools "Agent,Read,Grep,Glob,Write,Edit,Bash" \
         --settings /workspace/claude_runtime_settings.json \
         --strict-mcp-config \

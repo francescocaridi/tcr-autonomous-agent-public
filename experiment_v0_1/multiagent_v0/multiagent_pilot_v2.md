@@ -157,7 +157,7 @@ Current execution uses Claude Code on WSL with Bubblewrap
 filesystem mounts. Do not assume that legacy Docker agent
 memory or CPU limits remain enforced.
 
-The launcher has a 90-minute wall-clock safety limit
+The V2 launcher has a 120-minute wall-clock safety limit
 unless explicitly configured otherwise.
 
 Before running expensive procedures, assess their cost.
@@ -172,7 +172,17 @@ code, results, and unresolved limitations.
 
 ## 8. Delegation budget
 
-Target no more than six specialist delegations.
+For V2, use at most 20 specialist delegations across up to five
+scientifically motivated investigation cycles. These are ceilings,
+not targets. A cycle should produce substantive evidence or a
+justified negative or inconclusive result, receive appropriate
+critical review, and inform the next scientific decision.
+
+The Coordinator may stop before five cycles if further work is not
+scientifically justified, repeated failures prevent progress, or
+the available run budget is insufficient. Prioritize completing
+and reviewing meaningful investigations over maximizing the
+number of cycles or delegations.
 
 Reserve sufficient capacity for:
 - Biological hypothesis development.
@@ -265,3 +275,30 @@ Scientific autonomy remains unchanged:
   positive finding.
 - Prefer a complete reviewed investigation over several unfinished
   analyses.
+
+## V2 offline scientific literature
+
+Three reference papers are available as read-only text files:
+
+- `/workspace/background/literature/IMR-340-0.txt`
+  (Vandoren et al., 2026: TCR repertoire analysis and pattern discovery).
+- `/workspace/background/literature/fimmu-12-640725.txt`
+  (Chronister et al., 2021: TCRMatch and sequence similarity).
+- `/workspace/background/literature/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.txt`
+  (Widrich et al., 2020: DeepRC and repertoire classification).
+
+Biology may consult these references when scientifically useful,
+including when Europe PMC is available. If online literature
+retrieval fails, use relevant offline references rather than
+repeatedly retrying the unavailable service.
+
+Do not read all papers by default or treat their methods as
+mandatory. Hypothesis selection remains autonomous.
+
+Distinguish offline references from publications actually
+retrieved through Europe PMC. Cite only evidence supported
+by the consulted source. Literature does not establish
+findings in the current dataset.
+
+Statistics and Reviewer may consult the same references
+when needed for methodological decisions or critical review.
