@@ -164,6 +164,17 @@ Before running expensive procedures, assess their cost.
 Avoid naive exhaustive computation when scalable
 alternatives answer the same scientific question.
 
+For long or repeated scientific computations:
+- Inspect the implemented loops for unnecessary repeated
+  expensive calls across variants, folds, seeds, or summaries.
+- Time a representative complete unit of work and estimate
+  total cost from the actual implemented number of executions,
+  including nested selection and validation.
+- Prefer recoverable incremental checkpoints when feasible;
+  explicitly identify partial outputs as incomplete.
+- Reassess feasibility before optional follow-up investigations,
+  preserving capacity for critical review and final synthesis.
+
 Prefer a completed primary analysis with critical review
 to several incomplete investigations.
 
