@@ -56,6 +56,7 @@ if [[ "$PILOT_VERSION" == v2 ]]; then
     --ro-bind "$V2_ENV" "$V2_ENV"
     --setenv PATH "$V2_ENV/bin:/usr/local/bin:/usr/bin:/bin"
     --setenv VIRTUAL_ENV "$V2_ENV"
+    --setenv CLAUDE_CODE_PRINT_BG_WAIT_CEILING_MS 0
     --setenv PYTHONDONTWRITEBYTECODE 1
     --setenv OPENBLAS_NUM_THREADS 2
     --setenv OMP_NUM_THREADS 2
