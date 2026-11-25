@@ -281,16 +281,16 @@ For asynchronous specialist delegations:
 - Do not poll internal task files using shell sleep/tail commands.
 - Distinguish agent launch acknowledgements from completed work.
 
-For long-running scientific computations, especially Statistics:
-- Prefer foreground execution for short analyses.
-- For longer analyses, use supported background execution when appropriate.
-- Rely on Claude Code's completion notifications rather than launching
-  fixed-duration sleep commands, shell polling loops, or artificial
-  waiting processes to keep the session alive.
-- Do not repeatedly invoke the model merely to check progress.
-- After completion, verify execution status and output integrity
-  before interpreting results or reporting an analysis as complete.
-- If completion cannot be confirmed, report the work as incomplete.
+For scientific computations in non-interactive Claude Code (-p):
+- Execute scientific Python scripts in the foreground.
+- Never leave a required computation running when a specialist
+  returns to the Coordinator or ends its turn.
+- For lengthy computations, request an appropriate Bash timeout
+  within the configured runtime limits.
+- Do not use artificial sleep commands or polling to wait.
+- Verify exit status and output integrity before reporting completion.
+- If a computation times out, report it as incomplete and preserve
+  existing artifacts rather than claiming successful execution.
 
 For scientific literature retrieval:
 - After two consecutive HTTP 502 or equivalent gateway failures,
