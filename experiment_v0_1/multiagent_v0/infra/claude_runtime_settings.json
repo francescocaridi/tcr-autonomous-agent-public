@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "blockReadsOutsideWorkingDirectories": true,
+    "blockWritesOutsideWorkingDirectories": true,
+    "deny": [
+      "WebFetch",
+      "WebSearch"
+    ],
+    "allow": [
+      "mcp__tcr_literature__literature_search"
+    ]
+  },
+  "sandbox": {
+    "enabled": true,
+    "failIfUnavailable": true,
+    "allowUnsandboxedCommands": false,
+    "autoAllowBashIfSandboxed": true,
+    "filesystem": {
+      "denyRead": [
+        "~/.claude",
+        "~/.claude.json",
+        "~/.ssh",
+        "~/.aws",
+        "~/.local/share/tcr-claude-auth"
+      ]
+    },
+    "network": {
+      "allowedDomains": []
+    }
+  }
+}

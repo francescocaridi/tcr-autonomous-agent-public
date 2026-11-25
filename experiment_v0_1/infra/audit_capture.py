@@ -82,8 +82,10 @@ def main():
             event_count += 1
             event_types.add(event["type"])
 
-            if isinstance(event.get("sessionID"), str):
-                session_ids.add(event["sessionID"])
+            for key in ("sessionID", "session_id"):
+                session_id = event.get(key)
+                if isinstance(session_id, str) and session_id:
+                    session_ids.add(session_id)
 
         output.flush()
         os.fsync(output.fileno())

@@ -9,7 +9,7 @@ STAGE="${1:?Provide an empty staging directory}"
 VERSION="${2:-v0}"
 
 case "$VERSION" in
-  v0|v1) ;;
+  v0|v1|v2) ;;
   *)
     echo "Unsupported pilot version: $VERSION" >&2
     exit 1
@@ -67,10 +67,10 @@ budgets = {
     "tcr-ma-coordinator": 24,
     "tcr-ma-biology": 12,
     "tcr-ma-statistics": 24,
-    "tcr-ma-reviewer": 20 if version == "v1" else 8,
+    "tcr-ma-reviewer": 20 if version in ("v1", "v2") else 8,
 }
 
-model = "opencode/deepseek-v4.1-flash-free"
+model = "claude-agent/sonnet"
 
 for name, steps in budgets.items():
     path = stage / ".opencode/agents" / f"{name}.md"

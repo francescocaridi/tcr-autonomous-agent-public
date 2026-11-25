@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+import json
+import sys
+from pathlib import Path
+
+root = Path(__file__).resolve().parent.parent
+destination = Path(sys.argv[1]).resolve()
+version = sys.argv[2] if len(sys.argv) > 2 else "v1"
+if version not in ("v0", "v1", "v2"):
+    raise SystemExit(f"Unsupported version: {version}")
+
+if destination.exists():
+    raise SystemExit("Destination already exists; refusing overwrite.")
+
+destination.mkdir(parents=True)
+
+roles = {
+    "biology": ["Read", "Grep", "Glob", "Write", "Edit", "mcp__tcr_literature__literature_search"],
+    "statistics": ["Read", "Grep", "Glob", "Write", "Edit", "Bash"],
+    "reviewer": ["Read", "Grep", "Glob"],
+}
+
+agents = {}
+
+def load(role):
+    path = root / ".opencode/agents" / f"tcr-ma-{role}.md"
+    text = path.read_text()
+    if not text.startswith("---\n") or "\n---\n" not in text:
+        raise RuntimeError(f"Invalid agent source: {role}")
+    body = text.split("\n---\n", 1)[1]
+
+    if version == "v2":
+        body += (
+            "\n\n## V2 experiment-specific context\n"
+            "Follow /workspace/protocols/multiagent_pilot_v2.md.\n"
+            "The only authorized dataset is "
+            "/workspace/data/discovery_320/.\n"
+            "It contains 320 balanced repertoires; "
+            "sequence input is junction_aa only.\n"
+            "The reserved holdout and historical results "
+            "are unavailable and prohibited.\n"
+            "This runtime uses Claude Code on WSL with "
+            "Bubblewrap filesystem mounts.\n"
+            "Do not assume legacy Docker agent resource limits "
+            "or OpenCode frontmatter permissions apply.\n"
+            "Respect the role-specific output boundaries "
+            "specified by the current protocol.\n"
+        )
+
+    return body
+
+for role, tools in roles.items():
+    agents[f"tcr-ma-{role}"] = {
+        "maxTurns": {"biology": 12, "statistics": 24, "reviewer": 20}[role],
+        "description": f"TCR {role} scientific specialist",
+        "prompt": load(role),
+        "tools": tools,
+    }
+
+agents["tcr-ma-coordinator"] = {
+    "description": "Coordinates scientific investigation and specialist reviews",
+    "prompt": load("coordinator"),
+    "tools": [
+        "Read", "Grep", "Glob", "Write", "Edit",
+        "Agent(tcr-ma-biology,tcr-ma-statistics,tcr-ma-reviewer)"
+    ],
+    "maxTurns": 24,
+}
+
+(destination / "agents.json").write_text(
+    json.dumps(agents, indent=2) + "\n"
+)
+
+(destination / "coordinator.txt").write_text(
+    load("coordinator")
+)
+
+print("Coordinator: original scientific instructions")
+for name in agents:
+    print(f"{name}: original scientific instructions")
+print("Claude Code runtime configuration prepared.")
+print("No models executed.")

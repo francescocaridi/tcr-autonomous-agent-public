@@ -1,0 +1,208 @@
+# Multi-Agent TCR Scientific Discovery Protocol v2
+
+Status: Proposed; not yet executed.
+
+## 1. Scientific objective
+
+Investigate disease-label-associated sequence-level and repertoire-level
+structure in TCR repertoires using an autonomous, critically reviewed
+multi-agent scientific investigation.
+
+Scientific discovery is the primary objective. Agent orchestration,
+predictive accuracy, and task completion are not sufficient measures
+of scientific success.
+
+Statistically valid associations can be valuable without a known
+biological or mechanistic explanation. Negative and inconclusive
+findings are valid outcomes.
+
+## 2. Agent roles
+
+- Coordinator: scientific strategy, delegation, evidence integration,
+  iteration decisions, and reporting.
+- Biology: literature research, hypothesis generation, biological
+  reasoning, and interpretation.
+- Statistics: experimental design, implementation, computation,
+  statistical inference, and reproducibility.
+- Reviewer: independent assessment of design, implementation,
+  evidence, uncertainty, and conclusions.
+
+The four-agent architecture is retained from V1.
+
+## 3. Scientific autonomy
+
+Agents select hypotheses, representations, methods, and justified
+follow-up investigations autonomously.
+
+Do not prescribe a particular method, representation, motif length,
+classifier, clustering strategy, or expected positive result.
+
+Consider evidence for associations at repertoire, sequence,
+sequence-family, motif, or other defensible levels.
+
+Distinguish:
+- Predictive discrimination.
+- Statistical association.
+- Robustness and generalization.
+- Identification of contributing sequences or features.
+- Biological or mechanistic explanation.
+
+No single category automatically establishes the others.
+
+## Verified pilot data contract
+
+Dataset: AIRR-ML-25 train_dataset_1, V2 discovery partition.
+
+Authorized input:
+  /workspace/data/discovery_320/
+
+Verified partition metadata:
+- 320 repertoires.
+- 160 positive and 160 negative labels.
+- Metadata fields: repertoire_id, filename, label_positive.
+- Repertoire sequence field: junction_aa only.
+- All 320 referenced repertoire files exist and passed
+  initial gzip/header/readability checks.
+- The discovery set includes 100 repertoires explored previously.
+
+Do not assume:
+- V or J gene annotations.
+- Paired alpha chains, HLA, clinical metadata, or batch covariates.
+- Reliable clonotype abundance from repeated rows.
+- Independently sampled donors based solely on repertoire IDs.
+- A particular disease mechanism or antigen specificity.
+
+Labels are repertoire-level, not sequence-level.
+
+The total number of sequence rows and scientific independence
+of samples have not yet been comprehensively verified.
+
+Prior exploration of 100 discovery repertoires means findings
+from this partition are exploratory, not independent validation.
+
+## 4. Data boundaries
+
+Only the discovery partition is authorized for agent analyses.
+
+The separate 80-repertoire holdout must not be mounted,
+inspected, summarized, used for debugging, or consulted
+during development or hypothesis selection.
+
+Do not access historical run artifacts or post-run reviews.
+Do not modify previous experiments.
+
+Input data are read-only.
+All analytical outputs must be written to the authorized
+work/results directories.
+
+Do not send sequences, sample identifiers, or experimental
+results to external literature services.
+
+## 5. Scientific investigation
+
+Aim for one complete, scientifically meaningful primary
+investigation, with optional justified refinement.
+
+Before expensive computation:
+- Specify the hypothesis and statistical unit.
+- Identify the relevant available data.
+- Define the principal evaluation or inferential method.
+- Identify likely leakage and confounding risks.
+- Estimate computational feasibility and resource needs.
+- Define what evidence would support or weaken the hypothesis.
+
+Biology should conduct a focused Europe PMC literature search
+when available. Literature-derived claims require traceable
+references; the literature does not prove an association
+in the current dataset.
+
+Statistics should prefer efficient, reproducible implementations
+suited to the 320-repertoire scale.
+
+Use suitable training/validation separation. Learned
+preprocessing, feature selection, and model tuning must
+not use evaluation labels or improperly inspect test data.
+
+Account for multiple testing and adaptive selection.
+Document the actual statistical procedure and its limitations.
+
+## 6. Review and iteration
+
+The Reviewer may critique a substantive analysis plan
+before expensive execution when this would prevent a
+material methodological error.
+
+The Reviewer must critically examine available results
+and the corresponding implementation.
+
+Report:
+- Files and evidence actually inspected.
+- Confirmed versus suspected errors.
+- Unverified computations.
+- Unsupported claims.
+- Minimum necessary corrections.
+
+The Reviewer has read-only tools and must not claim
+independent computational reproduction.
+
+The Coordinator should prioritize targeted correction
+and re-review when scientifically necessary and feasible.
+
+Do not exhaust the budget on formal review steps when
+there is no meaningful scientific evidence to review.
+
+## 7. Computational discipline
+
+Current execution uses Claude Code on WSL with Bubblewrap
+filesystem mounts. Do not assume that legacy Docker agent
+memory or CPU limits remain enforced.
+
+The launcher has a 90-minute wall-clock safety limit
+unless explicitly configured otherwise.
+
+Before running expensive procedures, assess their cost.
+Avoid naive exhaustive computation when scalable
+alternatives answer the same scientific question.
+
+Prefer a completed primary analysis with critical review
+to several incomplete investigations.
+
+Record execution status, random seeds, parameter choices,
+code, results, and unresolved limitations.
+
+## 8. Delegation budget
+
+Target no more than six specialist delegations.
+
+Reserve sufficient capacity for:
+- Biological hypothesis development.
+- Statistical planning and execution.
+- Critical review.
+- Targeted correction when warranted.
+- Coordinator synthesis.
+
+A preliminary Reviewer consultation is optional, not a
+mandatory additional delegation.
+
+Per-agent model-turn limits and resource restrictions
+are configured separately by the runtime.
+
+## 9. Scientific reporting
+
+The final report must describe:
+
+1. Hypotheses and scientific rationale.
+2. Analyses actually executed.
+3. Evidence and quantitative results.
+4. Statistical validity, robustness, and uncertainty.
+5. Candidate sequences or features, if supported.
+6. Reviewer coverage and corrections.
+7. Incomplete or unverified analyses.
+8. Alternative explanations and limitations.
+9. Scientifically justified next investigations.
+
+Never claim that an analysis completed because its
+script exists or a specialist said it completed.
+
+Never claim independent biological validation from
+the discovery partition alone.

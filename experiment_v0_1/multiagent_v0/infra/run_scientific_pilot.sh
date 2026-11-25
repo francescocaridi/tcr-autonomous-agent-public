@@ -2,23 +2,25 @@
 set -euo pipefail
 
 # Multi-agent scientific pilot launcher (separate from historic single-agent runs).
-# DEFAULT IS OFFLINE. Only --run invokes DeepSeek.
+# DEFAULT IS OFFLINE. Only --run invokes Claude.
 MODE="${1:---check}"
 case "$MODE" in
   --check|--run) ;;
-  *) echo "Usage: bash $0 [--check|--run] [v0|v1]" >&2; exit 2 ;;
+  *) echo "Usage: bash $0 [--check|--run] [v0|v1|v2]" >&2; exit 2 ;;
 esac
 
 PILOT_VERSION="${2:-v0}"
 case "$PILOT_VERSION" in
-  v0|v1) ;;
+  v0|v1|v2) ;;
   *) echo "Unsupported pilot version: $PILOT_VERSION" >&2; exit 2 ;;
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
 ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
 PROTOCOL_SOURCE="$ROOT/multiagent_pilot_${PILOT_VERSION}.md"
-if [[ "$PILOT_VERSION" == v1 ]]; then
+if [[ "$PILOT_VERSION" == v2 ]]; then
+  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v2.txt"
+elif [[ "$PILOT_VERSION" == v1 ]]; then
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v1.txt"
 else
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt.txt"
@@ -28,9 +30,36 @@ EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
 HISTORIC="$EXP_ROOT/infra/run_scientific_0_2c_web.sh"
 SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
-INPUT="$EXP_ROOT/data/experiment_0_2_input"
-MODEL="opencode/deepseek-v4.1-flash-free"
-IMAGE="tcr-opencode-ma:2.0.18-rg"
+if [[ "$PILOT_VERSION" == v2 ]]; then
+  INPUT="$HOME/tcr_airrml25_discovery_320"
+  DATA_MOUNT="/workspace/data/discovery_320"
+else
+  INPUT="$EXP_ROOT/data/experiment_0_2_input"
+  DATA_MOUNT="/workspace/data/experiment_0_2_input"
+fi
+MODEL="sonnet"
+IMAGE="tcr-opencode-ma:2.3.2-claude"
+
+# Scientific Python environment: V2 only.
+V2_BWRAP_ARGS=()
+if [[ "$PILOT_VERSION" == v2 ]]; then
+  V2_ENV="$HOME/tcr_science_v2_env"
+
+  if [[ ! -x "$V2_ENV/bin/python" ]]; then
+    echo "V2 scientific environment missing: $V2_ENV" >&2
+    exit 1
+  fi
+
+  V2_BWRAP_ARGS=(
+    --ro-bind "$V2_ENV" "$V2_ENV"
+    --setenv PATH "$V2_ENV/bin:/usr/local/bin:/usr/bin:/bin"
+    --setenv VIRTUAL_ENV "$V2_ENV"
+    --setenv PYTHONDONTWRITEBYTECODE 1
+    --setenv OPENBLAS_NUM_THREADS 2
+    --setenv OMP_NUM_THREADS 2
+  )
+fi
+
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
 MAX_RUNTIME_SECONDS="${TCR_MA_MAX_RUNTIME_SECONDS:-5400}"
 RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_ma_scientific_$$"
@@ -43,10 +72,15 @@ PROXY="tcr_ma_scientific_proxy_$$"
 GATEWAY="tcr_ma_scientific_gateway_$$"
 AGENT_BOX="tcr_ma_scientific_agent_$$"
 MONITOR_PID=""
+MCP_PID=""
 MONITOR_DIR=""
 
 cleanup() {
   status=$?
+  if [[ -n "$MCP_PID" ]]; then
+    kill "$MCP_PID" 2>/dev/null || true
+    wait "$MCP_PID" 2>/dev/null || true
+  fi
   if [[ -n "$MONITOR_PID" ]]; then
     kill "$MONITOR_PID" 2>/dev/null || true
     wait "$MONITOR_PID" 2>/dev/null || true
@@ -128,7 +162,7 @@ fi
 
 # Stage independently of historical agents and without copying any dataset.
 bash "$STAGER" "$STAGE" "$PILOT_VERSION"
-mkdir -p "$STAGE/data/experiment_0_2_input" "$STAGE/work" "$STAGE/results"
+mkdir -p "$STAGE/${DATA_MOUNT#/workspace/}" "$STAGE/work" "$STAGE/results"
 cp "$PROMPT_SOURCE" "$STAGE/scientific_pilot_prompt.txt"
 
 python3 - "$STAGE" "$INPUT" "$PILOT_VERSION" <<'PY_CHECK'
@@ -146,7 +180,7 @@ assert f'/workspace/protocols/multiagent_pilot_{version}.md' in (
 reviewer = (
     stage / '.opencode/agents/tcr-ma-reviewer.md'
 ).read_text()
-assert f"steps: {20 if version == 'v1' else 8}" in reviewer
+assert f"steps: {20 if version in ('v1', 'v2') else 8}" in reviewer
 config = json.loads((stage / 'opencode.json').read_text())
 assert config.get('default_agent') == 'tcr-ma-coordinator'
 assert 'tcr_literature' in config.get('mcp', {}).get('servers', {})
@@ -156,8 +190,12 @@ with gzip.open(data / 'metadata.csv.gz', 'rt', newline='') as stream:
     reader = csv.DictReader(stream)
     assert set(reader.fieldnames or []) == {'repertoire_id', 'filename', 'label_positive'}
     rows = list(reader)
-assert len(rows) == 100
-assert sorted(row['label_positive'] for row in rows).count('True') == 50
+expected_total = 320 if version == 'v2' else 100
+expected_class = 160 if version == 'v2' else 50
+assert len(rows) == expected_total
+assert len({row['repertoire_id'] for row in rows}) == expected_total
+assert sum(row['label_positive'] == 'True' for row in rows) == expected_class
+assert sum(row['label_positive'] == 'False' for row in rows) == expected_class
 assert all(Path(row['filename']).name == row['filename'] and
            (data / row['filename']).is_file() for row in rows)
 print('Scientific staging and dataset metadata: OK')
@@ -167,7 +205,7 @@ PY_CHECK
 if [[ "$MODE" == --check ]]; then
   printf 'OFFLINE CHECK PASSED.\n'
   printf 'Model: %s\nImage: %s\n' "$MODEL" "$IMAGE"
-  printf 'Dataset mount (future --run): %s -> /workspace/data/experiment_0_2_input (read-only)\n' "$INPUT"
+  printf 'Dataset mount (future --run): %s -> %s (read-only)\n' "$INPUT" "$DATA_MOUNT"
   printf 'Outputs (future --run): %s/work|results/runs/<run_id>\n' "$ROOT"
   printf 'Run limit: %s seconds; agent step limits remain per session, not a global model-call cap.\n' "$MAX_RUNTIME_SECONDS"
   printf 'NO Docker containers, NO model calls, NO dataset analyses.\n'
@@ -193,51 +231,10 @@ if 'class ProxyHandler' not in proxy or 'ALLOWED' not in proxy:
 Path(sys.argv[2]).write_text(proxy + '\n')
 PY_PROXY
 
-# Initialize a fresh temporary OpenCode state without a valid model call.
-STATE="$(mktemp -d /tmp/tcr-ma-model-state.XXXXXXXX)"
-(
-  cd /tmp
-  XDG_DATA_HOME="$STATE" opencode run --standalone \
-    --model tcr-bootstrap/does-not-exist --format json \
-    'Initialize temporary OpenCode database only.' >/dev/null 2>&1 || true
-)
-DB="$STATE/opencode/opencode.db"
-[[ -f "$DB" ]] || { echo 'Temporary OpenCode database missing' >&2; exit 1; }
-
-# Copy only the cached model catalog and active provider credential.
-# Never mount the user's original OpenCode profile into Docker.
-python3 - "$HOME/.local/share/opencode/opencode.db" "$DB" <<'PY_STATE'
-import os
-import sqlite3
-import sys
-from pathlib import Path
-source, target = map(Path, sys.argv[1:])
-if not source.is_file() or not target.is_file():
-    raise SystemExit('OpenCode catalog or temporary database missing')
-with sqlite3.connect(f'file:{source}?mode=ro', uri=True) as src:
-    src.row_factory = sqlite3.Row
-    with sqlite3.connect(target) as dst:
-        for table, query in (
-            ('kv', "SELECT * FROM kv WHERE key='models-dev:catalog'"),
-            ('credential', "SELECT * FROM credential WHERE integration_id='opencode' ORDER BY active DESC, time_updated DESC LIMIT 1"),
-        ):
-            src_cols = {r[1] for r in src.execute(f'PRAGMA table_info({table})')}
-            dst_cols = [r[1] for r in dst.execute(f'PRAGMA table_info({table})')]
-            if not dst_cols or not set(dst_cols).issubset(src_cols):
-                raise RuntimeError(f'Incompatible SQLite table: {table}')
-            row = src.execute(query).fetchone()
-            if row is None:
-                raise RuntimeError(f'Missing OpenCode row: {table}')
-            columns = ','.join('"'+col+'"' for col in dst_cols)
-            marks = ','.join('?' for _ in dst_cols)
-            dst.execute(
-                f'INSERT OR REPLACE INTO {table} ({columns}) VALUES ({marks})',
-                [row[col] for col in dst_cols],
-            )
-        dst.commit()
-os.chmod(target, 0o600)
-print('Fresh OpenCode model state prepared.')
-PY_STATE
+# Prepare private temporary OpenCode state for Claude Agent.
+# Claude authentication will be configured separately.
+STATE="$(mktemp -d /tmp/tcr-ma-claude-state.XXXXXXXX)"
+chmod 700 "$STATE"
 
 # The agent has no direct internet path. Provider and scientific literature
 # access go through separate dual-homed sidecars.
@@ -249,7 +246,7 @@ docker run -d \
   --pids-limit 64 --memory 128m --user 1000:1000 \
   --tmpfs /tmp:rw,nosuid,size=16m \
   --mount "type=bind,src=$STAGE/provider_proxy.py,dst=/proxy.py,readonly" \
-  --env TCR_ALLOWED_HOSTS=opencode.ai,models.dev,models.opencode.ai \
+  --env TCR_ALLOWED_HOSTS=opencode.ai,models.dev,models.opencode.ai,api.anthropic.com,claude.ai,claude.com,platform.claude.com \
   "$IMAGE" python3 -u /proxy.py >/dev/null
 docker network connect bridge "$PROXY"
 
@@ -285,6 +282,87 @@ else:
     raise RuntimeError('Europe PMC gateway health failed')
 PY_GATEWAY
 
+# The Docker MCP bridge runs on the host side of Bubblewrap.
+# Claude connects only to a restricted Unix socket.
+cat > "$STAGE/claude_mcp_host_bridge.sh" <<'SH_MCP_BRIDGE'
+#!/usr/bin/env bash
+set -euo pipefail
+
+exec docker run --rm -i \
+  --network "$TCR_MCP_NETWORK" \
+  --read-only \
+  --cap-drop ALL \
+  --security-opt no-new-privileges \
+  --pids-limit 32 \
+  --memory 128m \
+  --user 1000:1000 \
+  --tmpfs /tmp:rw,nosuid,size=16m \
+  --mount "type=bind,src=$TCR_MCP_SOURCE,dst=/mcp.py,readonly" \
+  "$TCR_MCP_IMAGE" python3 -u /mcp.py
+SH_MCP_BRIDGE
+
+chmod 700 "$STAGE/claude_mcp_host_bridge.sh"
+
+MCP_SOCKET="$STATE/literature.sock"
+
+TCR_MCP_NETWORK="$NETWORK" \
+TCR_MCP_SOURCE="$STAGE/tools/literature_mcp.py" \
+TCR_MCP_IMAGE="$IMAGE" \
+  socat \
+    "UNIX-LISTEN:$MCP_SOCKET,fork,mode=0600" \
+    "EXEC:$STAGE/claude_mcp_host_bridge.sh,pipes" \
+    2>"$STATE/mcp_bridge.log" &
+
+MCP_PID=$!
+
+for attempt in {1..30}; do
+  [[ -S "$MCP_SOCKET" ]] && break
+  sleep 0.1
+done
+
+[[ -S "$MCP_SOCKET" ]] || {
+  echo "Claude MCP socket failed to start" >&2
+  exit 1
+}
+
+python3 - "$STAGE/claude_mcp.json" <<'PY_CLAUDE_MCP_CONFIG'
+import json
+import sys
+from pathlib import Path
+
+config = {
+    "mcpServers": {
+        "tcr_literature": {
+            "type": "stdio",
+            "command": "socat",
+            "args": [
+                "-",
+                "UNIX-CONNECT:/run/tcr/literature.sock"
+            ]
+        }
+    }
+}
+
+Path(sys.argv[1]).write_text(
+    json.dumps(config, indent=2) + "\n"
+)
+PY_CLAUDE_MCP_CONFIG
+
+echo "Claude MCP bridge: configured"
+
+# Prepare Claude Code agents and settings from the existing sources.
+[[ -x "$HOME/.local/bin/claude" ]] || {
+  echo "Claude Code executable missing" >&2
+  exit 1
+}
+[[ -d "$HOME/.claude" && -f "$HOME/.claude.json" ]] || {
+  echo "WSL Claude login missing" >&2
+  exit 1
+}
+
+python3 "$HERE/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
+cp "$HERE/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
 printf 'Persistent work: %s\nPersistent results: %s\n' "$WORK" "$RESULTS"
@@ -292,65 +370,56 @@ printf 'No holdout or historical results are mounted.\n'
 printf 'Wall-clock timeout: %s seconds. This is NOT a hard token or request cap.\n' "$MAX_RUNTIME_SECONDS"
 
 mkdir -p -- "$AUDIT_ROOT"
-MONITOR_DIR="$(mktemp -d "$AUDIT_ROOT/.monitor-${RUN_ID}.XXXXXXXX")"
-
-(
-  printf 'timestamp_utc|state|cpu|memory|pids\n' \
-    > "$MONITOR_DIR/resources.log"
-
-  while true; do
-    now="$(date -u +%Y-%m-%dT%H:%M:%SZ)"
-
-    if [[ "$(docker inspect --format '{{.State.Running}}' "$AGENT_BOX" 2>/dev/null)" == true ]]; then
-      sample="$(timeout 6s docker stats --no-stream \
-        --format '{{.CPUPerc}}|{{.MemUsage}}|{{.PIDs}}' \
-        "$AGENT_BOX" 2>/dev/null)" || sample="unavailable|unavailable|unavailable"
-
-      printf '%s|running|%s\n' "$now" "$sample" \
-        >> "$MONITOR_DIR/resources.log"
-
-      {
-        printf '\n=== %s ===\n' "$now"
-        timeout 6s docker top "$AGENT_BOX" \
-          -eo pid,comm,etime 2>&1 || true
-      } >> "$MONITOR_DIR/processes.log"
-    else
-      printf '%s|not-running|||\n' "$now" \
-        >> "$MONITOR_DIR/resources.log"
-    fi
-
-    sleep 15
-  done
-) >/dev/null 2>&1 &
-
-MONITOR_PID=$!
+# Docker-agent resource monitoring does not apply to WSL Claude Code.
+# The audit supervisor still captures events and process exit status.
 
 set +e
 timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \
   bash "$SUPERVISOR" "$AUDIT_ROOT" "$RUN_ID" -- \
-    docker run --rm \
-      --name "$AGENT_BOX" --network "$NETWORK" \
-      --read-only --cap-drop ALL --security-opt no-new-privileges \
-      --pids-limit 128 --memory 2g --user 1000:1000 \
-      --tmpfs /tmp:rw,nosuid,size=256m \
-      --tmpfs /home/agent:rw,nosuid,uid=1000,gid=1000,mode=0700,size=256m \
-      --mount "type=bind,src=$STAGE,dst=/workspace,readonly" \
-      --mount "type=bind,src=$INPUT,dst=/workspace/data/experiment_0_2_input,readonly" \
-      --mount "type=bind,src=$WORK,dst=/workspace/work" \
-      --mount "type=bind,src=$RESULTS,dst=/workspace/results" \
-      --mount "type=bind,src=$STATE,dst=/opencode-data" \
-      --env HOME=/home/agent \
-      --env XDG_DATA_HOME=/opencode-data \
-      --env XDG_CONFIG_HOME=/home/agent/.config \
-      --env XDG_CACHE_HOME=/home/agent/.cache \
-      --env OPENCODE_CONFIG=/workspace/opencode.json \
-      --env HTTP_PROXY=http://tcr-proxy:3128 \
-      --env HTTPS_PROXY=http://tcr-proxy:3128 \
-      --env NO_PROXY=localhost,127.0.0.1,::1,literature-gateway \
-      --workdir /workspace \
-      "$IMAGE" opencode run --standalone \
-        --agent tcr-ma-coordinator --model "$MODEL" \
-        --format json --title "TCR multi-agent scientific pilot $RUN_ID" \
+    bwrap --die-with-parent \
+      --unshare-pid \
+      --tmpfs / \
+      --ro-bind /usr /usr \
+      --ro-bind /etc /etc \
+      --dir /mnt \
+      --dir /mnt/wsl \
+      --ro-bind "$(readlink -f /etc/resolv.conf)" /mnt/wsl/resolv.conf \
+      --symlink usr/bin /bin \
+      --symlink usr/lib /lib \
+      --symlink usr/lib64 /lib64 \
+      --dev-bind /dev /dev \
+      --proc /proc \
+      --tmpfs /tmp \
+      --dir /home \
+      --dir "$HOME" \
+      "${V2_BWRAP_ARGS[@]}" \
+      --dir /opt \
+      --ro-bind "$(readlink -f "$HOME/.local/bin/claude")" /opt/claude \
+      --dir /run \
+      --bind "$STATE" /run/tcr \
+      --dir /workspace \
+      --ro-bind "$STAGE" /workspace \
+      --ro-bind "$INPUT" "$DATA_MOUNT" \
+      --bind "$WORK" /workspace/work \
+      --bind "$RESULTS" /workspace/results \
+      --bind "$HOME/.claude" "$HOME/.claude" \
+      --bind "$HOME/.claude.json" "$HOME/.claude.json" \
+      --chdir /workspace \
+      --setenv DISABLE_AUTOUPDATER 1 \
+      /opt/claude --restricted -p \
+        --agent tcr-ma-coordinator \
+        --agents /workspace/claude_runtime/agents.json \
+        --model sonnet \
+        --max-turns 24 \
+        --tools "Agent,Read,Grep,Glob,Write,Edit,Bash" \
+        --settings /workspace/claude_runtime_settings.json \
+        --strict-mcp-config \
+        --mcp-config /workspace/claude_mcp.json \
+        --permission-mode acceptEdits \
+        --no-session-persistence \
+        --output-format stream-json \
+        --forward-subagent-text \
+        --verbose \
         "$(cat "$STAGE/scientific_pilot_prompt.txt")"
 run_status=$?
 set -e
@@ -358,6 +427,10 @@ set -e
 AUDIT_DIR="$AUDIT_ROOT/$RUN_ID"
 mkdir -p "$AUDIT_DIR"
 cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
+cp "$STAGE/claude_runtime/agents.json" "$AUDIT_DIR/runtime_claude_agents.json"
+cp "$STAGE/claude_runtime_settings.json" "$AUDIT_DIR/runtime_claude_settings.json"
+cp "$STAGE/claude_mcp.json" "$AUDIT_DIR/runtime_claude_mcp.json"
+cp "$HERE/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
 cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"
@@ -385,28 +458,12 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
     runtime_literature_mcp.py runtime_europepmc_gateway.py \
     runtime_provider_proxy.py provider_proxy.log literature_gateway.log \
     experiment_manifest.txt > manifest.sha256
+  sha256sum runtime_claude_agents.json runtime_claude_settings.json \
+    runtime_claude_mcp.json runtime_claude_adapter.py >> manifest.sha256
 )
 
-# Preserve the parent session export if possible; raw supervisor events remain authoritative.
-if [[ -f "$AUDIT_DIR/agent_events.jsonl" ]]; then
-  SESSION_ID="$(python3 - "$AUDIT_DIR/agent_events.jsonl" <<'PY_SESSION'
-import json, sys
-session = ''
-for line in open(sys.argv[1]):
-    try:
-        event = json.loads(line)
-    except json.JSONDecodeError:
-        continue
-    session = event.get('sessionID') or session
-print(session)
-PY_SESSION
-)"
-  if [[ -n "$SESSION_ID" ]]; then
-    XDG_DATA_HOME="$STATE" opencode session export --standalone "$SESSION_ID" \
-      > "$AUDIT_DIR/session_export.json" || \
-      echo 'Warning: session export unavailable; raw events are preserved.' >&2
-  fi
-fi
+# Claude stream-json events are preserved by the audit supervisor.
+# Session persistence is disabled for this pilot.
 
 printf 'Run exit status: %s\n' "$run_status"
 printf 'Audit preserved: %s\n' "$AUDIT_DIR"
