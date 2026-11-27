@@ -6,19 +6,21 @@ set -euo pipefail
 MODE="${1:---check}"
 case "$MODE" in
   --check|--run) ;;
-  *) echo "Usage: bash $0 [--check|--run] [v0|v1|v2]" >&2; exit 2 ;;
+  *) echo "Usage: bash $0 [--check|--run] [v0|v1|v2|v3]" >&2; exit 2 ;;
 esac
 
 PILOT_VERSION="${2:-v0}"
 case "$PILOT_VERSION" in
-  v0|v1|v2) ;;
+  v0|v1|v2|v3) ;;
   *) echo "Unsupported pilot version: $PILOT_VERSION" >&2; exit 2 ;;
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
 ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
 PROTOCOL_SOURCE="$ROOT/multiagent_pilot_${PILOT_VERSION}.md"
-if [[ "$PILOT_VERSION" == v2 ]]; then
+if [[ "$PILOT_VERSION" == v3 ]]; then
+  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v3.txt"
+elif [[ "$PILOT_VERSION" == v2 ]]; then
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v1.txt"
@@ -30,7 +32,10 @@ EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
 HISTORIC="$EXP_ROOT/infra/run_scientific_0_2c_web.sh"
 SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
-if [[ "$PILOT_VERSION" == v2 ]]; then
+if [[ "$PILOT_VERSION" == v3 ]]; then
+  INPUT="$EXP_ROOT/data/experiment_0_2_input"
+  DATA_MOUNT="/workspace/data/benchmark_100"
+elif [[ "$PILOT_VERSION" == v2 ]]; then
   INPUT="$HOME/tcr_airrml25_discovery_320"
   DATA_MOUNT="/workspace/data/discovery_320"
 else
@@ -40,10 +45,10 @@ fi
 MODEL="sonnet"
 IMAGE="tcr-opencode-ma:2.3.2-claude"
 
-# Scientific Python environment: V2 only.
+# Scientific Python environment: V2 and V3.
 V2_BWRAP_ARGS=()
 V2_CLAUDE_ARGS=()
-if [[ "$PILOT_VERSION" == v2 ]]; then
+if [[ "$PILOT_VERSION" == v2 || "$PILOT_VERSION" == v3 ]]; then
   V2_ENV="$HOME/tcr_science_v2_env"
   V2_CLAUDE_ARGS=(--add-dir "$V2_ENV")
 
@@ -66,7 +71,10 @@ if [[ "$PILOT_VERSION" == v2 ]]; then
 fi
 
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-if [[ "$PILOT_VERSION" == v2 ]]; then
+if [[ "$PILOT_VERSION" == v3 ]]; then
+  DEFAULT_MAX_RUNTIME_SECONDS=10800
+  COORDINATOR_MAX_TURNS=72
+elif [[ "$PILOT_VERSION" == v2 ]]; then
   DEFAULT_MAX_RUNTIME_SECONDS=7200
   COORDINATOR_MAX_TURNS=48
 else
@@ -192,7 +200,7 @@ assert f'/workspace/protocols/multiagent_pilot_{version}.md' in (
 reviewer = (
     stage / '.opencode/agents/tcr-ma-reviewer.md'
 ).read_text()
-assert f"steps: {20 if version in ('v1', 'v2') else 8}" in reviewer
+assert f"steps: {20 if version in ('v1', 'v2', 'v3') else 8}" in reviewer
 config = json.loads((stage / 'opencode.json').read_text())
 assert config.get('default_agent') == 'tcr-ma-coordinator'
 assert 'tcr_literature' in config.get('mcp', {}).get('servers', {})

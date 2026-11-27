@@ -9,7 +9,7 @@ STAGE="${1:?Provide an empty staging directory}"
 VERSION="${2:-v0}"
 
 case "$VERSION" in
-  v0|v1|v2) ;;
+  v0|v1|v2|v3) ;;
   *)
     echo "Unsupported pilot version: $VERSION" >&2
     exit 1
@@ -41,8 +41,8 @@ cp "$ROOT/opencode.json" "$STAGE/opencode.json"
 cp "$PROTOCOL" "$STAGE/protocols/"
 cp "$BACKGROUND" "$STAGE/background/"
 
-# V2-only offline scientific literature. Staged read-only in Bubblewrap.
-if [[ "$VERSION" == v2 ]]; then
+# V2/V3 offline scientific literature. Staged read-only in Bubblewrap.
+if [[ "$VERSION" == v2 || "$VERSION" == v3 ]]; then
   LIT_SOURCE="$EXP_ROOT/background/literature_v1/text"
   LIT_STAGE="$STAGE/background/literature"
   mkdir -p "$LIT_STAGE"
@@ -78,7 +78,7 @@ budgets = {
     "tcr-ma-coordinator": 24,
     "tcr-ma-biology": 12,
     "tcr-ma-statistics": 24,
-    "tcr-ma-reviewer": 20 if version in ("v1", "v2") else 8,
+    "tcr-ma-reviewer": 20 if version in ("v1", "v2", "v3") else 8,
 }
 
 model = "claude-agent/sonnet"

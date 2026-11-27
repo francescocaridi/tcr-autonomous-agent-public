@@ -6,7 +6,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 destination = Path(sys.argv[1]).resolve()
 version = sys.argv[2] if len(sys.argv) > 2 else "v1"
-if version not in ("v0", "v1", "v2"):
+if version not in ("v0", "v1", "v2", "v3"):
     raise SystemExit(f"Unsupported version: {version}")
 
 if destination.exists():
@@ -29,13 +29,18 @@ def load(role):
         raise RuntimeError(f"Invalid agent source: {role}")
     body = text.split("\n---\n", 1)[1]
 
-    if version == "v2":
+    if version in ("v2", "v3"):
+        dataset_path = (
+            "/workspace/data/discovery_320/"
+            if version == "v2"
+            else "/workspace/data/benchmark_100/"
+        )
         body += (
-            "\n\n## V2 experiment-specific context\n"
-            "Follow /workspace/protocols/multiagent_pilot_v2.md.\n"
+            f"\n\n## {version.upper()} experiment-specific context\n"
+            f"Follow /workspace/protocols/multiagent_pilot_{version}.md.\n"
             "The only authorized dataset is "
-            "/workspace/data/discovery_320/.\n"
-            "It contains 320 balanced repertoires; "
+            f"{dataset_path}.\n"
+            f"It contains {320 if version == 'v2' else 100} balanced repertoires; "
             "sequence input is junction_aa only.\n"
             "The reserved holdout and historical results "
             "are unavailable and prohibited.\n"
@@ -47,9 +52,9 @@ def load(role):
             "specified by the current protocol.\n"
         )
 
-    if version == "v2" and role == "statistics":
+    if version in ("v2", "v3") and role == "statistics":
         body += (
-            "\n\n## V2 scientific Python runtime\n"
+            f"\n\n## {version.upper()} scientific Python runtime\n"
             "For all Python scripts and library checks, invoke the "
             "dedicated interpreter explicitly through Bash.\n"
             "Example: \"$HOME/tcr_science_v2_env/bin/python\" "
@@ -68,7 +73,7 @@ for role, tools in roles.items():
     agents[f"tcr-ma-{role}"] = {
         "maxTurns": (
             {"biology": 20, "statistics": 48, "reviewer": 30}
-            if version == "v2"
+            if version in ("v2", "v3")
             else {"biology": 12, "statistics": 24, "reviewer": 20}
         )[role],
         "description": f"TCR {role} scientific specialist",
@@ -83,7 +88,7 @@ agents["tcr-ma-coordinator"] = {
         "Read", "Grep", "Glob", "Write", "Edit",
         "Agent(tcr-ma-biology,tcr-ma-statistics,tcr-ma-reviewer)"
     ],
-    "maxTurns": 48 if version == "v2" else 24,
+    "maxTurns": 72 if version == "v3" else (48 if version == "v2" else 24),
 }
 
 (destination / "agents.json").write_text(
