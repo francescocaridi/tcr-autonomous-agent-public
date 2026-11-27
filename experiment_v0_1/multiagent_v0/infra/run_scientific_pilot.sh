@@ -42,7 +42,7 @@ else
   INPUT="$EXP_ROOT/data/experiment_0_2_input"
   DATA_MOUNT="/workspace/data/experiment_0_2_input"
 fi
-MODEL="sonnet"
+MODEL="claude-fable-5-2"
 IMAGE="tcr-opencode-ma:2.3.2-claude"
 
 # Scientific Python environment: V2 and V3.
@@ -430,7 +430,7 @@ timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \
         "${V2_CLAUDE_ARGS[@]}" \
         --agent tcr-ma-coordinator \
         --agents /workspace/claude_runtime/agents.json \
-        --model sonnet \
+        --model "$MODEL" \
         --max-turns "$COORDINATOR_MAX_TURNS" \
         --tools "Agent,Read,Grep,Glob,Write,Edit,Bash" \
         --settings /workspace/claude_runtime_settings.json \
