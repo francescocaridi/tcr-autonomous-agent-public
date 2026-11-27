@@ -431,7 +431,7 @@ timeout --signal=TERM --kill-after=20s "${MAX_RUNTIME_SECONDS}s" \
         --agent tcr-ma-coordinator \
         --agents /workspace/claude_runtime/agents.json \
         --model "$MODEL" \
-        --effort high \
+        --effort xhigh \
         --max-turns "$COORDINATOR_MAX_TURNS" \
         --tools "Agent,Read,Grep,Glob,Write,Edit,Bash" \
         --settings /workspace/claude_runtime_settings.json \
