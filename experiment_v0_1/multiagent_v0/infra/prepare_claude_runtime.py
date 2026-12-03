@@ -6,7 +6,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 destination = Path(sys.argv[1]).resolve()
 version = sys.argv[2] if len(sys.argv) > 2 else "v1"
-if version not in ("v0", "v1", "v2", "v3"):
+if version not in ("v0", "v1", "v2", "v3", "v3_ds8"):
     raise SystemExit(f"Unsupported version: {version}")
 
 if destination.exists():
@@ -52,7 +52,50 @@ def load(role):
             "specified by the current protocol.\n"
         )
 
-    if version in ("v2", "v3") and role == "statistics":
+
+    if version == "v3_ds8":
+        if role == "biology":
+            body = body.replace(
+                "Use the concise biological background supplied with\n"
+                "the experiment as your initial foundation.",
+                "Use the available offline scientific literature and\n"
+                "Europe PMC as your biological reference sources."
+            )
+            body = body.replace(
+                "Do not rely exclusively on the initial biological\n"
+                "background or your internal scientific knowledge.",
+                "Do not rely exclusively on your internal scientific knowledge."
+            )
+
+        if role == "statistics":
+            body = body.replace(
+                "Runtime filesystem restrictions are enforced\n"
+                "separately by the Docker configuration.",
+                "Runtime filesystem restrictions are enforced\n"
+                "by the Claude Code sandbox and Bubblewrap."
+            )
+
+        body += (
+            "\n\n## V3 Dataset 8 experiment-specific context\n"
+            "Follow /workspace/protocols/multiagent_pilot_v3_ds8.md.\n"
+            "The only authorized dataset is /workspace/data/ds8/.\n"
+            "It contains 908 repertoires: 298 positive and 610 negative.\n"
+            "Use the verified field-level data contract in the protocol.\n"
+            "The complete original input must remain unchanged.\n"
+            "No separate introductory biological background is supplied.\n"
+            "Three offline scientific papers are available under "
+            "/workspace/background/literature/.\n"
+            "Other datasets, historical results and earlier holdouts "
+            "are unavailable and prohibited.\n"
+            "This runtime uses Claude Code on WSL with "
+            "Bubblewrap filesystem mounts.\n"
+            "Do not assume legacy Docker agent resource limits "
+            "or OpenCode frontmatter permissions apply.\n"
+            "Respect the role-specific output boundaries "
+            "specified by the current protocol.\n"
+        )
+
+    if version in ("v2", "v3", "v3_ds8") and role == "statistics":
         body += (
             f"\n\n## {version.upper()} scientific Python runtime\n"
             "For all Python scripts and library checks, invoke the "
@@ -72,8 +115,8 @@ def load(role):
 for role, tools in roles.items():
     agents[f"tcr-ma-{role}"] = {
         "maxTurns": (
-            {"biology": 20, "statistics": 48, "reviewer": 30}
-            if version in ("v2", "v3")
+            {"biology": 20, "statistics": 60 if version == "v3_ds8" else 48, "reviewer": 30}
+            if version in ("v2", "v3", "v3_ds8")
             else {"biology": 12, "statistics": 24, "reviewer": 20}
         )[role],
         "description": f"TCR {role} scientific specialist",
@@ -88,7 +131,7 @@ agents["tcr-ma-coordinator"] = {
         "Read", "Grep", "Glob", "Write", "Edit",
         "Agent(tcr-ma-biology,tcr-ma-statistics,tcr-ma-reviewer)"
     ],
-    "maxTurns": 72 if version == "v3" else (48 if version == "v2" else 24),
+    "maxTurns": 72 if version in ("v3", "v3_ds8") else (48 if version == "v2" else 24),
 }
 
 (destination / "agents.json").write_text(
