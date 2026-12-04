@@ -53,7 +53,7 @@ def inventory(directories):
     return records
 
 
-def session_metadata(audit, parent, investigation):
+def session_metadata(audit, parent, investigation, version):
     directory = audit / parent
 
     manifest = directory / "experiment_manifest.txt"
@@ -72,7 +72,7 @@ def session_metadata(audit, parent, investigation):
     expected = {
         "run_id": parent,
         "investigation_id": investigation,
-        "pilot_version": "v3_ds8",
+        "pilot_version": version,
     }
 
     for key, value in expected.items():
@@ -95,7 +95,7 @@ def session_metadata(audit, parent, investigation):
     return {
         "run_id": parent,
         "investigation_id": investigation,
-        "pilot_version": "v3_ds8",
+        "pilot_version": version,
         "git_commit": commit,
         "dataset_manifest_sha256": dataset_sha,
         "experiment_manifest_sha256": digest(manifest),
@@ -112,7 +112,7 @@ def directories(root, run_id):
 
 def create(args):
     metadata = session_metadata(
-        args.audit, args.parent, args.investigation
+        args.audit, args.parent, args.investigation, args.version
     )
 
     records = inventory(directories(args.root, args.parent))
@@ -161,7 +161,7 @@ def restore(args):
     require(checkpoint.get("schema_version") == 1, "unknown schema")
 
     metadata = session_metadata(
-        args.audit, args.parent, args.investigation
+        args.audit, args.parent, args.investigation, args.version
     )
 
     for key, value in metadata.items():
@@ -261,6 +261,11 @@ parser.add_argument("--audit", type=Path, required=True)
 parser.add_argument("--parent", required=True)
 parser.add_argument("--investigation", required=True)
 
+parser.add_argument(
+    "--version",
+    choices=("v3_ds8", "v4_ds8"),
+    default="v3_ds8",
+)
 parser.add_argument("--new-run")
 parser.add_argument("--checkpoint-sha")
 parser.add_argument("--commit")
