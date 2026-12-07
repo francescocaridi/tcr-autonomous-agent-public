@@ -263,7 +263,7 @@ parser.add_argument("--investigation", required=True)
 
 parser.add_argument(
     "--version",
-    choices=("v3_ds8", "v4_ds8"),
+    choices=("v3_ds8", "v4_ds8", "v4_ds8_kmer_guided"),
     default="v3_ds8",
 )
 parser.add_argument("--new-run")

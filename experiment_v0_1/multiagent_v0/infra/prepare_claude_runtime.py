@@ -6,7 +6,7 @@ from pathlib import Path
 root = Path(__file__).resolve().parent.parent
 destination = Path(sys.argv[1]).resolve()
 version = sys.argv[2] if len(sys.argv) > 2 else "v1"
-if version not in ("v0", "v1", "v2", "v3", "v3_ds8", "v4_ds8"):
+if version not in ("v0", "v1", "v2", "v3", "v3_ds8", "v4_ds8", "v4_ds8_kmer_guided"):
     raise SystemExit(f"Unsupported version: {version}")
 
 if destination.exists():
@@ -53,7 +53,7 @@ def load(role):
         )
 
 
-    if version in ("v3_ds8", "v4_ds8"):
+    if version in ("v3_ds8", "v4_ds8", "v4_ds8_kmer_guided"):
         if role == "biology":
             body = body.replace(
                 "Use the concise biological background supplied with\n"
@@ -95,7 +95,7 @@ def load(role):
             "specified by the current protocol.\n"
         )
 
-    if version in ("v2", "v3", "v3_ds8", "v4_ds8") and role == "statistics":
+    if version in ("v2", "v3", "v3_ds8", "v4_ds8", "v4_ds8_kmer_guided") and role == "statistics":
         body += (
             f"\n\n## {version.upper()} scientific Python runtime\n"
             "For all Python scripts and library checks, invoke the "
@@ -111,7 +111,7 @@ def load(role):
         )
 
 
-    if version == "v4_ds8":
+    if version in ("v4_ds8", "v4_ds8_kmer_guided"):
         guidance = {'coordinator': 'Follow protocol section 5.1. Balance early scientific exploration with selective refinement. Compare additional work on an existing methodological family against distinct alternatives. Preserve resources for substantive execution, critical review and synthesis.', 'statistics': 'Follow protocol section 5.1. Distinguish statistical validity from sensitivity. Low power alone need not prevent a valid exploratory readout. Keep calibration proportionate and predefine appropriate fallback analyses. Respect frozen decision rules and account for adaptive selection.', 'reviewer': 'Follow protocol section 5.1. Distinguish statistical invalidity from limited sensitivity. Evaluate whether additional methodological requirements are proportionate to the scientific question and actual strength of claims.'}
         if role in guidance:
             body += "\n\n## V4 scientific exploration\n" + guidance[role] + "\n"
@@ -121,8 +121,8 @@ def load(role):
 for role, tools in roles.items():
     agents[f"tcr-ma-{role}"] = {
         "maxTurns": (
-            {"biology": 20, "statistics": 60 if version in ("v3_ds8", "v4_ds8") else 48, "reviewer": 30}
-            if version in ("v2", "v3", "v3_ds8", "v4_ds8")
+            {"biology": 20, "statistics": 60 if version in ("v3_ds8", "v4_ds8", "v4_ds8_kmer_guided") else 48, "reviewer": 30}
+            if version in ("v2", "v3", "v3_ds8", "v4_ds8", "v4_ds8_kmer_guided")
             else {"biology": 12, "statistics": 24, "reviewer": 20}
         )[role],
         "description": f"TCR {role} scientific specialist",
@@ -137,7 +137,7 @@ agents["tcr-ma-coordinator"] = {
         "Read", "Grep", "Glob", "Write", "Edit",
         "Agent(tcr-ma-biology,tcr-ma-statistics,tcr-ma-reviewer)"
     ],
-    "maxTurns": 72 if version in ("v3", "v3_ds8", "v4_ds8") else (48 if version == "v2" else 24),
+    "maxTurns": 72 if version in ("v3", "v3_ds8", "v4_ds8", "v4_ds8_kmer_guided") else (48 if version == "v2" else 24),
 }
 
 (destination / "agents.json").write_text(

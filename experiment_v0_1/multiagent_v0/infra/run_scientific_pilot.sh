@@ -9,8 +9,8 @@ RESUME_INVESTIGATION=""
 RESUME_SHA=""
 
 if [[ "$MODE" == --resume ]]; then
-  if [[ "$#" -ne 5 || ( "${2:-}" != v3_ds8 && "${2:-}" != v4_ds8 ) ]]; then
-    echo "Usage: $0 --resume {v3_ds8|v4_ds8} INVESTIGATION_ID PARENT_RUN_ID CHECKPOINT_SHA256" >&2
+  if [[ "$#" -ne 5 || ( "${2:-}" != v3_ds8 && "${2:-}" != v4_ds8 && "${2:-}" != v4_ds8_kmer_guided ) ]]; then
+    echo "Usage: $0 --resume {v3_ds8|v4_ds8|v4_ds8_kmer_guided} INVESTIGATION_ID PARENT_RUN_ID CHECKPOINT_SHA256" >&2
     exit 2
   fi
 
@@ -33,19 +33,19 @@ if [[ "$MODE" == --resume ]]; then
 fi
 case "$MODE" in
   --check|--run) ;;
-  *) echo "Usage: bash $0 [--check|--run] [v0|v1|v2|v3|v3_ds8|v4_ds8]" >&2; exit 2 ;;
+  *) echo "Usage: bash $0 [--check|--run] [v0|v1|v2|v3|v3_ds8|v4_ds8|v4_ds8_kmer_guided]" >&2; exit 2 ;;
 esac
 
 PILOT_VERSION="${2:-v0}"
 case "$PILOT_VERSION" in
-  v0|v1|v2|v3|v3_ds8|v4_ds8) ;;
+  v0|v1|v2|v3|v3_ds8|v4_ds8|v4_ds8_kmer_guided) ;;
   *) echo "Unsupported pilot version: $PILOT_VERSION" >&2; exit 2 ;;
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
 ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
 PROTOCOL_SOURCE="$ROOT/multiagent_pilot_${PILOT_VERSION}.md"
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_${PILOT_VERSION}.txt"
 elif [[ "$PILOT_VERSION" == v3 ]]; then
   PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v3.txt"
@@ -61,7 +61,7 @@ EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
 HISTORIC="$EXP_ROOT/infra/run_scientific_0_2c_web.sh"
 SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   INPUT="${TCR_DS8_INPUT:?Set TCR_DS8_INPUT to the original Dataset 8 directory}"
   DATA_MOUNT="/workspace/data/ds8"
 elif [[ "$PILOT_VERSION" == v3 ]]; then
@@ -75,7 +75,7 @@ else
   DATA_MOUNT="/workspace/data/experiment_0_2_input"
 fi
 METADATA_FILE="metadata.csv.gz"
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   METADATA_FILE="metadata.csv"
 fi
 
@@ -85,7 +85,7 @@ IMAGE="tcr-opencode-ma:2.3.2-claude"
 # Scientific Python environment: V2 and V3.
 V2_BWRAP_ARGS=()
 V2_CLAUDE_ARGS=()
-if [[ "$PILOT_VERSION" == v2 || "$PILOT_VERSION" == v3 || "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v2 || "$PILOT_VERSION" == v3 || "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   V2_ENV="$HOME/tcr_science_v2_env"
   V2_CLAUDE_ARGS=(--add-dir "$V2_ENV")
 
@@ -108,7 +108,7 @@ if [[ "$PILOT_VERSION" == v2 || "$PILOT_VERSION" == v3 || "$PILOT_VERSION" == v3
 fi
 
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-if [[ "$PILOT_VERSION" == v3 || "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3 || "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   DEFAULT_MAX_RUNTIME_SECONDS=10800
   COORDINATOR_MAX_TURNS=72
 elif [[ "$PILOT_VERSION" == v2 ]]; then
@@ -242,13 +242,13 @@ assert f'/workspace/protocols/multiagent_pilot_{version}.md' in (
 reviewer = (
     stage / '.opencode/agents/tcr-ma-reviewer.md'
 ).read_text()
-assert f"steps: {20 if version in ('v1', 'v2', 'v3', 'v3_ds8', 'v4_ds8') else 8}" in reviewer
+assert f"steps: {20 if version in ('v1', 'v2', 'v3', 'v3_ds8', 'v4_ds8', 'v4_ds8_kmer_guided') else 8}" in reviewer
 config = json.loads((stage / 'opencode.json').read_text())
 assert config.get('default_agent') == 'tcr-ma-coordinator'
 assert 'tcr_literature' in config.get('mcp', {}).get('servers', {})
 expected = ('tcr-ma-coordinator', 'tcr-ma-biology', 'tcr-ma-statistics', 'tcr-ma-reviewer')
 assert all((stage / '.opencode' / 'agents' / (name + '.md')).is_file() for name in expected)
-if version in ('v3_ds8', 'v4_ds8'):
+if version in ('v3_ds8', 'v4_ds8', 'v4_ds8_kmer_guided'):
     from collections import Counter
 
     with (data / 'metadata.csv').open(
@@ -342,7 +342,7 @@ print('Scientific staging and dataset metadata: OK')
 print('Holdout and historical results: NOT staged')
 PY_CHECK
 
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   DATASET_MANIFEST="${TCR_DS8_MANIFEST:-$AUDIT_ROOT/dataset_manifests/train_dataset_8.sha256}"
 
   [[ -f "$DATASET_MANIFEST" ]] || {
@@ -379,7 +379,7 @@ fi
 
 # Explicit --run requested. Persist scientific outputs even if inference fails.
 
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   REPO="$(git -C "$ROOT" rev-parse --show-toplevel)"
 
   if ! git -C "$REPO" diff --quiet ||
@@ -411,7 +411,7 @@ from pathlib import Path
 
 path = Path(sys.argv[1])
 investigation, parent, current, version = sys.argv[2:]
-delegation_ceiling = {"v3_ds8": 25, "v4_ds8": 35}[version]
+delegation_ceiling = {"v3_ds8": 25, "v4_ds8": 35, "v4_ds8_kmer_guided": 35}[version]
 
 prefix = f"""DS8 SCIENTIFIC CONTINUATION
 
@@ -684,7 +684,7 @@ set -e
 AUDIT_DIR="$AUDIT_ROOT/$RUN_ID"
 mkdir -p "$AUDIT_DIR"
 
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   cp "$STAGE/dataset_input.sha256" "$AUDIT_DIR/dataset_input.sha256"
 fi
 
@@ -709,7 +709,7 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
   printf 'mode=multiagent_scientific_pilot\nmodel=%s\nimage=%s\n' "$MODEL" "$IMAGE"
   printf 'max_wallclock_seconds=%s\n' "$MAX_RUNTIME_SECONDS"
   printf 'input_metadata_sha256=%s\n' "$(sha256sum "$INPUT/$METADATA_FILE" | cut -d' ' -f1)"
-  if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+  if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
     printf 'investigation_id=%s\n' "$INVESTIGATION_ID"
     printf 'parent_run_id=%s\n' "${RESUME_PARENT:-none}"
     printf 'input_dataset_manifest_sha256=%s\n' "$(sha256sum "$AUDIT_DIR/dataset_input.sha256" | cut -d' ' -f1)"
@@ -728,12 +728,12 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
   sha256sum runtime_claude_agents.json runtime_claude_settings.json \
     runtime_claude_mcp.json runtime_claude_adapter.py >> manifest.sha256
 
-  if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+  if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
     sha256sum dataset_input.sha256 >> manifest.sha256
   fi
 )
 
-if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 ]]; then
+if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   cp "$HERE/ds8_checkpoint.py" "$AUDIT_DIR/runtime_ds8_checkpoint.py"
 
   (
