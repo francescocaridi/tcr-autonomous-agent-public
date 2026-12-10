@@ -399,6 +399,80 @@ Any extension requires explicit researcher authorization.
 Keep continuity records concise and proportionate.
 They support scientific work rather than replace it.
 
+### 8.2 Shared structured scientific memory
+
+Maintain a concise, structured scientific state that acts
+as shared working memory across agents and execution sessions.
+
+On the initial session, use:
+- /workspace/work/coordination/state.md
+
+On continuation, create a new state file:
+- /workspace/work/coordination/state_continuation_<current_run_id>.md
+
+Use the current run identifier supplied by the continuation
+instructions. Preserve all inherited state files unchanged.
+
+Each current state record must contain:
+
+1. Investigation status
+   - Current scientific cycle.
+   - Delegation attempts used and remaining.
+   - Completed, pending and interrupted work.
+
+2. Hypothesis register
+   - Stable hypothesis identifiers and scientific rationale.
+   - Planned, frozen, executed or reviewed status.
+   - Whether real-label analyses have occurred.
+
+3. Evidence register
+   - Main findings and relevant quantitative results.
+   - References to supporting scripts, outputs and reviews.
+   - Exploratory status, limitations and validity concerns.
+
+4. Review and correction register
+   - Reviewer decisions and identified errors.
+   - Required corrections and their resolution status.
+   - Remaining uncertainties.
+
+5. Cumulative delegation and decision record
+   - Delegation identifiers, roles, objectives and outcomes.
+   - Important scientific decisions and their rationale.
+
+6. Open questions and next scientific action
+   - Unresolved scientific and methodological questions.
+   - Next justified action and its dependencies.
+
+The Coordinator owns and updates the current state record.
+Initialize it before the first specialist delegation.
+Update it before and after each delegation and after
+important scientific decisions.
+
+Include the exact current state file path in every
+specialist delegation.
+
+Specialists must consult the relevant sections of that
+state before substantive work. They must not modify the
+shared state file. Return findings, artifact references,
+limitations and unresolved issues to the Coordinator.
+
+Use the state to avoid unnecessary repetition and
+preserve continuity, not to constrain scientific autonomy.
+
+The state is a navigation and coordination aid, not
+independent scientific evidence. Verify important claims
+against their primary artifacts. Do not treat unreviewed
+findings as validated evidence.
+
+Keep entries concise. Reference existing artifacts rather
+than reproducing entire reports or scripts.
+
+On continuation, identify the latest inherited state,
+reconcile it with checkpoint provenance and primary
+artifacts, and initialize a new current state record
+before further delegation. Preserve the cumulative
+scientific budget and all inherited artifacts.
+
 
 ## 9. Scientific reporting
 

@@ -116,6 +116,31 @@ def load(role):
         if role in guidance:
             body += "\n\n## V4 scientific exploration\n" + guidance[role] + "\n"
 
+
+    if version == "v4_ds8_kmer_guided":
+        body += (
+            "\n\n## Shared structured scientific memory\n"
+            "Follow protocol section 8.2. "
+            "Use the shared scientific state to preserve "
+            "continuity and avoid unnecessary duplication. "
+            "Verify important claims against primary artifacts.\n"
+        )
+
+        if role == "coordinator":
+            body += (
+                "Maintain and update the current scientific state. "
+                "Include its exact path in each delegation. "
+                "Preserve inherited state files unchanged.\n"
+            )
+        else:
+            body += (
+                "Consult the current scientific state identified "
+                "by the Coordinator before substantive work. "
+                "Do not modify the shared state. "
+                "Return findings, artifact references, limitations "
+                "and unresolved issues to the Coordinator.\n"
+            )
+
     return body
 
 for role, tools in roles.items():
