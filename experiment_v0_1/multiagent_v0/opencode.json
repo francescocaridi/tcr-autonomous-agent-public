@@ -1,0 +1,42 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "default_agent": "tcr-ma-coordinator",
+  "permissions": [
+    {
+      "action": "tcr_literature_literature_search",
+      "resource": "*",
+      "effect": "deny"
+    }
+  ],
+  "agents": {
+    "tcr-ma-biology": {
+      "permissions": [
+        {
+          "action": "tcr_literature_literature_search",
+          "resource": "*",
+          "effect": "allow"
+        }
+      ]
+    }
+  },
+  "mcp": {
+    "servers": {
+      "tcr_literature": {
+        "type": "local",
+        "command": [
+          "python3",
+          "/workspace/tools/literature_mcp.py"
+        ],
+        "codemode": false
+      }
+    }
+  },
+  "providers": {
+    "opencode": {
+      "settings": {
+        "timeout": 900000
+      }
+    }
+  },
+  "model": "claude-agent/sonnet"
+}

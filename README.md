@@ -1,36 +1,258 @@
-# TCR Autonomous Scientific Agent
+# Autonomous AI Agents for TCR Research
 
-## Project overview
+## TL;DR
 
-This repository contains the initial OpenCode framework developed to study T-cell receptor (TCR) repertoires using autonomous AI agents, with the goal of finding disease-associated signatures. Also, the objective is to evaluate whether an AI agent can formulate scientific hypotheses, implement analyses, interpret results, critique it and decide the next steps.
+This research project develops and evaluates an autonomous AI
+framework for investigating disease-associated patterns in T-cell
+receptor (TCR) repertoires.
 
-## Current implementation
+The framework evolved from a single scientific agent into a
+multi-agent system with dedicated Coordinator, Biology, Statistics
+and Reviewer roles. It supports iterative scientific investigation,
+code execution, critical review, methodological correction and
+checkpoint-based recovery.
 
-The framework currently uses a single custom primary agent called `tcr-scientist`.
+The focus is on scientific autonomy, statistical validity,
+traceability and responsible interpretation of results, rather
+than predictive performance alone.
 
-The agent is designed to:
+## Research context
 
-- Formulate scientific hypotheses.
-- Write and execute Python analyses.
-- Inspect results and identify potential limitations.
-- Critique its conclusions.
-- Decide on following experiments or stop when appropriate.
-- Document its scientific decisions and results.
+- Institution: Technical University of Denmark (DTU)
+- Project: Autonomous AI Agents for Disease-Signature Discovery
+  in T-cell Repertoires
+- Supervisor: Leon Eyrich Jessen
+- Special Course: 5 ECTS
+- Period: September-December 2026
+- Dataset source: AIRR-ML-25
 
-The agent is configured with tool permissions restricting certain operations, including web access and subagent execution.
+The project investigates whether AI agents can autonomously
+formulate scientific hypotheses, design and execute analyses,
+critically evaluate evidence and identify scientifically
+justified next steps.
 
-## Planned experiments
+## Framework architecture
 
-**Experiment 0.1 – Controlled reproduction**
+The final implementation uses Claude Code with four specialized
+agent roles:
 
-Reproduce a predefined analysis from the manual-agent pilot without accessing the previous implementation or results.
+| Agent | Responsibility |
+|---|---|
+| Coordinator | Scientific planning, delegation, prioritization and synthesis |
+| Biology | Biological reasoning, hypothesis development and literature retrieval |
+| Statistics | Experimental design, Python implementation, statistical analysis and validation checks |
+| Reviewer | Read-only critical assessment of methods, code, evidence and scientific claims |
 
-**Experiment 0.2 – Autonomous discovery**
+The researcher defines the scientific objective, protocol,
+available resources and operational constraints. The agents
+retain autonomy over methodological choices within those
+boundaries.
 
-Allow the agent to independently select hypotheses and analytical methods, while respecting the given scientific constraints.
+## Scientific investigation workflow
 
-## Current status
+1. Formulate scientifically motivated hypotheses.
+2. Select informative and computationally feasible analyses.
+3. Record the analysis design and decision criteria.
+4. Implement and execute the analysis.
+5. Critically review methods, results and interpretations.
+6. Correct material problems where feasible.
+7. Refine the investigation or stop with a justified conclusion.
 
-- Custom scientific agent configured.
-- Experimental protocols designed.
-- Logging and evaluation procedures under preparation.
+Scientific plans are documented before execution where required
+by the protocol. Deviations, incomplete analyses and unresolved
+limitations must be explicitly reported.
+
+## Technical implementation
+
+- OpenCode for the original single-agent and early multi-agent
+  implementations.
+- Claude Code for the later multi-agent investigations.
+- Python for scientific computation, using NumPy, SciPy and
+  scikit-learn.
+- WSL and Bubblewrap for the final execution environment.
+- Docker sidecar services for controlled provider connectivity
+  and literature retrieval.
+- Europe PMC through a dedicated MCP literature interface.
+- Role-specific tool configurations and sandbox restrictions.
+- Host-side structured event capture and process monitoring.
+- SHA256 manifests and verified checkpoint restoration.
+- Persistent, Markdown-based shared scientific memory.
+
+These controls support constrained execution and traceability.
+They do not constitute a formal security or reproducibility
+guarantee.
+
+## Experimental development
+
+| Stage | Main purpose |
+|---|---|
+| Manual pilot | Establish initial scientific analyses |
+| Experiment 0.1 | Autonomous reproduction of a prescribed analysis |
+| Experiments 0.2 | Exploratory single-agent scientific investigation |
+| Multi-agent V0-V1 | Role specialization and critical review |
+| Multi-agent V2 | Extended scientific autonomy and computational feasibility |
+| Multi-agent V3 | Evaluation on a fixed repertoire benchmark |
+| V3 DS8 | Investigation on a complete real-world T1D dataset |
+| V4 DS8 | Broad exploration followed by selective refinement |
+| V4 DS8 K-mer Guided | Human-guided scientific direction with autonomous methodology and shared scientific memory |
+
+The experiments represent successive prototype development
+stages. They are not controlled comparisons at identical
+model, dataset and resource configurations.
+
+## Scientific findings
+
+The final investigations used Dataset 8 of AIRR-ML-25,
+containing 908 TCR repertoires:
+
+- 298 type 1 diabetes (T1D) repertoires.
+- 610 label-negative repertoires.
+
+The agents investigated global repertoire characteristics,
+exact sequence sharing, sequence-similarity families,
+amino-acid composition and k-mer representations.
+
+In the final k-mer-guided investigation, central 3-mer
+composition improved internal T1D classification beyond
+age, sex and repertoire depth by approximately 0.039 AUC.
+
+Most of this incremental predictive information overlapped
+with HLA-associated repertoire structure. No convincing
+additional predictive contribution was established beyond
+richer HLA representations.
+
+No disease-specific sequence signature was independently
+validated.
+
+All scientific results must be interpreted in the context
+of adaptive exploration, dataset-specific confounding,
+unresolved family dependence and the absence of an
+independent validation cohort.
+
+## Repository structure
+
+```text
+experiment_v0_1/
+    .opencode/          Original single-agent definitions
+    background/         Biological background and literature
+    infra/              Single-agent launchers and audit infrastructure
+    protocols/          Single-agent experimental protocols
+    prompt/             Agent package documentation
+    multiagent_v0/      Versioned multi-agent framework
+        .opencode/     Shared scientific role definitions
+        infra/         Runtime adapter, launchers and checkpoints
+        smoke_tests/   Historical integration tests
+researcher_only/        Researcher-side evaluation and audit documents
+docs/                   Framework and experiment documentation
+```
+
+The historical directory names are retained to preserve
+compatibility with existing launchers and experimental
+provenance.
+
+Despite its name, `multiagent_v0/` contains the later
+versioned multi-agent implementations, including V4.
+
+## Final framework configuration
+
+The final experimental configuration is:
+
+`v4_ds8_kmer_guided`
+
+Key source files are located under
+`experiment_v0_1/multiagent_v0/`:
+
+- `multiagent_pilot_v4_ds8_kmer_guided.md`
+- `scientific_pilot_prompt_v4_ds8_kmer_guided.txt`
+- `infra/prepare_claude_runtime.py`
+- `infra/claude_runtime_settings.json`
+- `infra/run_scientific_pilot.sh`
+- `infra/stage_scientific_pilot.sh`
+- `infra/ds8_checkpoint.py`
+
+Final experimental framework commit: `4e7b64d`.
+
+The configured scientific budget was five investigation
+cycles and 35 cumulative specialist delegation attempts.
+
+The configured model was Claude Opus 5.5 with xhigh effort.
+Provider logs also contain another model attribution;
+the exact attribution has not been fully reconciled.
+
+## Execution
+
+The final launcher is:
+
+```bash
+experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh
+```
+
+Supported execution modes:
+
+- `--check`: offline staging and configuration checks.
+- `--run`: start a new scientific investigation.
+- `--resume`: continue a compatible checkpointed investigation.
+
+Both `--run` and `--resume` invoke the model and may consume
+provider quota.
+
+Dataset 8 configurations require `TCR_DS8_INPUT` to point
+to the original dataset directory.
+
+The final runtime also requires the dedicated scientific
+Python environment, Claude Code, Bubblewrap, Docker and
+the associated local runtime dependencies.
+
+This repository is a research prototype, not a fully
+portable one-command installation. Local environment
+configuration and dataset preparation are required.
+
+## Research data and experimental artifacts
+
+Raw datasets are excluded from Git and mounted read-only
+during scientific execution.
+
+Generated analysis scripts and scientific outputs are stored
+in local run-specific directories:
+
+```text
+experiment_v0_1/multiagent_v0/work/runs/
+experiment_v0_1/multiagent_v0/results/runs/
+```
+
+Host-side audit artifacts are stored separately, by default in:
+
+```text
+~/tcr_opencode_audit/
+```
+
+These directories contain the evidence required for detailed
+experimental reconstruction, including generated scripts,
+numerical results, reviewer reports, runtime configurations,
+event logs, provenance records and checkpoint manifests.
+
+The repository does not contain every artifact required to
+reproduce the historical experiments.
+
+## Limitations
+
+- No independently validated disease-specific signature.
+- No controlled demonstration of multi-agent superiority.
+- No isolated measurement of the benefit of shared memory.
+- Reviewer assessments are primarily static inspections,
+  not independent computational reproductions.
+- Provider rate limits interrupted several investigations.
+- Session recovery required researcher intervention.
+- Dataset confounding and unknown family relationships
+  limit statistical inference.
+
+## Project status
+
+The experimental phase was concluded on 12 December 2026.
+
+The final k-mer-guided investigation completed five reviewed
+scientific cycles, produced a final report and preserved
+its final checkpoint.
+
+The framework remains a research prototype for studying
+autonomous scientific investigation and its limitations.
