@@ -1,7 +1,5 @@
 # Autonomous AI Agents for TCR Research
 
-## TL;DR
-
 This research project develops and evaluates an autonomous AI
 framework for investigating disease-associated patterns in T-cell
 receptor (TCR) repertoires.
