@@ -1,0 +1,142 @@
+{
+ "rederived_cluster_size": 38,
+ "pipeline_cluster_size": 38,
+ "rederived_carriers": 53,
+ "rederived_pos": 47,
+ "rederived_neg": 6,
+ "fisher_scipy_two_sided": 2.6297154471650254e-10,
+ "odds_ratio": 10.67551622418879,
+ "same_as_pipeline": true,
+ "members_by_carriers_top15": [
+  {
+   "seq": "CAISLALDPTKSSYEQYF",
+   "carriers": 3,
+   "pos": 2,
+   "neg": 1,
+   "fisher_p": 1.0
+  },
+  {
+   "seq": "CASSLALDPTKTSYEQYF",
+   "carriers": 3,
+   "pos": 2,
+   "neg": 1,
+   "fisher_p": 1.0
+  },
+  {
+   "seq": "CASSSALDPTKSSYEQYF",
+   "carriers": 3,
+   "pos": 3,
+   "neg": 0,
+   "fisher_p": 0.2476489028213166
+  },
+  {
+   "seq": "CASSLALDPPKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALDPSKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALDPTKSSHEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALDPTKSSYEPYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALDPTKSSYEQYY",
+   "carriers": 2,
+   "pos": 1,
+   "neg": 1,
+   "fisher_p": 1.0
+  },
+  {
+   "seq": "CASSLALDPTTSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALDTTKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALHPTKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLALNPTKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSLGLDPTKSSYEQYF",
+   "carriers": 2,
+   "pos": 1,
+   "neg": 1,
+   "fisher_p": 1.0
+  },
+  {
+   "seq": "CASSLSLDPTKSSYEQYF",
+   "carriers": 2,
+   "pos": 2,
+   "neg": 0,
+   "fisher_p": 0.4984326018808777
+  },
+  {
+   "seq": "CASSSPLDPTKSSYEQYF",
+   "carriers": 2,
+   "pos": 1,
+   "neg": 1,
+   "fisher_p": 1.0
+  }
+ ],
+ "n_members_with_ge8_carriers": 0,
+ "n_members_with_ge1_carriers": 38,
+ "distinct_members_per_carrier_repertoire": {
+  "pos_mean": 1.127659574468085,
+  "neg_mean": 1.0,
+  "max": 2
+ },
+ "cluster_without_most_common_member": {
+  "carriers": 50,
+  "pos": 45,
+  "p": 2.2974958318366323e-10
+ },
+ "carriage_vs_nunique_auc": 0.5306338774644902,
+ "nunique_mwu_p_carriers_vs_not": 0.4796815159080148,
+ "pipeline_p_of_top": 2.6297154471650254e-10,
+ "fwer_minp_tertile_stratified": 0.0004997501249375312,
+ "T3_without_top_cluster": {
+  "observed": 20,
+  "null_mean": 22.653,
+  "null_sd": 4.846606132129987,
+  "p_perm": 0.7381309345327336
+ },
+ "n_clusters_tested": 5178,
+ "n_clusters_with_p_lt_1e-3": 1,
+ "second_smallest_p": 0.0016895816212933413
+}

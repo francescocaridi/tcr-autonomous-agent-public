@@ -1,0 +1,513 @@
+{
+ "source": "Biology 05 section 4.6 (binding, as written), applied mechanically to the primary design (odd aggregation; minP over ball1, red8). Inputs: D26 simulation outputs (immutable) plus any D27 A1 gap-fill declared in the power summary.",
+ "created": "2026-11-29 21:40:57",
+ "real_labels_read": false,
+ "G0": {
+  "holds": true,
+  "basis": "Researcher-authorised cumulative ceiling of 32 specialist delegation attempts; D1-D27 attempted including this one; D28 (Reviewer, results-blind pre-execution review), D29 (Statistics, single real-label P6 run) and D30 (Reviewer, post-results review) remain within the ceiling, with D31-D32 in reserve. Real-label run cost: one invocation on the frozen label-free occupancy matrices (no rebuild); measured by the D27 random-label rehearsal of the frozen runner (see cycle4_gate_report.md). The launcher's remaining global wall-clock budget is not visible to Statistics; G0 assumes the Coordinator confirms it before D29.",
+  "note": "Supersedes the outdated D27/D28/D29 numbering hard-coded in inherited h7_freeze.py (not executed)."
+ },
+ "G1": {
+  "rule": "N0 rejection rate at alpha = 0.05 has a Clopper-Pearson 95% interval containing 0.05",
+  "N0_odd_alpha_0.05": {
+   "k": 101,
+   "n": 2000,
+   "rate": 0.0505,
+   "cp95": [
+    0.041318422481334625,
+    0.06102586662800561
+   ]
+  },
+  "ks_uniform_p_odd": 0.23263406923294394,
+  "holds": true
+ },
+ "G2": {
+  "rule": "H7 power >= 0.8 at alpha = 0.05 in at least one SM-F1/SM-F2/SM-F4 scenario that is (i) not class-wide, (ii) total witness <= 0.4%, (iii) frozen-P5 (A1) power <= 0.5 in that same scenario. If H7 reaches 0.8 only where P5 already did: NO-GO (redundant). Missing A1 = not computed = non-qualifying.",
+  "candidates": [
+   {
+    "scenario": "SMF1_p50_w10",
+    "model": "SM-F1",
+    "shape": "pi = 0.5",
+    "H7_power_0.05": 0.95,
+    "H7_k_n": [
+     57,
+     60
+    ],
+    "H7_cp95": [
+     0.8607567532789272,
+     0.9895676703556517
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.04,
+    "ii_realised_mean_witness_pct": 0.04022133333333333,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 0.05,
+    "iii_A1_k_n": [
+     2,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.006113646599350838,
+     0.16919686395941763
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": true,
+    "qualifies": true
+   },
+   {
+    "scenario": "SMF1_p50_w25",
+    "model": "SM-F1",
+    "shape": "pi = 0.5",
+    "H7_power_0.05": 1.0,
+    "H7_k_n": [
+     60,
+     60
+    ],
+    "H7_cp95": [
+     0.9403705077138331,
+     1.0
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.1,
+    "ii_realised_mean_witness_pct": 0.09642133333333333,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 0.1,
+    "iii_A1_k_n": [
+     4,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": true,
+    "qualifies": true
+   },
+   {
+    "scenario": "SMF1_p50_w100",
+    "model": "SM-F1",
+    "shape": "pi = 0.5",
+    "H7_power_0.05": 1.0,
+    "H7_k_n": [
+     60,
+     60
+    ],
+    "H7_cp95": [
+     0.9403705077138331,
+     1.0
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.4,
+    "ii_realised_mean_witness_pct": 0.39884533333333333,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 0.4,
+    "iii_A1_k_n": [
+     16,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.2486499865877438,
+     0.5667329478067034
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": true,
+    "qualifies": true
+   },
+   {
+    "scenario": "SMF1_p20_w100",
+    "model": "SM-F1",
+    "shape": "pi = 0.2",
+    "H7_power_0.05": 0.2833333333333333,
+    "H7_k_n": [
+     17,
+     60
+    ],
+    "H7_cp95": [
+     0.17450528351437514,
+     0.41443606894983004
+    ],
+    "power_ge_0.8": false,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.4,
+    "ii_realised_mean_witness_pct": 0.40094,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": "not computed",
+    "iii_A1_k_n": null,
+    "iii_A1_cp95": null,
+    "iii_A1_source": null,
+    "iii_P5_le_0.5": "not computed (treated as non-qualifying)",
+    "qualifies": false
+   },
+   {
+    "scenario": "SMF2_10x5_w100",
+    "model": "SM-F2",
+    "shape": "subset groups 10 x 5",
+    "H7_power_0.05": 0.11666666666666667,
+    "H7_k_n": [
+     7,
+     60
+    ],
+    "H7_cp95": [
+     0.048214841871341924,
+     0.22571615314564827
+    ],
+    "power_ge_0.8": false,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.4,
+    "ii_realised_mean_witness_pct": 0.4005106666666667,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": "not computed",
+    "iii_A1_k_n": null,
+    "iii_A1_cp95": null,
+    "iii_A1_source": null,
+    "iii_P5_le_0.5": "not computed (treated as non-qualifying)",
+    "qualifies": false
+   },
+   {
+    "scenario": "SMF2_5x10_w100",
+    "model": "SM-F2",
+    "shape": "subset groups 5 x 10",
+    "H7_power_0.05": 1.0,
+    "H7_k_n": [
+     60,
+     60
+    ],
+    "H7_cp95": [
+     0.9403705077138331,
+     1.0
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.4,
+    "ii_realised_mean_witness_pct": 0.39970666666666665,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 1.0,
+    "iii_A1_k_n": [
+     40,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.9119026971211976,
+     1.0
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": false,
+    "qualifies": false
+   },
+   {
+    "scenario": "SMF2_5x10_w25",
+    "model": "SM-F2",
+    "shape": "subset groups 5 x 10",
+    "H7_power_0.05": 0.3333333333333333,
+    "H7_k_n": [
+     20,
+     60
+    ],
+    "H7_cp95": [
+     0.21686944543117034,
+     0.4668726747428306
+    ],
+    "power_ge_0.8": false,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.1,
+    "ii_realised_mean_witness_pct": 0.09639866666666667,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": "not computed",
+    "iii_A1_k_n": null,
+    "iii_A1_cp95": null,
+    "iii_A1_source": null,
+    "iii_P5_le_0.5": "not computed (treated as non-qualifying)",
+    "qualifies": false
+   },
+   {
+    "scenario": "SMF4_p50_w100",
+    "model": "SM-F4",
+    "shape": "pi = 0.5",
+    "H7_power_0.05": 1.0,
+    "H7_k_n": [
+     60,
+     60
+    ],
+    "H7_cp95": [
+     0.9403705077138331,
+     1.0
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.4,
+    "ii_realised_mean_witness_pct": 0.400608,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 0.1,
+    "iii_A1_k_n": [
+     4,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.027925415294219307,
+     0.23663739987609986
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": true,
+    "qualifies": true
+   },
+   {
+    "scenario": "SMF4_p50_w25",
+    "model": "SM-F4",
+    "shape": "pi = 0.5",
+    "H7_power_0.05": 0.9333333333333333,
+    "H7_k_n": [
+     56,
+     60
+    ],
+    "H7_cp95": [
+     0.838013244802271,
+     0.9815382224241185
+    ],
+    "power_ge_0.8": true,
+    "i_not_class_wide": true,
+    "ii_nominal_witness_pct": 0.1,
+    "ii_realised_mean_witness_pct": 0.09653333333333335,
+    "ii_witness_le_0.4": true,
+    "iii_A1_P5_power_0.05": 0.025,
+    "iii_A1_k_n": [
+     1,
+     40
+    ],
+    "iii_A1_cp95": [
+     0.0006327449320494191,
+     0.13158585848276572
+    ],
+    "iii_A1_source": "a1_results.json (D26)",
+    "iii_P5_le_0.5": true,
+    "qualifies": true
+   }
+  ],
+  "qualifying": [
+   "SMF1_p50_w10",
+   "SMF1_p50_w25",
+   "SMF1_p50_w100",
+   "SMF4_p50_w100",
+   "SMF4_p50_w25"
+  ],
+  "H7_ge_0.8_where_P5_gt_0.5_redundant": [
+   "SMF2_5x10_w100"
+  ],
+  "holds": true
+ },
+ "G3": {
+  "rule": "Rejection < 0.5 under CC-POP (P3-sized, x1), CC1(a) m160, CC1(b) m160 and CC3; any >= 0.5 NO-GO; 0.2-0.5 GO with pre-declared qualifier (section 4.7).",
+  "controls": {
+   "CCPOP_x1": {
+    "rate": 0.04,
+    "k": 8,
+    "n": 200,
+    "cp95": [
+     0.017424808994480595,
+     0.07729196822601608
+    ],
+    "status": "GO"
+   },
+   "CC1a_m160": {
+    "rate": 0.03333333333333333,
+    "k": 2,
+    "n": 60,
+    "cp95": [
+     0.004062624642093496,
+     0.1152810444192517
+    ],
+    "status": "GO"
+   },
+   "CC1b_m160": {
+    "rate": 0.03333333333333333,
+    "k": 2,
+    "n": 60,
+    "cp95": [
+     0.004062624642093496,
+     0.1152810444192517
+    ],
+    "status": "GO"
+   },
+   "CC3_len": {
+    "rate": 0.016666666666666666,
+    "k": 1,
+    "n": 60,
+    "cp95": [
+     0.00042187445234200883,
+     0.08939905005748702
+    ],
+    "status": "GO"
+   }
+  },
+  "holds": true,
+  "qualifiers": [],
+  "CCPOP_x2_descriptive": {
+   "k": 8,
+   "n": 200,
+   "rate": 0.04,
+   "cp95": [
+    0.017424808994480595,
+    0.07729196822601608
+   ]
+  },
+  "CC3_magnitude_note": "CC3 m = 288 rows per carrier (1-aa insertions) = 1.0 x the between-repertoire SD of mean junction length (feasibility: 0.5 SD = 144 rows). Magnitude chosen by D26 without a recorded rationale; not re-tuned in D27."
+ },
+ "G4": {
+  "rule": "Reported without threshold: SM-F3 power and power at alpha = 0.0083 for every scenario. If power at 0.0083 < 0.5 in every scenario, a positive P6 can at most be nominal under cumulative Holm.",
+  "SM-F3_power_0.05": {
+   "k": 25,
+   "n": 60,
+   "rate": 0.4166666666666667,
+   "cp95": [
+    0.29068066647042273,
+    0.551162202245988
+   ]
+  },
+  "SM-F3_power_0.0083": {
+   "k": 11,
+   "n": 60,
+   "rate": 0.18333333333333332,
+   "cp95": [
+    0.0952358229165638,
+    0.3043960547407762
+   ]
+  },
+  "per_scenario": {
+   "SMF1_p50_w10": {
+    "power_0.05": 0.95,
+    "power_0.0083": 0.9166666666666666,
+    "k_0.0083": 55,
+    "cp95_0.0083": [
+     0.8161422166234142,
+     0.9723866896625736
+    ]
+   },
+   "SMF1_p50_w25": {
+    "power_0.05": 1.0,
+    "power_0.0083": 1.0,
+    "k_0.0083": 60,
+    "cp95_0.0083": [
+     0.9403705077138331,
+     1.0
+    ]
+   },
+   "SMF1_p50_w100": {
+    "power_0.05": 1.0,
+    "power_0.0083": 1.0,
+    "k_0.0083": 60,
+    "cp95_0.0083": [
+     0.9403705077138331,
+     1.0
+    ]
+   },
+   "SMF1_p20_w100": {
+    "power_0.05": 0.2833333333333333,
+    "power_0.0083": 0.08333333333333333,
+    "k_0.0083": 5,
+    "cp95_0.0083": [
+     0.027613310337426394,
+     0.18385778337658576
+    ]
+   },
+   "SMF2_10x5_w100": {
+    "power_0.05": 0.11666666666666667,
+    "power_0.0083": 0.03333333333333333,
+    "k_0.0083": 2,
+    "cp95_0.0083": [
+     0.004062624642093496,
+     0.1152810444192517
+    ]
+   },
+   "SMF2_5x10_w100": {
+    "power_0.05": 1.0,
+    "power_0.0083": 1.0,
+    "k_0.0083": 60,
+    "cp95_0.0083": [
+     0.9403705077138331,
+     1.0
+    ]
+   },
+   "SMF2_5x10_w25": {
+    "power_0.05": 0.3333333333333333,
+    "power_0.0083": 0.16666666666666666,
+    "k_0.0083": 10,
+    "cp95_0.0083": [
+     0.08292881015906373,
+     0.2852192548287028
+    ]
+   },
+   "SMF4_p50_w100": {
+    "power_0.05": 1.0,
+    "power_0.0083": 1.0,
+    "k_0.0083": 60,
+    "cp95_0.0083": [
+     0.9403705077138331,
+     1.0
+    ]
+   },
+   "SMF4_p50_w25": {
+    "power_0.05": 0.9333333333333333,
+    "power_0.0083": 0.7666666666666667,
+    "k_0.0083": 46,
+    "cp95_0.0083": [
+     0.6396172128942423,
+     0.866162656111152
+    ]
+   },
+   "SMF3_p50_F200": {
+    "power_0.05": 0.4166666666666667,
+    "power_0.0083": 0.18333333333333332,
+    "k_0.0083": 11,
+    "cp95_0.0083": [
+     0.0952358229165638,
+     0.3043960547407762
+    ]
+   },
+   "SM1ref_p100_w25": {
+    "power_0.05": 0.05,
+    "power_0.0083": 0.016666666666666666,
+    "k_0.0083": 1,
+    "cp95_0.0083": [
+     0.00042187445234200883,
+     0.08939905005748702
+    ]
+   },
+   "CC1a_m160": {
+    "power_0.05": 0.03333333333333333,
+    "power_0.0083": 0.0,
+    "k_0.0083": 0,
+    "cp95_0.0083": [
+     0.0,
+     0.05962949228616691
+    ]
+   },
+   "CC1b_m160": {
+    "power_0.05": 0.03333333333333333,
+    "power_0.0083": 0.0,
+    "k_0.0083": 0,
+    "cp95_0.0083": [
+     0.0,
+     0.05962949228616691
+    ]
+   },
+   "CC3_len": {
+    "power_0.05": 0.016666666666666666,
+    "power_0.0083": 0.0,
+    "k_0.0083": 0,
+    "cp95_0.0083": [
+     0.0,
+     0.05962949228616691
+    ]
+   }
+  },
+  "all_signal_scenarios_below_0.5_at_0.0083_incl_Ref": false,
+  "all_signal_scenarios_below_0.5_at_0.0083_excl_Ref": false,
+  "at_most_nominal_statement_triggered": false,
+  "note": "'Every scenario' read as every simulated signal scenario (SM-F1-F4 and Ref SM1); controls (CC*) measure confounder response, not power. The statement is triggered only if both readings agree."
+ },
+ "verdict": "GO",
+ "verdict_qualifiers": []
+}

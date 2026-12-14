@@ -1,0 +1,98 @@
+{
+ "NP": 10000,
+ "seed": 2024,
+ "obs_within_minus_between": 2.5216163265306477,
+ "null_sd": 1.2783067175826208,
+ "p_perm_two_sided": 0.0476952304769523,
+ "overlap_mean": 1222.7872727272727,
+ "overlap_sd": 70.66233977345325,
+ "overlap_median": 1219.0,
+ "overlap_max": 1658,
+ "top10": [
+  [
+   1658,
+   7,
+   93,
+   false,
+   false,
+   6.16
+  ],
+  [
+   1502,
+   28,
+   64,
+   true,
+   false,
+   3.95
+  ],
+  [
+   1501,
+   84,
+   86,
+   true,
+   true,
+   3.94
+  ],
+  [
+   1495,
+   7,
+   15,
+   false,
+   true,
+   3.85
+  ],
+  [
+   1481,
+   20,
+   64,
+   false,
+   false,
+   3.65
+  ],
+  [
+   1481,
+   7,
+   64,
+   false,
+   false,
+   3.65
+  ],
+  [
+   1480,
+   71,
+   77,
+   true,
+   true,
+   3.64
+  ],
+  [
+   1476,
+   64,
+   69,
+   false,
+   false,
+   3.58
+  ],
+  [
+   1474,
+   21,
+   64,
+   false,
+   false,
+   3.56
+  ],
+  [
+   1468,
+   6,
+   63,
+   true,
+   true,
+   3.47
+  ]
+ ],
+ "n_pairs_gt_median_plus_5MAD": 1,
+ "n_clusters_at_that_threshold": 99,
+ "excl_top10_obs": 1.831604185887727,
+ "excl_top10_p": 0.15892053973013492,
+ "min_detectable_abs_diff_95": 2.490906122448905
+}

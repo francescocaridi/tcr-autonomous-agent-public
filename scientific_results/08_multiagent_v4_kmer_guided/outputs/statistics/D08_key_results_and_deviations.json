@@ -1,0 +1,66 @@
+{
+ "delegation": "D08 (cycle 2), tcr-ma-statistics; investigation 20261210T200828Z_ma_scientific_1451, run 20261211T011500Z_ma_scientific_5306",
+ "frozen_plan": "/workspace/results/statistics/D08_frozen_plan.md (mtime 2026-12-11T02:34:43 CET)",
+ "first_real_label_computation": "2026-12-11T02:39:25 CET (H6 timing run: null-label generation only, no AUC inspected); first real-label AUCs 02:40-02:44 (H6 full run)",
+ "pre_freeze_label_free_steps": ["d08_check_lambda_bounds.py 02:26 (re-read of saved D03 hyperparameters)", "d08_rawpass.py 02:27-02:30 (no labels; exact match to D02 for 908/908)", "d08_labelfree_feasibility.py 02:31 (no labels)"],
+ "execution_log": [
+  {"step": "A0 engine verification (synthetic)", "script": "/workspace/work/statistics/d08_engine_test.py", "result": "ALL CHECKS PASSED (max diff 3.6e-13; sex EMPTY -> missing indicator verified)"},
+  {"step": "raw pass expanded compartment", "script": "/workspace/work/statistics/d08_rawpass.py full", "seconds": 147, "result": "0 mismatches vs D02 unique and template-weighted central counts; 93,636,523 rows"},
+  {"step": "H6 timing (1 repeat)", "seconds": 27, "projection_R10_s": 272, "decision": "no reductions (threshold 15 min)"},
+  {"step": "H6 main R=10, P_pbootHx=1000, P_strat=1000, P_pbootH=500, P_pbootHrich=500", "script": "/workspace/work/statistics/d08_h6_main.py full 10 1000 1000 500 500", "seconds": 282},
+  {"step": "H6 sensitivities + positive control", "script": "/workspace/work/statistics/d08_h6_sens.py", "seconds": 68},
+  {"step": "A2 S mediation R=10", "script": "/workspace/work/statistics/d08_a2_smediation.py 10", "seconds": 62},
+  {"step": "A1 split-half", "script": "/workspace/work/statistics/d08_a1_splithalf.py", "seconds": 146},
+  {"step": "A3/A4 descriptive", "script": "/workspace/work/statistics/d08_a3_a4_descriptive.py", "seconds": 2},
+  {"step": "verification (sklearn AUC from saved OOF; null shape; A4 allele-model check)", "script": "/workspace/work/statistics/d08_verify.py", "result": "max |engine - sklearn| = 2.2e-16; primary p recomputed 0.881"}
+ ],
+ "total_compute_seconds_approx": 810,
+ "seeds": {"folds": "20261211+r", "bootstrap": 20261213, "A1_splits": 20261240, "A1_strat_perm": 20261241, "A1_pboot": 20261242, "Kexp_thin": 20261243, "Kt1m": 20261244,
+           "H6_pboot_Hx": 20261245, "H6_pboot_H": 20261246, "H6_pboot_Hrich": 20261247, "H6_strat_perm": 20261248, "A2_pboot_H": 20261249, "A2_pboot_Hrich": 20261250, "A2_strat": 20261251, "A4_perm": 20261252},
+ "key_results": {
+  "H6_PRIMARY_dAUC_E3_vs_E2(B0e+Hx+Kexp vs B0e+Hx)": {"AUC_base": 0.8359, "AUC_full": 0.8350, "dAUC": -0.0009, "per_repeat": [-0.0019, 0.0000], "boot95": [-0.0014, -0.0005],
+     "p_pboot_P1000": 0.881, "p_stratperm_reference_P1000": 0.706, "null_pboot_q95": 0.0006, "decision": "p > 0.025 -> no HLA-independent expanded-compartment signal detectable at this sensitivity (not evidence of absence)"},
+  "H6_B1_marginal_E1_vs_E0": {"dAUC": 0.0142, "boot95": [0.0044, 0.0241], "p_stratperm": "<=0.001 (floor, P=1000)", "Kexp_only_AUC": "0.707 [0.675,0.740]"},
+  "H6_B2_beyond_Kc": {"HxCond_E5_vs_E4": "-0.0007 [-0.0012,-0.0003] p=0.86 (P=200)", "marginal_E7_vs_E6": "-0.0007 [-0.0020,0.0006] p=0.73 (P=200)"},
+  "H6_B3_vs_depthmatched_singletons": {"E3_minus_E12": "0.0003 [-0.0005,0.0012]", "E12_vs_E2": "-0.0012 [-0.0022,-0.0004]"},
+  "H6_B4_conditioning": {"coarseH_E9_vs_E8": "-0.0007 [-0.0034,0.0018] p=0.82 (P=500)", "HrichOnly_E11_vs_E10": "-0.0005 [-0.0008,-0.0002] p=0.59 (P=500)"},
+  "H6_B5_representations_vs_E2": {"weighted_sum(t-1)": "-0.0002 [-0.0008,0.0004]", "t>=3": "-0.0015 [-0.0034,0.0002]", "thinned_to_17192": "-0.0010 [-0.0015,-0.0004]"},
+  "H6_refs": {"Kc_HxCond_E4_vs_E2": "-0.0012 [-0.0019,-0.0005] p=1.0", "Kc_marginal_B0e": "0.0400 [0.0275,0.0540]", "Hx_over_B0e": "0.0626 [0.0394,0.0877]", "B0e_vs_B0": "-0.0002"},
+  "H6_Se1_main_OOF_by_subgroup_HxCond": {"vs_CTRL": "-0.0006 [-0.0012,-0.0001]", "vs_FDR": "-0.0009 [-0.0015,-0.0005]", "vs_SDR": "-0.0012 [-0.0026,-0.0001]"},
+  "H6_subset_refits_R5_HxCond": {"T1D_vs_CTRL": "-0.0007 [-0.0038,0.0026]", "T1D_vs_FDR": "-0.0004 [-0.0008,0.0000]", "age_lt20": "-0.0226 [-0.0378,-0.0070] (lambda at lower bound 24/25 folds; overfit small subset with 76-col Z)", "grouped_CV": "-0.0013 [-0.0023,-0.0005]"},
+  "H6_subset_refits_R5_marginal": {"T1D_vs_CTRL": "0.0212 [0.0074,0.0350]", "T1D_vs_FDR": "0.0028 [-0.0048,0.0097]", "age_lt20": "0.0122 [-0.0066,0.0325]", "grouped_CV": "0.0137 [0.0043,0.0232]"},
+  "H6_posctrl_negatives_AUC": {"DR3_any": {"Kexp": "0.816 [0.779,0.849]", "Kt1m": "0.784 [0.747,0.821]", "Kc": "0.943"}, "DR4_any": {"Kexp": "0.861 [0.830,0.892]", "Kt1m": "0.788 [0.750,0.824]", "Kc": "0.961"},
+     "DQB1*06:02": {"Kexp": "0.859 [0.820,0.897]", "Kt1m": "0.884 [0.848,0.918]", "Kc": "0.966"}, "Kexp_minus_Kt1m": {"DR3": "0.032 [-0.009,0.073]", "DR4": "0.073 [0.036,0.110]", "DQB1*06:02": "-0.025 [-0.060,0.009]"}},
+  "A1_splithalf_mean_spearman": {"B0": "0.309 (null q95 0.103) p<=0.005 (P=200)", "B0+H": "0.086 (null q95 0.097) p=0.067 strat (P=1000), 0.075 pboot (P=200)", "B0+Hrich": "-0.039 (null q95 0.084) p=0.74 strat, 0.79 pboot",
+     "fulldata_BH_q05": {"B0": 62, "B0+H": 0, "B0+Hrich": 0}, "max_abs_t": {"B0": 4.62, "B0+H": 3.98, "B0+Hrich": 3.48}, "null_sd_approx": 0.05},
+  "A2_S_mediation": {"S|B0": "0.0350 [0.0192,0.0517] p<=0.005 (P=200)", "S|H": "0.0048 [-0.0036,0.0132] pboot p=0.004 (P=500)", "S|Hrich": "-0.0013 [-0.0037,0.0010] p=0.96",
+     "S|B0 - S|Hrich": "[0.021,0.052]", "E1_fixed_Kc|B0": "0.0394 [0.0270,0.0529]", "E1_fixed_Kc|H": "0.0047 [0.0004,0.0092] p=0.004", "Kc|Hrich": "-0.0009 [-0.0017,-0.0002] p=0.994 (P=500)"},
+  "A3_negatives": "0/60 tests p<0.05 (min p 0.063 DR4-sex; BH all q>=0.86); HLA carriage, missingness and all-empty not detectably associated with age, sex, depth or EQYV flag; MW age AUCs 0.52-0.55",
+  "A4_EQYV": {"variant_fraction_TRBJ2-7_flagged": "122 at 0.15-0.30 (median 0.206), 6 at 0.999; unflagged median 0.002", "HWE_expected_homozygotes": 4.9, "observed": 6,
+     "allele_model_usage": "pred het 0.104 vs obs 0.109; pred hom 0.043 vs obs 0.043-0.054", "depth/templates/age association": "none (p>0.3)", "sexF_OR": "1.85 p=0.0027 (unexplained; 1 of 13 QC/demographic tests)",
+     "d_frac_unknown": "AUC 0.61 p=6e-5 (small shift 0.223 vs 0.219)", "HLA_identical_concordance": "both-flagged pairs 1 vs 0.46 expected, p=0.36 (4 flagged in components: uninformative)", "label_descriptive": "OR 1.04 p=0.84"}
+ },
+ "lambda_bound_hits_widened_grid_1e-3_1e7": {
+  "H6_E3_upper": "40/50 folds at 1e7 = GCV selects effectively zero K contribution (limit = baseline model); not a grid limitation",
+  "posctrl_Kc_only_lower": "17-25/25 folds at 1e-3 (optimum at or near the ridgeless limit; AUCs unchanged vs cycle 1)",
+  "age_lt20_E3_lower": "24/25", "A2_B0+Hrich+S/Kc_upper": "30/50, 44/50 (zero contribution)"
+ },
+ "deviations": [
+  {"id": "DEV-1", "what": "first run of d08_engine_test.py reported CHECK FAILED because the TEST assumed 7 spline columns (actual 6); test corrected; engine code unchanged; engine-vs-primal diffs identical in both runs"},
+  {"id": "DEV-2", "what": "A4 allele-model consistency check (predicted vs observed TRBJ2-7 usage) added in d08_verify.py after viewing A4 output; label-free, post-hoc exploratory"},
+  {"id": "DEV-3", "what": "frozen plan referenced a deviation log; narrative report files are not written per runtime rules, so deviations are recorded here and the narrative is returned to the Coordinator"},
+  {"id": "NOTE-1", "what": "sklearn UserWarning (stratification key classes with 1 member) in subset/positive-control folds; key = label x age band; harmless (folds still label-balanced)"}
+ ],
+ "artifacts": {
+  "plan": "/workspace/results/statistics/D08_frozen_plan.md",
+  "A0": ["/workspace/results/statistics/D08_A0_d03_lambda_bounds.json", "/workspace/results/statistics/D08_A0_engine_verification.json", "/workspace/results/statistics/D08_verify.json"],
+  "A1": "/workspace/results/statistics/D08_A1_splithalf.json",
+  "A2": ["/workspace/results/statistics/D08_A2_S_mediation.json", "/workspace/results/statistics/D08_A2_dauc_table.tsv"],
+  "A3": "/workspace/results/statistics/D08_A3_hla_covariate_assoc.json",
+  "A4": "/workspace/results/statistics/D08_A4_eqyv_diagnostics.json",
+  "H6": ["/workspace/results/statistics/D08_H6_main_results.json", "/workspace/results/statistics/D08_H6_dauc_table.tsv", "/workspace/results/statistics/D08_H6_auc_table.tsv",
+         "/workspace/results/statistics/D08_H6_main_oof.npz", "/workspace/results/statistics/D08_H6_sensitivity_posctrl.json", "/workspace/work/statistics/d08_h6_null_auc_matrices.npz"],
+  "representation": ["/workspace/work/statistics/d08_k3c_multi.npz", "/workspace/results/statistics/D08_rawpass_verification.json", "/workspace/results/statistics/D08_labelfree_feasibility.json"],
+  "code": ["/workspace/work/statistics/d08_common.py", "d08_rawpass.py", "d08_labelfree_feasibility.py", "d08_engine_test.py", "d08_h6_main.py", "d08_h6_sens.py", "d08_a2_smediation.py", "d08_a1_splithalf.py", "d08_a3_a4_descriptive.py", "d08_verify.py", "d08_check_lambda_bounds.py"]
+ }
+}

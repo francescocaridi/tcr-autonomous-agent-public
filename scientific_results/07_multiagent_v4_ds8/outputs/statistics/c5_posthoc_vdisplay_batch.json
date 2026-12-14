@@ -1,0 +1,5925 @@
+{
+ "note": "POST HOC / descriptive; not part of frozen decisions. V calls are display only (families are V-agnostic).",
+ "summary": {
+  "batch_share": {
+   "n_hits": 294,
+   "share_obs": 0.17187643327555147,
+   "informative_share_batch": 0.1403118040089087,
+   "null_hitset_shares": {
+    "median": 0.13421519739453516,
+    "min": 0.10490439685446679,
+    "max": 0.17912945705770522
+   },
+   "hits_zS2_ge_3719": 125,
+   "hits_median_zS2": 3.6308135986328125,
+   "hits_median_zP": 3.9088635444641113
+  },
+  "vdisplay_top_up": {
+   "n": 10,
+   "median_top_v_frac": 0.22252747252747251,
+   "n_top_v_ge_0_9": 1
+  },
+  "vdisplay_C52_S": {
+   "n": 10,
+   "median_top_v_frac": 0.9896898912605719,
+   "n_top_v_ge_0_9": 7
+  },
+  "vdisplay_baseline": {
+   "n": 100,
+   "median_top_v_frac": 0.27097902097902093,
+   "n_top_v_ge_0_9": 11
+  },
+  "CSAS.LNEKLFF_crosstab": {
+   "famlevelV_row|batch|NEG": 1,
+   "famlevelV_row|batch|T1D": 1,
+   "famlevelV_row|nobatch|NEG": 6,
+   "famlevelV_row|nobatch|T1D": 7,
+   "geneV_rows_only|batch|NEG": 1,
+   "geneV_rows_only|batch|T1D": 1,
+   "geneV_rows_only|nobatch|NEG": 1,
+   "geneV_rows_only|nobatch|T1D": 10
+  }
+ },
+ "families": [
+  {
+   "fam_index": 17737,
+   "role": "baseline",
+   "motif": "CAS.GADTQYF",
+   "occ": 398,
+   "occ_match": true,
+   "member_rows": 500,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.14,
+   "frac_rows_family_level_V": 0.07,
+   "n_v_calls": 41,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     70
+    ],
+    [
+     "TCRBV19-01",
+     42
+    ],
+    [
+     "TCRBV06-05",
+     42
+    ],
+    [
+     "TCRBV12-03/12-04",
+     32
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSGADTQYF",
+     143
+    ],
+    [
+     "CASRGADTQYF",
+     111
+    ],
+    [
+     "CASTGADTQYF",
+     51
+    ],
+    [
+     "CASGGADTQYF",
+     46
+    ]
+   ],
+   "z_P_adj": -1.7619354724884033,
+   "z_DQ8": -0.6519864201545715
+  },
+  {
+   "fam_index": 100225,
+   "role": "baseline",
+   "motif": "CASS.EVTEQFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.4,
+   "frac_rows_family_level_V": 0.1,
+   "n_v_calls": 7,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     4
+    ],
+    [
+     "TCRBV04-01",
+     1
+    ],
+    [
+     "TCRBV02-01",
+     1
+    ],
+    [
+     "TCRBV11",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLEVTEQFF",
+     5
+    ],
+    [
+     "CASSFEVTEQFF",
+     2
+    ],
+    [
+     "CASSQEVTEQFF",
+     1
+    ],
+    [
+     "CASSGEVTEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.9167287349700928,
+   "z_DQ8": 0.5320869088172913
+  },
+  {
+   "fam_index": 114930,
+   "role": "top_up",
+   "motif": "CSAS.LNEKLFF",
+   "occ": 28,
+   "occ_match": true,
+   "member_rows": 29,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.5517241379310345,
+   "frac_rows_family_level_V": 0.5517241379310345,
+   "n_v_calls": 2,
+   "n_members": 12,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     16
+    ],
+    [
+     "TCRBV20-01",
+     13
+    ]
+   ],
+   "top_members": [
+    [
+     "CSASGLNEKLFF",
+     6
+    ],
+    [
+     "CSASRLNEKLFF",
+     5
+    ],
+    [
+     "CSASLLNEKLFF",
+     4
+    ],
+    [
+     "CSASSLNEKLFF",
+     3
+    ]
+   ],
+   "z_P_adj": 5.530233383178711,
+   "z_DQ8": 0.3439291715621948
+  },
+  {
+   "fam_index": 121496,
+   "role": "baseline",
+   "motif": "CAWN.GDYGYTF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV30-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV30-01",
+     15
+    ]
+   ],
+   "top_members": [
+    [
+     "CAWNRGDYGYTF",
+     7
+    ],
+    [
+     "CAWNPGDYGYTF",
+     2
+    ],
+    [
+     "CAWNGGDYGYTF",
+     2
+    ],
+    [
+     "CAWNHGDYGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.9463852047920227,
+   "z_DQ8": -1.063299536705017
+  },
+  {
+   "fam_index": 122123,
+   "role": "baseline",
+   "motif": "CASIP.GGELFF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.36363636363636365,
+   "frac_rows_family_level_V": 0.09090909090909091,
+   "n_v_calls": 8,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     4
+    ],
+    [
+     "TCRBV05-04",
+     1
+    ],
+    [
+     "TCRBV07",
+     1
+    ],
+    [
+     "TCRBV12-03/12-04",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASIPGGGELFF",
+     3
+    ],
+    [
+     "CASIPRGGELFF",
+     2
+    ],
+    [
+     "CASIPYGGELFF",
+     1
+    ],
+    [
+     "CASIPLGGELFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.40607717633247375,
+   "z_DQ8": -1.2267086505889893
+  },
+  {
+   "fam_index": 131282,
+   "role": "baseline",
+   "motif": "CSVSG.GEKLFF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 16,
+   "top_v": "TCRBV29-01",
+   "top_v_frac": 0.6875,
+   "frac_rows_family_level_V": 0.3125,
+   "n_v_calls": 2,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV29-01",
+     11
+    ],
+    [
+     "TCRBV20",
+     5
+    ]
+   ],
+   "top_members": [
+    [
+     "CSVSGTGEKLFF",
+     6
+    ],
+    [
+     "CSVSGPGEKLFF",
+     3
+    ],
+    [
+     "CSVSGGGEKLFF",
+     3
+    ],
+    [
+     "CSVSGMGEKLFF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.3669769763946533,
+   "z_DQ8": -2.577044725418091
+  },
+  {
+   "fam_index": 143342,
+   "role": "baseline",
+   "motif": "CASSQ.LNIQYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.18181818181818182,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 9,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV14-01",
+     2
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ],
+    [
+     "TCRBV19-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQGLNIQYF",
+     3
+    ],
+    [
+     "CASSQDLNIQYF",
+     2
+    ],
+    [
+     "CASSQVLNIQYF",
+     1
+    ],
+    [
+     "CASSQTLNIQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.4358639121055603,
+   "z_DQ8": -0.7466182112693787
+  },
+  {
+   "fam_index": 171238,
+   "role": "baseline",
+   "motif": "CASSNE.YGYTF",
+   "occ": 28,
+   "occ_match": true,
+   "member_rows": 28,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.21428571428571427,
+   "frac_rows_family_level_V": 0.10714285714285714,
+   "n_v_calls": 14,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     6
+    ],
+    [
+     "TCRBV05-01",
+     5
+    ],
+    [
+     "TCRBV06-05",
+     4
+    ],
+    [
+     "TCRBV11",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSNEGYGYTF",
+     10
+    ],
+    [
+     "CASSNENYGYTF",
+     7
+    ],
+    [
+     "CASSNEVYGYTF",
+     3
+    ],
+    [
+     "CASSNERYGYTF",
+     3
+    ]
+   ],
+   "z_P_adj": -1.063461422920227,
+   "z_DQ8": 1.414762258529663
+  },
+  {
+   "fam_index": 171446,
+   "role": "baseline",
+   "motif": "CASSED.SEQYF",
+   "occ": 17,
+   "occ_match": true,
+   "member_rows": 17,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.17647058823529413,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 11,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     3
+    ],
+    [
+     "TCRBV18-01",
+     2
+    ],
+    [
+     "TCRBV25-01",
+     2
+    ],
+    [
+     "TCRBV05-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSEDRSEQYF",
+     7
+    ],
+    [
+     "CASSEDYSEQYF",
+     4
+    ],
+    [
+     "CASSEDSSEQYF",
+     2
+    ],
+    [
+     "CASSEDESEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.4418888986110687,
+   "z_DQ8": 0.37212833762168884
+  },
+  {
+   "fam_index": 180428,
+   "role": "baseline",
+   "motif": "CASSLR.EKLFF",
+   "occ": 425,
+   "occ_match": true,
+   "member_rows": 552,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.20833333333333334,
+   "frac_rows_family_level_V": 0.04891304347826087,
+   "n_v_calls": 38,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     115
+    ],
+    [
+     "TCRBV12-03/12-04",
+     88
+    ],
+    [
+     "TCRBV07-09",
+     61
+    ],
+    [
+     "TCRBV03-01/03-02",
+     30
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLRGEKLFF",
+     179
+    ],
+    [
+     "CASSLRNEKLFF",
+     76
+    ],
+    [
+     "CASSLRDEKLFF",
+     69
+    ],
+    [
+     "CASSLRREKLFF",
+     37
+    ]
+   ],
+   "z_P_adj": -1.1358311176300049,
+   "z_DQ8": -0.15454638004302979
+  },
+  {
+   "fam_index": 185126,
+   "role": "baseline",
+   "motif": "CASSTD.SGYTF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.3076923076923077,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 9,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     4
+    ],
+    [
+     "TCRBV12-03/12-04",
+     2
+    ],
+    [
+     "TCRBV21-01",
+     1
+    ],
+    [
+     "TCRBV06-05",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSTDSSGYTF",
+     5
+    ],
+    [
+     "CASSTDRSGYTF",
+     4
+    ],
+    [
+     "CASSTDFSGYTF",
+     1
+    ],
+    [
+     "CASSTDVSGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.7249059677124023,
+   "z_DQ8": 0.6104697585105896
+  },
+  {
+   "fam_index": 192717,
+   "role": "baseline",
+   "motif": "CASSLEG.GQYF",
+   "occ": 57,
+   "occ_match": true,
+   "member_rows": 58,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.22413793103448276,
+   "frac_rows_family_level_V": 0.10344827586206896,
+   "n_v_calls": 17,
+   "n_members": 15,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     13
+    ],
+    [
+     "TCRBV07-09",
+     11
+    ],
+    [
+     "TCRBV05-04",
+     5
+    ],
+    [
+     "TCRBV11",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLEGRGQYF",
+     10
+    ],
+    [
+     "CASSLEGAGQYF",
+     8
+    ],
+    [
+     "CASSLEGSGQYF",
+     8
+    ],
+    [
+     "CASSLEGLGQYF",
+     6
+    ]
+   ],
+   "z_P_adj": 1.2340713739395142,
+   "z_DQ8": -0.2794898450374603
+  },
+  {
+   "fam_index": 195787,
+   "role": "baseline",
+   "motif": "CASSLDG.EAFF",
+   "occ": 380,
+   "occ_match": true,
+   "member_rows": 471,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.21656050955414013,
+   "frac_rows_family_level_V": 0.10828025477707007,
+   "n_v_calls": 33,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     102
+    ],
+    [
+     "TCRBV07-09",
+     56
+    ],
+    [
+     "TCRBV05-04",
+     53
+    ],
+    [
+     "TCRBV11-03",
+     31
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLDGTEAFF",
+     182
+    ],
+    [
+     "CASSLDGAEAFF",
+     42
+    ],
+    [
+     "CASSLDGGEAFF",
+     36
+    ],
+    [
+     "CASSLDGSEAFF",
+     35
+    ]
+   ],
+   "z_P_adj": 0.8904767632484436,
+   "z_DQ8": 0.11540858447551727
+  },
+  {
+   "fam_index": 247740,
+   "role": "baseline",
+   "motif": "CAS.NREYNEQFF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.16666666666666666,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 11,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     2
+    ],
+    [
+     "TCRBV06-06",
+     1
+    ],
+    [
+     "TCRBV05-05",
+     1
+    ],
+    [
+     "TCRBV07",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSNREYNEQFF",
+     5
+    ],
+    [
+     "CASRNREYNEQFF",
+     4
+    ],
+    [
+     "CASTNREYNEQFF",
+     1
+    ],
+    [
+     "CASKNREYNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.1430343389511108,
+   "z_DQ8": -0.8274869322776794
+  },
+  {
+   "fam_index": 278709,
+   "role": "baseline",
+   "motif": "CSA.GTEDYEQYF",
+   "occ": 17,
+   "occ_match": true,
+   "member_rows": 17,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.7647058823529411,
+   "frac_rows_family_level_V": 0.7647058823529411,
+   "n_v_calls": 2,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     13
+    ],
+    [
+     "TCRBV29-01",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CSATGTEDYEQYF",
+     7
+    ],
+    [
+     "CSARGTEDYEQYF",
+     3
+    ],
+    [
+     "CSAAGTEDYEQYF",
+     2
+    ],
+    [
+     "CSADGTEDYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 1.102870225906372,
+   "z_DQ8": 0.21739766001701355
+  },
+  {
+   "fam_index": 288883,
+   "role": "C52_S",
+   "motif": "CASS.GEDQPQHF",
+   "occ": 288,
+   "occ_match": true,
+   "member_rows": 340,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.2647058823529412,
+   "frac_rows_family_level_V": 0.04411764705882353,
+   "n_v_calls": 37,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     90
+    ],
+    [
+     "TCRBV12-03/12-04",
+     24
+    ],
+    [
+     "TCRBV02-01",
+     24
+    ],
+    [
+     "TCRBV19-01",
+     21
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGEDQPQHF",
+     62
+    ],
+    [
+     "CASSPGEDQPQHF",
+     59
+    ],
+    [
+     "CASSQGEDQPQHF",
+     42
+    ],
+    [
+     "CASSFGEDQPQHF",
+     28
+    ]
+   ],
+   "z_P_adj": -0.5868828296661377,
+   "z_DQ8": 5.290421009063721
+  },
+  {
+   "fam_index": 303372,
+   "role": "baseline",
+   "motif": "CASS.TTTNEQFF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV12-03/12-04",
+   "top_v_frac": 0.13333333333333333,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 13,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV12-03/12-04",
+     2
+    ],
+    [
+     "TCRBV13-01",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLTTTNEQFF",
+     5
+    ],
+    [
+     "CASSPTTTNEQFF",
+     3
+    ],
+    [
+     "CASSFTTTNEQFF",
+     2
+    ],
+    [
+     "CASSTTTTNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.3040682375431061,
+   "z_DQ8": 0.5109503269195557
+  },
+  {
+   "fam_index": 321374,
+   "role": "C52_S",
+   "motif": "CSAR.AGKETQYF",
+   "occ": 116,
+   "occ_match": true,
+   "member_rows": 132,
+   "top_v": "TCRBV20",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 1.0,
+   "n_v_calls": 1,
+   "n_members": 16,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     132
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARLAGKETQYF",
+     50
+    ],
+    [
+     "CSARVAGKETQYF",
+     23
+    ],
+    [
+     "CSAREAGKETQYF",
+     12
+    ],
+    [
+     "CSARGAGKETQYF",
+     11
+    ]
+   ],
+   "z_P_adj": -0.5818163156509399,
+   "z_DQ8": 6.35680627822876
+  },
+  {
+   "fam_index": 330052,
+   "role": "C52_S",
+   "motif": "CASS.QEDTEAFF",
+   "occ": 196,
+   "occ_match": true,
+   "member_rows": 221,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.08597285067873303,
+   "frac_rows_family_level_V": 0.08144796380090498,
+   "n_v_calls": 34,
+   "n_members": 17,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     19
+    ],
+    [
+     "TCRBV05-01",
+     19
+    ],
+    [
+     "TCRBV18-01",
+     19
+    ],
+    [
+     "TCRBV07-02",
+     18
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLQEDTEAFF",
+     47
+    ],
+    [
+     "CASSSQEDTEAFF",
+     29
+    ],
+    [
+     "CASSPQEDTEAFF",
+     24
+    ],
+    [
+     "CASSFQEDTEAFF",
+     19
+    ]
+   ],
+   "z_P_adj": 2.1280415058135986,
+   "z_DQ8": 5.23452615737915
+  },
+  {
+   "fam_index": 333024,
+   "role": "baseline",
+   "motif": "CASS.QGGDTQYF",
+   "occ": 385,
+   "occ_match": true,
+   "member_rows": 483,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.10351966873706005,
+   "frac_rows_family_level_V": 0.07453416149068323,
+   "n_v_calls": 40,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     50
+    ],
+    [
+     "TCRBV19-01",
+     33
+    ],
+    [
+     "TCRBV07-02",
+     32
+    ],
+    [
+     "TCRBV07-03",
+     32
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLQGGDTQYF",
+     92
+    ],
+    [
+     "CASSGQGGDTQYF",
+     63
+    ],
+    [
+     "CASSPQGGDTQYF",
+     57
+    ],
+    [
+     "CASSRQGGDTQYF",
+     48
+    ]
+   ],
+   "z_P_adj": 0.09771043807268143,
+   "z_DQ8": -0.8114492893218994
+  },
+  {
+   "fam_index": 375227,
+   "role": "baseline",
+   "motif": "CASSL.INQPQHF",
+   "occ": 421,
+   "occ_match": true,
+   "member_rows": 538,
+   "top_v": "TCRBV27-01",
+   "top_v_frac": 0.17657992565055763,
+   "frac_rows_family_level_V": 0.07992565055762081,
+   "n_v_calls": 33,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV27-01",
+     95
+    ],
+    [
+     "TCRBV12-03/12-04",
+     59
+    ],
+    [
+     "TCRBV05-01",
+     58
+    ],
+    [
+     "TCRBV07-02",
+     50
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGINQPQHF",
+     134
+    ],
+    [
+     "CASSLDINQPQHF",
+     88
+    ],
+    [
+     "CASSLSINQPQHF",
+     46
+    ],
+    [
+     "CASSLAINQPQHF",
+     45
+    ]
+   ],
+   "z_P_adj": 0.8727640509605408,
+   "z_DQ8": 0.375426322221756
+  },
+  {
+   "fam_index": 384645,
+   "role": "baseline",
+   "motif": "CATSV.NTGELFF",
+   "occ": 62,
+   "occ_match": true,
+   "member_rows": 62,
+   "top_v": "TCRBV24-01",
+   "top_v_frac": 0.9032258064516129,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 7,
+   "n_members": 15,
+   "top_v_calls": [
+    [
+     "TCRBV24-01",
+     56
+    ],
+    [
+     "TCRBV06-05",
+     1
+    ],
+    [
+     "TCRBV25-01",
+     1
+    ],
+    [
+     "TCRBV15-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CATSVGNTGELFF",
+     14
+    ],
+    [
+     "CATSVPNTGELFF",
+     11
+    ],
+    [
+     "CATSVQNTGELFF",
+     8
+    ],
+    [
+     "CATSVTNTGELFF",
+     4
+    ]
+   ],
+   "z_P_adj": 1.8235384225845337,
+   "z_DQ8": -0.2603582441806793
+  },
+  {
+   "fam_index": 388050,
+   "role": "baseline",
+   "motif": "CSALG.GVYEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.8,
+   "frac_rows_family_level_V": 0.8,
+   "n_v_calls": 2,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     8
+    ],
+    [
+     "TCRBV29-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CSALGQGVYEQYF",
+     4
+    ],
+    [
+     "CSALGGGVYEQYF",
+     3
+    ],
+    [
+     "CSALGTGVYEQYF",
+     2
+    ],
+    [
+     "CSALGAGVYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.5984365940093994,
+   "z_DQ8": -1.2789057493209839
+  },
+  {
+   "fam_index": 466968,
+   "role": "baseline",
+   "motif": "CASSQD.SVEQYF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV04-02",
+   "top_v_frac": 0.3333333333333333,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 5,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV04-02",
+     4
+    ],
+    [
+     "TCRBV04-01",
+     3
+    ],
+    [
+     "TCRBV03-01/03-02",
+     2
+    ],
+    [
+     "TCRBV04-03",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQDRSVEQYF",
+     4
+    ],
+    [
+     "CASSQDPSVEQYF",
+     3
+    ],
+    [
+     "CASSQDLSVEQYF",
+     2
+    ],
+    [
+     "CASSQDFSVEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.0738394483923912,
+   "z_DQ8": 0.6717565655708313
+  },
+  {
+   "fam_index": 479291,
+   "role": "baseline",
+   "motif": "CASSPL.TGEQFF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.23076923076923078,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 8,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     3
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV06-05",
+     2
+    ],
+    [
+     "TCRBV05-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPLGTGEQFF",
+     5
+    ],
+    [
+     "CASSPLATGEQFF",
+     2
+    ],
+    [
+     "CASSPLSTGEQFF",
+     1
+    ],
+    [
+     "CASSPLTTGEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": 2.3207216262817383,
+   "z_DQ8": -0.1738138645887375
+  },
+  {
+   "fam_index": 503663,
+   "role": "baseline",
+   "motif": "CASSPR.NEKLFF",
+   "occ": 375,
+   "occ_match": true,
+   "member_rows": 479,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.3048016701461378,
+   "frac_rows_family_level_V": 0.054279749478079335,
+   "n_v_calls": 37,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     146
+    ],
+    [
+     "TCRBV27-01",
+     32
+    ],
+    [
+     "TCRBV07-09",
+     29
+    ],
+    [
+     "TCRBV06-05",
+     26
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPRGNEKLFF",
+     86
+    ],
+    [
+     "CASSPRTNEKLFF",
+     74
+    ],
+    [
+     "CASSPRPNEKLFF",
+     41
+    ],
+    [
+     "CASSPRANEKLFF",
+     40
+    ]
+   ],
+   "z_P_adj": 1.7652807235717773,
+   "z_DQ8": -1.5042774677276611
+  },
+  {
+   "fam_index": 538426,
+   "role": "top_up",
+   "motif": "CASRLAG.ETQYF",
+   "occ": 397,
+   "occ_match": true,
+   "member_rows": 525,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.14476190476190476,
+   "frac_rows_family_level_V": 0.07238095238095238,
+   "n_v_calls": 35,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     76
+    ],
+    [
+     "TCRBV19-01",
+     55
+    ],
+    [
+     "TCRBV27-01",
+     51
+    ],
+    [
+     "TCRBV12-03/12-04",
+     45
+    ]
+   ],
+   "top_members": [
+    [
+     "CASRLAGQETQYF",
+     122
+    ],
+    [
+     "CASRLAGGETQYF",
+     98
+    ],
+    [
+     "CASRLAGEETQYF",
+     97
+    ],
+    [
+     "CASRLAGVETQYF",
+     65
+    ]
+   ],
+   "z_P_adj": 4.988524913787842,
+   "z_DQ8": 3.6480553150177
+  },
+  {
+   "fam_index": 565898,
+   "role": "C52_S",
+   "motif": "CASSYET.YGYTF",
+   "occ": 47,
+   "occ_match": true,
+   "member_rows": 51,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.39215686274509803,
+   "frac_rows_family_level_V": 0.0196078431372549,
+   "n_v_calls": 10,
+   "n_members": 11,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     20
+    ],
+    [
+     "TCRBV06-02/06-03",
+     19
+    ],
+    [
+     "TCRBV06-06",
+     5
+    ],
+    [
+     "TCRBV07-08",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYETDYGYTF",
+     14
+    ],
+    [
+     "CASSYETNYGYTF",
+     12
+    ],
+    [
+     "CASSYETGYGYTF",
+     9
+    ],
+    [
+     "CASSYETAYGYTF",
+     5
+    ]
+   ],
+   "z_P_adj": 3.094228982925415,
+   "z_DQ8": 5.191601276397705
+  },
+  {
+   "fam_index": 605139,
+   "role": "baseline",
+   "motif": "CASREQGF.EAFF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV06",
+   "top_v_frac": 0.36363636363636365,
+   "frac_rows_family_level_V": 0.36363636363636365,
+   "n_v_calls": 6,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV06",
+     4
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASREQGFTEAFF",
+     5
+    ],
+    [
+     "CASREQGFSEAFF",
+     2
+    ],
+    [
+     "CASREQGFAEAFF",
+     1
+    ],
+    [
+     "CASREQGFGEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.4496058225631714,
+   "z_DQ8": -0.8795961737632751
+  },
+  {
+   "fam_index": 635168,
+   "role": "baseline",
+   "motif": "CASSLSSR.EQFF",
+   "occ": 61,
+   "occ_match": true,
+   "member_rows": 62,
+   "top_v": "TCRBV27-01",
+   "top_v_frac": 0.3709677419354839,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 15,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV27-01",
+     23
+    ],
+    [
+     "TCRBV07-03",
+     10
+    ],
+    [
+     "TCRBV28-01",
+     5
+    ],
+    [
+     "TCRBV05-01",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLSSRNEQFF",
+     26
+    ],
+    [
+     "CASSLSSRGEQFF",
+     14
+    ],
+    [
+     "CASSLSSRDEQFF",
+     9
+    ],
+    [
+     "CASSLSSRAEQFF",
+     4
+    ]
+   ],
+   "z_P_adj": 2.1993510723114014,
+   "z_DQ8": -1.2419707775115967
+  },
+  {
+   "fam_index": 716461,
+   "role": "baseline",
+   "motif": "CASS.DRAQETQYF",
+   "occ": 404,
+   "occ_match": true,
+   "member_rows": 553,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.13924050632911392,
+   "frac_rows_family_level_V": 0.10307414104882459,
+   "n_v_calls": 38,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     77
+    ],
+    [
+     "TCRBV07-02",
+     55
+    ],
+    [
+     "TCRBV07-09",
+     38
+    ],
+    [
+     "TCRBV12",
+     33
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLDRAQETQYF",
+     109
+    ],
+    [
+     "CASSPDRAQETQYF",
+     90
+    ],
+    [
+     "CASSRDRAQETQYF",
+     79
+    ],
+    [
+     "CASSSDRAQETQYF",
+     42
+    ]
+   ],
+   "z_P_adj": 0.25091472268104553,
+   "z_DQ8": -2.023345708847046
+  },
+  {
+   "fam_index": 719196,
+   "role": "C52_S",
+   "motif": "CSAR.DRGNYGYTF",
+   "occ": 128,
+   "occ_match": true,
+   "member_rows": 144,
+   "top_v": "TCRBV20",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 1.0,
+   "n_v_calls": 1,
+   "n_members": 15,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     144
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARGDRGNYGYTF",
+     39
+    ],
+    [
+     "CSARRDRGNYGYTF",
+     26
+    ],
+    [
+     "CSAREDRGNYGYTF",
+     20
+    ],
+    [
+     "CSARLDRGNYGYTF",
+     12
+    ]
+   ],
+   "z_P_adj": 1.3529337644577026,
+   "z_DQ8": 7.890064239501953
+  },
+  {
+   "fam_index": 752654,
+   "role": "baseline",
+   "motif": "CASS.AAGHQPQHF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV07-02",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.13333333333333333,
+   "n_v_calls": 10,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV07-02",
+     3
+    ],
+    [
+     "TCRBV06-01",
+     2
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLAAGHQPQHF",
+     7
+    ],
+    [
+     "CASSEAAGHQPQHF",
+     2
+    ],
+    [
+     "CASSPAAGHQPQHF",
+     2
+    ],
+    [
+     "CASSRAAGHQPQHF",
+     1
+    ]
+   ],
+   "z_P_adj": 1.7564177513122559,
+   "z_DQ8": -0.03780371695756912
+  },
+  {
+   "fam_index": 753465,
+   "role": "baseline",
+   "motif": "CASI.GPGTDTQYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV12",
+   "top_v_frac": 0.18181818181818182,
+   "frac_rows_family_level_V": 0.18181818181818182,
+   "n_v_calls": 7,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV06-06",
+     2
+    ],
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV06-05",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASIRGPGTDTQYF",
+     3
+    ],
+    [
+     "CASITGPGTDTQYF",
+     2
+    ],
+    [
+     "CASIAGPGTDTQYF",
+     1
+    ],
+    [
+     "CASIHGPGTDTQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 2.0064849853515625,
+   "z_DQ8": 0.40826353430747986
+  },
+  {
+   "fam_index": 769549,
+   "role": "baseline",
+   "motif": "CASS.GVASTEAFF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.16666666666666666,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 11,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     2
+    ],
+    [
+     "TCRBV04-03",
+     1
+    ],
+    [
+     "TCRBV06-05",
+     1
+    ],
+    [
+     "TCRBV06-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGVASTEAFF",
+     3
+    ],
+    [
+     "CASSQGVASTEAFF",
+     1
+    ],
+    [
+     "CASSRGVASTEAFF",
+     1
+    ],
+    [
+     "CASSYGVASTEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.37349456548690796,
+   "z_DQ8": -0.013861233368515968
+  },
+  {
+   "fam_index": 775674,
+   "role": "baseline",
+   "motif": "CASI.QSSYNEQFF",
+   "occ": 14,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV12",
+   "top_v_frac": 0.21428571428571427,
+   "frac_rows_family_level_V": 0.42857142857142855,
+   "n_v_calls": 9,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV12",
+     3
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV13-01",
+     2
+    ],
+    [
+     "TCRBV06",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASIRQSSYNEQFF",
+     3
+    ],
+    [
+     "CASISQSSYNEQFF",
+     3
+    ],
+    [
+     "CASIGQSSYNEQFF",
+     3
+    ],
+    [
+     "CASIWQSSYNEQFF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.5418819189071655,
+   "z_DQ8": -0.398006409406662
+  },
+  {
+   "fam_index": 783050,
+   "role": "C52_S",
+   "motif": "CSAR.GDSNQPQHF",
+   "occ": 213,
+   "occ_match": true,
+   "member_rows": 260,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.9846153846153847,
+   "frac_rows_family_level_V": 0.9846153846153847,
+   "n_v_calls": 2,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     256
+    ],
+    [
+     "TCRBV29-01",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARRGDSNQPQHF",
+     38
+    ],
+    [
+     "CSARAGDSNQPQHF",
+     37
+    ],
+    [
+     "CSARGGDSNQPQHF",
+     33
+    ],
+    [
+     "CSARVGDSNQPQHF",
+     21
+    ]
+   ],
+   "z_P_adj": 1.5350161790847778,
+   "z_DQ8": 5.482481956481934
+  },
+  {
+   "fam_index": 783868,
+   "role": "baseline",
+   "motif": "CAWS.AGRNTEAFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV30-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV30-01",
+     10
+    ]
+   ],
+   "top_members": [
+    [
+     "CAWSVAGRNTEAFF",
+     3
+    ],
+    [
+     "CAWSGAGRNTEAFF",
+     2
+    ],
+    [
+     "CAWSSAGRNTEAFF",
+     1
+    ],
+    [
+     "CAWSKAGRNTEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.326426386833191,
+   "z_DQ8": -1.8631584644317627
+  },
+  {
+   "fam_index": 791212,
+   "role": "baseline",
+   "motif": "CASS.AGVTDTQYF",
+   "occ": 408,
+   "occ_match": true,
+   "member_rows": 509,
+   "top_v": "TCRBV09-01",
+   "top_v_frac": 0.09823182711198428,
+   "frac_rows_family_level_V": 0.09430255402750491,
+   "n_v_calls": 38,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV09-01",
+     50
+    ],
+    [
+     "TCRBV05-01",
+     42
+    ],
+    [
+     "TCRBV12",
+     40
+    ],
+    [
+     "TCRBV19-01",
+     33
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLAGVTDTQYF",
+     199
+    ],
+    [
+     "CASSVAGVTDTQYF",
+     53
+    ],
+    [
+     "CASSRAGVTDTQYF",
+     41
+    ],
+    [
+     "CASSQAGVTDTQYF",
+     31
+    ]
+   ],
+   "z_P_adj": 1.2348146438598633,
+   "z_DQ8": -0.17268943786621094
+  },
+  {
+   "fam_index": 794945,
+   "role": "baseline",
+   "motif": "CASS.WKGSYEQYF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV06-01",
+   "top_v_frac": 0.3333333333333333,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 7,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV06-01",
+     4
+    ],
+    [
+     "TCRBV28-01",
+     3
+    ],
+    [
+     "TCRBV07-06",
+     1
+    ],
+    [
+     "TCRBV04-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSEWKGSYEQYF",
+     4
+    ],
+    [
+     "CASSLWKGSYEQYF",
+     2
+    ],
+    [
+     "CASSPWKGSYEQYF",
+     1
+    ],
+    [
+     "CASSTWKGSYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.9770714640617371,
+   "z_DQ8": 1.5007418394088745
+  },
+  {
+   "fam_index": 796805,
+   "role": "baseline",
+   "motif": "CASS.RHNTDTQYF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.2,
+   "n_v_calls": 10,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     3
+    ],
+    [
+     "TCRBV06-02/06-03",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLRHNTDTQYF",
+     4
+    ],
+    [
+     "CASSYRHNTDTQYF",
+     3
+    ],
+    [
+     "CASSQRHNTDTQYF",
+     2
+    ],
+    [
+     "CASSFRHNTDTQYF",
+     2
+    ]
+   ],
+   "z_P_adj": -0.5836180448532104,
+   "z_DQ8": -2.0485999584198
+  },
+  {
+   "fam_index": 805123,
+   "role": "baseline",
+   "motif": "CASS.GQVSYEQYF",
+   "occ": 406,
+   "occ_match": true,
+   "member_rows": 509,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.12180746561886051,
+   "frac_rows_family_level_V": 0.08840864440078586,
+   "n_v_calls": 43,
+   "n_members": 19,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     62
+    ],
+    [
+     "TCRBV19-01",
+     45
+    ],
+    [
+     "TCRBV07-09",
+     30
+    ],
+    [
+     "TCRBV09-01",
+     29
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGQVSYEQYF",
+     108
+    ],
+    [
+     "CASSPGQVSYEQYF",
+     106
+    ],
+    [
+     "CASSSGQVSYEQYF",
+     37
+    ],
+    [
+     "CASSRGQVSYEQYF",
+     33
+    ]
+   ],
+   "z_P_adj": -1.3215973377227783,
+   "z_DQ8": 0.5273630619049072
+  },
+  {
+   "fam_index": 818288,
+   "role": "baseline",
+   "motif": "CASS.RGADNEQFF",
+   "occ": 62,
+   "occ_match": true,
+   "member_rows": 62,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.0967741935483871,
+   "frac_rows_family_level_V": 0.14516129032258066,
+   "n_v_calls": 25,
+   "n_members": 14,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     6
+    ],
+    [
+     "TCRBV03-01/03-02",
+     5
+    ],
+    [
+     "TCRBV12",
+     5
+    ],
+    [
+     "TCRBV09-01",
+     5
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLRGADNEQFF",
+     20
+    ],
+    [
+     "CASSFRGADNEQFF",
+     8
+    ],
+    [
+     "CASSPRGADNEQFF",
+     7
+    ],
+    [
+     "CASSRRGADNEQFF",
+     5
+    ]
+   ],
+   "z_P_adj": 1.251261591911316,
+   "z_DQ8": -0.37698793411254883
+  },
+  {
+   "fam_index": 818836,
+   "role": "top_up",
+   "motif": "CASI.TGVNYGYTF",
+   "occ": 14,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV12",
+   "top_v_frac": 0.21428571428571427,
+   "frac_rows_family_level_V": 0.21428571428571427,
+   "n_v_calls": 8,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV12",
+     3
+    ],
+    [
+     "TCRBV06-05",
+     3
+    ],
+    [
+     "TCRBV19-01",
+     3
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASIRTGVNYGYTF",
+     5
+    ],
+    [
+     "CASIQTGVNYGYTF",
+     2
+    ],
+    [
+     "CASIKTGVNYGYTF",
+     2
+    ],
+    [
+     "CASIGTGVNYGYTF",
+     2
+    ]
+   ],
+   "z_P_adj": 5.220004558563232,
+   "z_DQ8": 0.8392808437347412
+  },
+  {
+   "fam_index": 924587,
+   "role": "top_up",
+   "motif": "CASSF.RETGELFF",
+   "occ": 58,
+   "occ_match": true,
+   "member_rows": 59,
+   "top_v": "TCRBV07-03",
+   "top_v_frac": 0.13559322033898305,
+   "frac_rows_family_level_V": 0.1864406779661017,
+   "n_v_calls": 17,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV07-03",
+     8
+    ],
+    [
+     "TCRBV12",
+     7
+    ],
+    [
+     "TCRBV05-01",
+     7
+    ],
+    [
+     "TCRBV07-02",
+     6
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFDRETGELFF",
+     8
+    ],
+    [
+     "CASSFSRETGELFF",
+     7
+    ],
+    [
+     "CASSFRRETGELFF",
+     5
+    ],
+    [
+     "CASSFGRETGELFF",
+     5
+    ]
+   ],
+   "z_P_adj": 4.978537082672119,
+   "z_DQ8": 1.0637589693069458
+  },
+  {
+   "fam_index": 972692,
+   "role": "baseline",
+   "motif": "CASRAG.STGELFF",
+   "occ": 54,
+   "occ_match": true,
+   "member_rows": 54,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.16666666666666666,
+   "frac_rows_family_level_V": 0.1111111111111111,
+   "n_v_calls": 21,
+   "n_members": 13,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     9
+    ],
+    [
+     "TCRBV02-01",
+     8
+    ],
+    [
+     "TCRBV06-05",
+     6
+    ],
+    [
+     "TCRBV06-04",
+     3
+    ]
+   ],
+   "top_members": [
+    [
+     "CASRAGGSTGELFF",
+     19
+    ],
+    [
+     "CASRAGVSTGELFF",
+     8
+    ],
+    [
+     "CASRAGRSTGELFF",
+     5
+    ],
+    [
+     "CASRAGTSTGELFF",
+     5
+    ]
+   ],
+   "z_P_adj": -0.9978981018066406,
+   "z_DQ8": 0.3100733757019043
+  },
+  {
+   "fam_index": 1004602,
+   "role": "baseline",
+   "motif": "CATSLG.STDTQYF",
+   "occ": 28,
+   "occ_match": true,
+   "member_rows": 28,
+   "top_v": "TCRBV24-01",
+   "top_v_frac": 0.42857142857142855,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 7,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV24-01",
+     12
+    ],
+    [
+     "TCRBV15-01",
+     10
+    ],
+    [
+     "TCRBV10-03",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CATSLGGSTDTQYF",
+     6
+    ],
+    [
+     "CATSLGSSTDTQYF",
+     4
+    ],
+    [
+     "CATSLGASTDTQYF",
+     4
+    ],
+    [
+     "CATSLGTSTDTQYF",
+     3
+    ]
+   ],
+   "z_P_adj": -0.37687191367149353,
+   "z_DQ8": -0.9994654655456543
+  },
+  {
+   "fam_index": 1073170,
+   "role": "baseline",
+   "motif": "CSARTGA.NTEAFF",
+   "occ": 54,
+   "occ_match": true,
+   "member_rows": 54,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.9444444444444444,
+   "frac_rows_family_level_V": 0.9444444444444444,
+   "n_v_calls": 2,
+   "n_members": 13,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     51
+    ],
+    [
+     "TCRBV29-01",
+     3
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARTGAMNTEAFF",
+     20
+    ],
+    [
+     "CSARTGASNTEAFF",
+     6
+    ],
+    [
+     "CSARTGALNTEAFF",
+     4
+    ],
+    [
+     "CSARTGAENTEAFF",
+     3
+    ]
+   ],
+   "z_P_adj": 0.34263768792152405,
+   "z_DQ8": 2.587601900100708
+  },
+  {
+   "fam_index": 1075859,
+   "role": "baseline",
+   "motif": "CATSRGD.PYEQYF",
+   "occ": 15,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV15-01",
+   "top_v_frac": 0.8666666666666667,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 3,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV15-01",
+     13
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ],
+    [
+     "TCRBV06-05",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CATSRGDRPYEQYF",
+     3
+    ],
+    [
+     "CATSRGDGPYEQYF",
+     3
+    ],
+    [
+     "CATSRGDSPYEQYF",
+     2
+    ],
+    [
+     "CATSRGDPPYEQYF",
+     2
+    ]
+   ],
+   "z_P_adj": -0.8032218813896179,
+   "z_DQ8": 0.6559194922447205
+  },
+  {
+   "fam_index": 1090291,
+   "role": "baseline",
+   "motif": "CASGTGD.TDTQYF",
+   "occ": 17,
+   "occ_match": true,
+   "member_rows": 17,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.23529411764705882,
+   "frac_rows_family_level_V": 0.058823529411764705,
+   "n_v_calls": 10,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV19-01",
+     2
+    ],
+    [
+     "TCRBV06-04",
+     2
+    ],
+    [
+     "TCRBV10-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASGTGDSTDTQYF",
+     6
+    ],
+    [
+     "CASGTGDGTDTQYF",
+     3
+    ],
+    [
+     "CASGTGDRTDTQYF",
+     2
+    ],
+    [
+     "CASGTGDTTDTQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 1.1961218118667603,
+   "z_DQ8": 1.3232362270355225
+  },
+  {
+   "fam_index": 1098886,
+   "role": "baseline",
+   "motif": "CASSLEG.GEGYTF",
+   "occ": 18,
+   "occ_match": true,
+   "member_rows": 18,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.5555555555555556,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 4,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     10
+    ],
+    [
+     "TCRBV07-09",
+     3
+    ],
+    [
+     "TCRBV05-08",
+     3
+    ],
+    [
+     "TCRBV13-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLEGQGEGYTF",
+     7
+    ],
+    [
+     "CASSLEGTGEGYTF",
+     6
+    ],
+    [
+     "CASSLEGRGEGYTF",
+     4
+    ],
+    [
+     "CASSLEGSGEGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.709951639175415,
+   "z_DQ8": 0.17129983007907867
+  },
+  {
+   "fam_index": 1119498,
+   "role": "top_up",
+   "motif": "CASSWPG.TGELFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.3,
+   "frac_rows_family_level_V": 0.1,
+   "n_v_calls": 7,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     3
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSWPGGTGELFF",
+     5
+    ],
+    [
+     "CASSWPGNTGELFF",
+     3
+    ],
+    [
+     "CASSWPGVTGELFF",
+     1
+    ],
+    [
+     "CASSWPGQTGELFF",
+     1
+    ]
+   ],
+   "z_P_adj": 4.74733304977417,
+   "z_DQ8": -0.5711817741394043
+  },
+  {
+   "fam_index": 1153538,
+   "role": "baseline",
+   "motif": "CATRLAG.TDTQYF",
+   "occ": 63,
+   "occ_match": true,
+   "member_rows": 65,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.12307692307692308,
+   "frac_rows_family_level_V": 0.13846153846153847,
+   "n_v_calls": 21,
+   "n_members": 15,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     8
+    ],
+    [
+     "TCRBV19-01",
+     8
+    ],
+    [
+     "TCRBV24-01",
+     7
+    ],
+    [
+     "TCRBV12",
+     5
+    ]
+   ],
+   "top_members": [
+    [
+     "CATRLAGGTDTQYF",
+     25
+    ],
+    [
+     "CATRLAGRTDTQYF",
+     6
+    ],
+    [
+     "CATRLAGSTDTQYF",
+     6
+    ],
+    [
+     "CATRLAGDTDTQYF",
+     5
+    ]
+   ],
+   "z_P_adj": -0.656093418598175,
+   "z_DQ8": 1.211584448814392
+  },
+  {
+   "fam_index": 1179145,
+   "role": "C52_S",
+   "motif": "CSARGDRG.YGYTF",
+   "occ": 128,
+   "occ_match": true,
+   "member_rows": 136,
+   "top_v": "TCRBV20",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 1.0,
+   "n_v_calls": 1,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     136
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARGDRGNYGYTF",
+     39
+    ],
+    [
+     "CSARGDRGSYGYTF",
+     13
+    ],
+    [
+     "CSARGDRGGYGYTF",
+     11
+    ],
+    [
+     "CSARGDRGYYGYTF",
+     11
+    ]
+   ],
+   "z_P_adj": 1.5968998670578003,
+   "z_DQ8": 6.731298446655273
+  },
+  {
+   "fam_index": 1181301,
+   "role": "baseline",
+   "motif": "CASSFREG.DEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 9,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV07-08",
+     1
+    ],
+    [
+     "TCRBV19-01",
+     1
+    ],
+    [
+     "TCRBV05-05",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFREGRDEQYF",
+     3
+    ],
+    [
+     "CASSFREGLDEQYF",
+     2
+    ],
+    [
+     "CASSFREGTDEQYF",
+     1
+    ],
+    [
+     "CASSFREGEDEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.3712749183177948,
+   "z_DQ8": -1.5943785905838013
+  },
+  {
+   "fam_index": 1196468,
+   "role": "C52_S",
+   "motif": "CSARGDRG.YEQYF",
+   "occ": 163,
+   "occ_match": true,
+   "member_rows": 191,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.9947643979057592,
+   "frac_rows_family_level_V": 0.9947643979057592,
+   "n_v_calls": 2,
+   "n_members": 18,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     190
+    ],
+    [
+     "TCRBV29-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARGDRGSYEQYF",
+     44
+    ],
+    [
+     "CSARGDRGAYEQYF",
+     21
+    ],
+    [
+     "CSARGDRGTYEQYF",
+     20
+    ],
+    [
+     "CSARGDRGRYEQYF",
+     19
+    ]
+   ],
+   "z_P_adj": 1.5861762762069702,
+   "z_DQ8": 6.595126152038574
+  },
+  {
+   "fam_index": 1202216,
+   "role": "baseline",
+   "motif": "CASSQQGK.QPQHF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.16666666666666666,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 9,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     2
+    ],
+    [
+     "TCRBV06-06",
+     2
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV12",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQQGKGQPQHF",
+     4
+    ],
+    [
+     "CASSQQGKDQPQHF",
+     3
+    ],
+    [
+     "CASSQQGKNQPQHF",
+     2
+    ],
+    [
+     "CASSQQGKFQPQHF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.5724781155586243,
+   "z_DQ8": -0.32409167289733887
+  },
+  {
+   "fam_index": 1209548,
+   "role": "baseline",
+   "motif": "CASSPGGT.GEQYF",
+   "occ": 16,
+   "occ_match": true,
+   "member_rows": 16,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.1875,
+   "frac_rows_family_level_V": 0.125,
+   "n_v_calls": 13,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     3
+    ],
+    [
+     "TCRBV06-05",
+     2
+    ],
+    [
+     "TCRBV18-01",
+     1
+    ],
+    [
+     "TCRBV25-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPGGTGGEQYF",
+     7
+    ],
+    [
+     "CASSPGGTLGEQYF",
+     2
+    ],
+    [
+     "CASSPGGTVGEQYF",
+     2
+    ],
+    [
+     "CASSPGGTFGEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.3126114308834076,
+   "z_DQ8": 0.26846739649772644
+  },
+  {
+   "fam_index": 1246367,
+   "role": "baseline",
+   "motif": "CASSSQLG.TEAFF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.23076923076923078,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 9,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     3
+    ],
+    [
+     "TCRBV04-01",
+     2
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ],
+    [
+     "TCRBV07-08",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSSQLGNTEAFF",
+     5
+    ],
+    [
+     "CASSSQLGGTEAFF",
+     3
+    ],
+    [
+     "CASSSQLGDTEAFF",
+     2
+    ],
+    [
+     "CASSSQLGITEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": 1.771767258644104,
+   "z_DQ8": -1.0144692659378052
+  },
+  {
+   "fam_index": 1249224,
+   "role": "C52_S",
+   "motif": "CSAREDRG.YGYTF",
+   "occ": 74,
+   "occ_match": true,
+   "member_rows": 81,
+   "top_v": "TCRBV20",
+   "top_v_frac": 0.9629629629629629,
+   "frac_rows_family_level_V": 0.9629629629629629,
+   "n_v_calls": 3,
+   "n_members": 16,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     78
+    ],
+    [
+     "TCRBV20-01",
+     2
+    ],
+    [
+     "TCRBV29-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CSAREDRGNYGYTF",
+     20
+    ],
+    [
+     "CSAREDRGYYGYTF",
+     9
+    ],
+    [
+     "CSAREDRGHYGYTF",
+     9
+    ],
+    [
+     "CSAREDRGDYGYTF",
+     6
+    ]
+   ],
+   "z_P_adj": 2.4304614067077637,
+   "z_DQ8": 7.034318447113037
+  },
+  {
+   "fam_index": 1250571,
+   "role": "baseline",
+   "motif": "CASSIIGQ.YEQYF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.8461538461538461,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 2,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     11
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSIIGQSYEQYF",
+     4
+    ],
+    [
+     "CASSIIGQAYEQYF",
+     3
+    ],
+    [
+     "CASSIIGQPYEQYF",
+     2
+    ],
+    [
+     "CASSIIGQNYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.9306477904319763,
+   "z_DQ8": 0.641693651676178
+  },
+  {
+   "fam_index": 1254726,
+   "role": "baseline",
+   "motif": "CASSLQRV.DTQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.4,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 6,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     1
+    ],
+    [
+     "TCRBV04-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLQRVTDTQYF",
+     4
+    ],
+    [
+     "CASSLQRVGDTQYF",
+     2
+    ],
+    [
+     "CASSLQRVPDTQYF",
+     2
+    ],
+    [
+     "CASSLQRVADTQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.2054564952850342,
+   "z_DQ8": 1.180129051208496
+  },
+  {
+   "fam_index": 1286512,
+   "role": "baseline",
+   "motif": "CASSLAARV.GYTF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.2727272727272727,
+   "frac_rows_family_level_V": 0.18181818181818182,
+   "n_v_calls": 7,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     3
+    ],
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV05-04",
+     2
+    ],
+    [
+     "TCRBV12",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLAARVYGYTF",
+     4
+    ],
+    [
+     "CASSLAARVGGYTF",
+     2
+    ],
+    [
+     "CASSLAARVDGYTF",
+     2
+    ],
+    [
+     "CASSLAARVQGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.010291336104273796,
+   "z_DQ8": 0.40739619731903076
+  },
+  {
+   "fam_index": 1314564,
+   "role": "baseline",
+   "motif": "CSAPLAGGS.EQFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV20",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 1.0,
+   "n_v_calls": 1,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     10
+    ]
+   ],
+   "top_members": [
+    [
+     "CSAPLAGGSNEQFF",
+     4
+    ],
+    [
+     "CSAPLAGGSDEQFF",
+     2
+    ],
+    [
+     "CSAPLAGGSREQFF",
+     1
+    ],
+    [
+     "CSAPLAGGSAEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.149232268333435,
+   "z_DQ8": 0.16601915657520294
+  },
+  {
+   "fam_index": 1359030,
+   "role": "baseline",
+   "motif": "CASS.GAAGPYEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV04-03",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.1,
+   "n_v_calls": 8,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV04-03",
+     2
+    ],
+    [
+     "TCRBV03-01/03-02",
+     2
+    ],
+    [
+     "TCRBV12",
+     1
+    ],
+    [
+     "TCRBV07-03",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQGAAGPYEQYF",
+     4
+    ],
+    [
+     "CASSLGAAGPYEQYF",
+     3
+    ],
+    [
+     "CASSPGAAGPYEQYF",
+     1
+    ],
+    [
+     "CASSVGAAGPYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.6574952602386475,
+   "z_DQ8": -0.026554381474852562
+  },
+  {
+   "fam_index": 1384684,
+   "role": "baseline",
+   "motif": "CASS.SWGGNTEAFF",
+   "occ": 55,
+   "occ_match": true,
+   "member_rows": 56,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.30357142857142855,
+   "frac_rows_family_level_V": 0.03571428571428571,
+   "n_v_calls": 21,
+   "n_members": 12,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     17
+    ],
+    [
+     "TCRBV27-01",
+     8
+    ],
+    [
+     "TCRBV18-01",
+     3
+    ],
+    [
+     "TCRBV28-01",
+     3
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYSWGGNTEAFF",
+     16
+    ],
+    [
+     "CASSLSWGGNTEAFF",
+     10
+    ],
+    [
+     "CASSSSWGGNTEAFF",
+     7
+    ],
+    [
+     "CASSPSWGGNTEAFF",
+     6
+    ]
+   ],
+   "z_P_adj": 1.789843201637268,
+   "z_DQ8": 1.3411587476730347
+  },
+  {
+   "fam_index": 1393706,
+   "role": "baseline",
+   "motif": "CASS.GTSGGEEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.2,
+   "n_v_calls": 8,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV11",
+     2
+    ],
+    [
+     "TCRBV13-01",
+     1
+    ],
+    [
+     "TCRBV07-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGTSGGEEQYF",
+     3
+    ],
+    [
+     "CASSRGTSGGEEQYF",
+     2
+    ],
+    [
+     "CASSPGTSGGEEQYF",
+     1
+    ],
+    [
+     "CASSQGTSGGEEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.919643521308899,
+   "z_DQ8": -0.7931918501853943
+  },
+  {
+   "fam_index": 1396494,
+   "role": "top_up",
+   "motif": "CASS.GLAGWGEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 8,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     1
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGLAGWGEQYF",
+     3
+    ],
+    [
+     "CASSQGLAGWGEQYF",
+     2
+    ],
+    [
+     "CASSPGLAGWGEQYF",
+     2
+    ],
+    [
+     "CASSYGLAGWGEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 4.847321033477783,
+   "z_DQ8": 3.255887269973755
+  },
+  {
+   "fam_index": 1405226,
+   "role": "baseline",
+   "motif": "CASS.FQGPNYGYTF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.2857142857142857,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 10,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     4
+    ],
+    [
+     "TCRBV06-05",
+     2
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ],
+    [
+     "TCRBV05-05",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLFQGPNYGYTF",
+     4
+    ],
+    [
+     "CASSQFQGPNYGYTF",
+     2
+    ],
+    [
+     "CASSPFQGPNYGYTF",
+     2
+    ],
+    [
+     "CASSSFQGPNYGYTF",
+     2
+    ]
+   ],
+   "z_P_adj": -0.8152801990509033,
+   "z_DQ8": -0.9472154974937439
+  },
+  {
+   "fam_index": 1409715,
+   "role": "baseline",
+   "motif": "CASS.NGAGEETQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV03-01/03-02",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.2,
+   "n_v_calls": 9,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV03-01/03-02",
+     2
+    ],
+    [
+     "TCRBV28-01",
+     1
+    ],
+    [
+     "TCRBV12",
+     1
+    ],
+    [
+     "TCRBV05-06",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPNGAGEETQYF",
+     3
+    ],
+    [
+     "CASSLNGAGEETQYF",
+     2
+    ],
+    [
+     "CASSSNGAGEETQYF",
+     1
+    ],
+    [
+     "CASSMNGAGEETQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.8102851510047913,
+   "z_DQ8": 0.0785130187869072
+  },
+  {
+   "fam_index": 1422834,
+   "role": "C52_S",
+   "motif": "CAWS.VGRNNQPQHF",
+   "occ": 23,
+   "occ_match": true,
+   "member_rows": 24,
+   "top_v": "TCRBV30-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV30-01",
+     24
+    ]
+   ],
+   "top_members": [
+    [
+     "CAWSVVGRNNQPQHF",
+     8
+    ],
+    [
+     "CAWSGVGRNNQPQHF",
+     4
+    ],
+    [
+     "CAWSAVGRNNQPQHF",
+     4
+    ],
+    [
+     "CAWSSVGRNNQPQHF",
+     3
+    ]
+   ],
+   "z_P_adj": 2.069918632507324,
+   "z_DQ8": 5.442507266998291
+  },
+  {
+   "fam_index": 1436295,
+   "role": "baseline",
+   "motif": "CASS.AGTKYNEQFF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV05-05",
+   "top_v_frac": 0.18181818181818182,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 7,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV05-05",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ],
+    [
+     "TCRBV14-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLAGTKYNEQFF",
+     4
+    ],
+    [
+     "CASSSAGTKYNEQFF",
+     3
+    ],
+    [
+     "CASSPAGTKYNEQFF",
+     2
+    ],
+    [
+     "CASSQAGTKYNEQFF",
+     2
+    ]
+   ],
+   "z_P_adj": -1.2428816556930542,
+   "z_DQ8": 1.75281822681427
+  },
+  {
+   "fam_index": 1437806,
+   "role": "baseline",
+   "motif": "CASS.VRGTYNEQFF",
+   "occ": 53,
+   "occ_match": true,
+   "member_rows": 54,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.1111111111111111,
+   "frac_rows_family_level_V": 0.09259259259259259,
+   "n_v_calls": 23,
+   "n_members": 14,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     6
+    ],
+    [
+     "TCRBV19-01",
+     5
+    ],
+    [
+     "TCRBV09-01",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLVRGTYNEQFF",
+     18
+    ],
+    [
+     "CASSQVRGTYNEQFF",
+     7
+    ],
+    [
+     "CASSPVRGTYNEQFF",
+     5
+    ],
+    [
+     "CASSEVRGTYNEQFF",
+     4
+    ]
+   ],
+   "z_P_adj": 0.7145869731903076,
+   "z_DQ8": 1.5879629850387573
+  },
+  {
+   "fam_index": 1463596,
+   "role": "top_up",
+   "motif": "CASS.GLRANTEAFF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV05-08",
+   "top_v_frac": 0.23076923076923078,
+   "frac_rows_family_level_V": 0.07692307692307693,
+   "n_v_calls": 10,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV05-08",
+     3
+    ],
+    [
+     "TCRBV04-03",
+     2
+    ],
+    [
+     "TCRBV11",
+     1
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGLRANTEAFF",
+     4
+    ],
+    [
+     "CASSQGLRANTEAFF",
+     3
+    ],
+    [
+     "CASSPGLRANTEAFF",
+     3
+    ],
+    [
+     "CASSHGLRANTEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": 4.974691390991211,
+   "z_DQ8": 0.4248797297477722
+  },
+  {
+   "fam_index": 1519987,
+   "role": "baseline",
+   "motif": "CASSL.AEVNTEAFF",
+   "occ": 20,
+   "occ_match": true,
+   "member_rows": 20,
+   "top_v": "TCRBV12",
+   "top_v_frac": 0.25,
+   "frac_rows_family_level_V": 0.35,
+   "n_v_calls": 11,
+   "n_members": 11,
+   "top_v_calls": [
+    [
+     "TCRBV12",
+     5
+    ],
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV11",
+     2
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLEAEVNTEAFF",
+     5
+    ],
+    [
+     "CASSLGAEVNTEAFF",
+     4
+    ],
+    [
+     "CASSLSAEVNTEAFF",
+     3
+    ],
+    [
+     "CASSLVAEVNTEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": -2.113177537918091,
+   "z_DQ8": 0.3500215709209442
+  },
+  {
+   "fam_index": 1524642,
+   "role": "baseline",
+   "motif": "CASSL.QVTNEKLFF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.3333333333333333,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 5,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     4
+    ],
+    [
+     "TCRBV28-01",
+     3
+    ],
+    [
+     "TCRBV05-06",
+     3
+    ],
+    [
+     "TCRBV05-08",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGQVTNEKLFF",
+     6
+    ],
+    [
+     "CASSLIQVTNEKLFF",
+     1
+    ],
+    [
+     "CASSLSQVTNEKLFF",
+     1
+    ],
+    [
+     "CASSLHQVTNEKLFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.6302981376647949,
+   "z_DQ8": 1.0851128101348877
+  },
+  {
+   "fam_index": 1552075,
+   "role": "baseline",
+   "motif": "CASSQ.GAFYNEQFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV14-01",
+   "top_v_frac": 0.3,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 7,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV14-01",
+     3
+    ],
+    [
+     "TCRBV04-01",
+     2
+    ],
+    [
+     "TCRBV09-01",
+     1
+    ],
+    [
+     "TCRBV10-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQGGAFYNEQFF",
+     4
+    ],
+    [
+     "CASSQTGAFYNEQFF",
+     2
+    ],
+    [
+     "CASSQQGAFYNEQFF",
+     2
+    ],
+    [
+     "CASSQLGAFYNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.5066049098968506,
+   "z_DQ8": -0.29608845710754395
+  },
+  {
+   "fam_index": 1558225,
+   "role": "baseline",
+   "motif": "CASSF.GVRGETQYF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.25,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 9,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     3
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ],
+    [
+     "TCRBV11-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFSGVRGETQYF",
+     2
+    ],
+    [
+     "CASSFVGVRGETQYF",
+     2
+    ],
+    [
+     "CASSFLGVRGETQYF",
+     1
+    ],
+    [
+     "CASSFAGVRGETQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -2.4189493656158447,
+   "z_DQ8": -0.7310777306556702
+  },
+  {
+   "fam_index": 1561494,
+   "role": "baseline",
+   "motif": "CASRG.GSTNEKLFF",
+   "occ": 30,
+   "occ_match": true,
+   "member_rows": 30,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.16666666666666666,
+   "n_v_calls": 14,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     6
+    ],
+    [
+     "TCRBV06-05",
+     5
+    ],
+    [
+     "TCRBV12",
+     4
+    ],
+    [
+     "TCRBV28-01",
+     3
+    ]
+   ],
+   "top_members": [
+    [
+     "CASRGTGSTNEKLFF",
+     8
+    ],
+    [
+     "CASRGQGSTNEKLFF",
+     7
+    ],
+    [
+     "CASRGPGSTNEKLFF",
+     4
+    ],
+    [
+     "CASRGRGSTNEKLFF",
+     3
+    ]
+   ],
+   "z_P_adj": 1.2307029962539673,
+   "z_DQ8": 1.4546163082122803
+  },
+  {
+   "fam_index": 1561559,
+   "role": "baseline",
+   "motif": "CASSM.GRSTDTQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.8181818181818182,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 3,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     9
+    ],
+    [
+     "TCRBV05-04",
+     1
+    ],
+    [
+     "TCRBV27-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSMGGRSTDTQYF",
+     5
+    ],
+    [
+     "CASSMSGRSTDTQYF",
+     2
+    ],
+    [
+     "CASSMAGRSTDTQYF",
+     2
+    ],
+    [
+     "CASSMKGRSTDTQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.240715891122818,
+   "z_DQ8": -1.8500351905822754
+  },
+  {
+   "fam_index": 1563045,
+   "role": "baseline",
+   "motif": "CATSD.RGGTGELFF",
+   "occ": 27,
+   "occ_match": true,
+   "member_rows": 28,
+   "top_v": "TCRBV24-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV24-01",
+     28
+    ]
+   ],
+   "top_members": [
+    [
+     "CATSDFRGGTGELFF",
+     7
+    ],
+    [
+     "CATSDSRGGTGELFF",
+     6
+    ],
+    [
+     "CATSDLRGGTGELFF",
+     5
+    ],
+    [
+     "CATSDPRGGTGELFF",
+     3
+    ]
+   ],
+   "z_P_adj": 0.5701689720153809,
+   "z_DQ8": -0.31646841764450073
+  },
+  {
+   "fam_index": 1565810,
+   "role": "baseline",
+   "motif": "CASSL.GFTGNTIYF",
+   "occ": 28,
+   "occ_match": true,
+   "member_rows": 28,
+   "top_v": "TCRBV07-09",
+   "top_v_frac": 0.25,
+   "frac_rows_family_level_V": 0.03571428571428571,
+   "n_v_calls": 13,
+   "n_members": 13,
+   "top_v_calls": [
+    [
+     "TCRBV07-09",
+     7
+    ],
+    [
+     "TCRBV05-01",
+     5
+    ],
+    [
+     "TCRBV05-05",
+     3
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLTGFTGNTIYF",
+     5
+    ],
+    [
+     "CASSLQGFTGNTIYF",
+     5
+    ],
+    [
+     "CASSLVGFTGNTIYF",
+     4
+    ],
+    [
+     "CASSLGGFTGNTIYF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.014290648512542248,
+   "z_DQ8": -0.27130743861198425
+  },
+  {
+   "fam_index": 1579888,
+   "role": "baseline",
+   "motif": "CASSI.GRGDYGYTF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     11
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSIDGRGDYGYTF",
+     3
+    ],
+    [
+     "CASSIVGRGDYGYTF",
+     3
+    ],
+    [
+     "CASSIAGRGDYGYTF",
+     2
+    ],
+    [
+     "CASSISGRGDYGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.1734498292207718,
+   "z_DQ8": -0.5887125730514526
+  },
+  {
+   "fam_index": 1580964,
+   "role": "baseline",
+   "motif": "CASSQ.RTPTYEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV04-03",
+   "top_v_frac": 0.3,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 5,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV04-03",
+     3
+    ],
+    [
+     "TCRBV14-01",
+     2
+    ],
+    [
+     "TCRBV03-01/03-02",
+     2
+    ],
+    [
+     "TCRBV04-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQDRTPTYEQYF",
+     5
+    ],
+    [
+     "CASSQVRTPTYEQYF",
+     1
+    ],
+    [
+     "CASSQSRTPTYEQYF",
+     1
+    ],
+    [
+     "CASSQARTPTYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.8041770458221436,
+   "z_DQ8": -1.7088288068771362
+  },
+  {
+   "fam_index": 1584802,
+   "role": "baseline",
+   "motif": "CASSLW.VSGNTIYF",
+   "occ": 30,
+   "occ_match": true,
+   "member_rows": 30,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.16666666666666666,
+   "n_v_calls": 13,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     6
+    ],
+    [
+     "TCRBV12",
+     5
+    ],
+    [
+     "TCRBV05-06",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLWGVSGNTIYF",
+     10
+    ],
+    [
+     "CASSLWTVSGNTIYF",
+     10
+    ],
+    [
+     "CASSLWAVSGNTIYF",
+     5
+    ],
+    [
+     "CASSLWQVSGNTIYF",
+     2
+    ]
+   ],
+   "z_P_adj": -2.0261120796203613,
+   "z_DQ8": -0.9748868942260742
+  },
+  {
+   "fam_index": 1651444,
+   "role": "baseline",
+   "motif": "CASSYG.FMNTEAFF",
+   "occ": 18,
+   "occ_match": true,
+   "member_rows": 18,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.5555555555555556,
+   "frac_rows_family_level_V": 0.05555555555555555,
+   "n_v_calls": 5,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     10
+    ],
+    [
+     "TCRBV06-02/06-03",
+     5
+    ],
+    [
+     "TCRBV12",
+     1
+    ],
+    [
+     "TCRBV06-06",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYGGFMNTEAFF",
+     5
+    ],
+    [
+     "CASSYGTFMNTEAFF",
+     3
+    ],
+    [
+     "CASSYGPFMNTEAFF",
+     2
+    ],
+    [
+     "CASSYGQFMNTEAFF",
+     2
+    ]
+   ],
+   "z_P_adj": -0.8725305795669556,
+   "z_DQ8": 0.09540631622076035
+  },
+  {
+   "fam_index": 1667433,
+   "role": "baseline",
+   "motif": "CASSFQ.GRTDTQYF",
+   "occ": 25,
+   "occ_match": true,
+   "member_rows": 26,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.2692307692307692,
+   "frac_rows_family_level_V": 0.15384615384615385,
+   "n_v_calls": 14,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     7
+    ],
+    [
+     "TCRBV05-05",
+     2
+    ],
+    [
+     "TCRBV11-03",
+     2
+    ],
+    [
+     "TCRBV11",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFQAGRTDTQYF",
+     7
+    ],
+    [
+     "CASSFQRGRTDTQYF",
+     6
+    ],
+    [
+     "CASSFQSGRTDTQYF",
+     3
+    ],
+    [
+     "CASSFQGGRTDTQYF",
+     3
+    ]
+   ],
+   "z_P_adj": -0.04041245952248573,
+   "z_DQ8": 0.6016847491264343
+  },
+  {
+   "fam_index": 1677290,
+   "role": "baseline",
+   "motif": "CASSSS.GVGEKLFF",
+   "occ": 14,
+   "occ_match": true,
+   "member_rows": 15,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.2,
+   "frac_rows_family_level_V": 0.13333333333333333,
+   "n_v_calls": 10,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     3
+    ],
+    [
+     "TCRBV27-01",
+     3
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV06-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSSSGGVGEKLFF",
+     7
+    ],
+    [
+     "CASSSSTGVGEKLFF",
+     4
+    ],
+    [
+     "CASSSSSGVGEKLFF",
+     2
+    ],
+    [
+     "CASSSSLGVGEKLFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.6038855314254761,
+   "z_DQ8": 0.34661924839019775
+  },
+  {
+   "fam_index": 1708389,
+   "role": "baseline",
+   "motif": "CASSTGA.GTGELFF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV21-01",
+   "top_v_frac": 0.14285714285714285,
+   "frac_rows_family_level_V": 0.07142857142857142,
+   "n_v_calls": 11,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV21-01",
+     2
+    ],
+    [
+     "TCRBV19-01",
+     2
+    ],
+    [
+     "TCRBV07-03",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSTGAGGTGELFF",
+     3
+    ],
+    [
+     "CASSTGALGTGELFF",
+     2
+    ],
+    [
+     "CASSTGAEGTGELFF",
+     2
+    ],
+    [
+     "CASSTGAPGTGELFF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.2038494050502777,
+   "z_DQ8": 0.8690970540046692
+  },
+  {
+   "fam_index": 1727022,
+   "role": "baseline",
+   "motif": "CSARVPG.PYNEQFF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV20",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 1.0,
+   "n_v_calls": 1,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV20",
+     12
+    ]
+   ],
+   "top_members": [
+    [
+     "CSARVPGGPYNEQFF",
+     4
+    ],
+    [
+     "CSARVPGRPYNEQFF",
+     3
+    ],
+    [
+     "CSARVPGTPYNEQFF",
+     3
+    ],
+    [
+     "CSARVPGHPYNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.8524620532989502,
+   "z_DQ8": 1.0082911252975464
+  },
+  {
+   "fam_index": 1781378,
+   "role": "top_up",
+   "motif": "CAISESG.GSTEAFF",
+   "occ": 14,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV10-03",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV10-03",
+     14
+    ]
+   ],
+   "top_members": [
+    [
+     "CAISESGQGSTEAFF",
+     7
+    ],
+    [
+     "CAISESGGGSTEAFF",
+     3
+    ],
+    [
+     "CAISESGRGSTEAFF",
+     2
+    ],
+    [
+     "CAISESGTGSTEAFF",
+     1
+    ]
+   ],
+   "z_P_adj": 4.764139175415039,
+   "z_DQ8": 0.9331724047660828
+  },
+  {
+   "fam_index": 1798385,
+   "role": "baseline",
+   "motif": "CASSFTGV.TGELFF",
+   "occ": 54,
+   "occ_match": true,
+   "member_rows": 54,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.18518518518518517,
+   "frac_rows_family_level_V": 0.07407407407407407,
+   "n_v_calls": 17,
+   "n_members": 13,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     10
+    ],
+    [
+     "TCRBV07-09",
+     9
+    ],
+    [
+     "TCRBV07-02",
+     5
+    ],
+    [
+     "TCRBV05-05",
+     4
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFTGVNTGELFF",
+     15
+    ],
+    [
+     "CASSFTGVGTGELFF",
+     14
+    ],
+    [
+     "CASSFTGVDTGELFF",
+     4
+    ],
+    [
+     "CASSFTGVATGELFF",
+     4
+    ]
+   ],
+   "z_P_adj": -1.4001562595367432,
+   "z_DQ8": -0.0831233486533165
+  },
+  {
+   "fam_index": 1803344,
+   "role": "top_up",
+   "motif": "CASSYSQR.SYEQYF",
+   "occ": 19,
+   "occ_match": true,
+   "member_rows": 19,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.631578947368421,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 3,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     12
+    ],
+    [
+     "TCRBV06-02/06-03",
+     5
+    ],
+    [
+     "TCRBV06-06",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYSQRGSYEQYF",
+     5
+    ],
+    [
+     "CASSYSQRSSYEQYF",
+     4
+    ],
+    [
+     "CASSYSQRTSYEQYF",
+     2
+    ],
+    [
+     "CASSYSQRNSYEQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 4.806682109832764,
+   "z_DQ8": 0.9415835738182068
+  },
+  {
+   "fam_index": 1823396,
+   "role": "baseline",
+   "motif": "CASSEGGP.SYEQYF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV06-01",
+   "top_v_frac": 0.23076923076923078,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 9,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV06-01",
+     3
+    ],
+    [
+     "TCRBV10-01",
+     2
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV19-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSEGGPSSYEQYF",
+     5
+    ],
+    [
+     "CASSEGGPASYEQYF",
+     2
+    ],
+    [
+     "CASSEGGPRSYEQYF",
+     1
+    ],
+    [
+     "CASSEGGPNSYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.5425413846969604,
+   "z_DQ8": -0.324084609746933
+  },
+  {
+   "fam_index": 1830435,
+   "role": "baseline",
+   "motif": "CASSFGPA.TDTQYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV12",
+   "top_v_frac": 0.2727272727272727,
+   "frac_rows_family_level_V": 0.36363636363636365,
+   "n_v_calls": 8,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV12",
+     3
+    ],
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV06-06",
+     1
+    ],
+    [
+     "TCRBV11",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFGPAGTDTQYF",
+     5
+    ],
+    [
+     "CASSFGPASTDTQYF",
+     4
+    ],
+    [
+     "CASSFGPANTDTQYF",
+     1
+    ],
+    [
+     "CASSFGPAPTDTQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.1002216339111328,
+   "z_DQ8": -1.2371387481689453
+  },
+  {
+   "fam_index": 1857255,
+   "role": "baseline",
+   "motif": "CATSRGRG.NQPQHF",
+   "occ": 30,
+   "occ_match": true,
+   "member_rows": 33,
+   "top_v": "TCRBV15-01",
+   "top_v_frac": 0.9090909090909091,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 3,
+   "n_members": 12,
+   "top_v_calls": [
+    [
+     "TCRBV15-01",
+     30
+    ],
+    [
+     "TCRBV24-01",
+     2
+    ],
+    [
+     "TCRBV19-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CATSRGRGSNQPQHF",
+     9
+    ],
+    [
+     "CATSRGRGGNQPQHF",
+     8
+    ],
+    [
+     "CATSRGRGVNQPQHF",
+     3
+    ],
+    [
+     "CATSRGRGDNQPQHF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.9050158262252808,
+   "z_DQ8": 0.21929530799388885
+  },
+  {
+   "fam_index": 1959367,
+   "role": "baseline",
+   "motif": "CASSYEGRG.YGYTF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.5384615384615384,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 4,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     7
+    ],
+    [
+     "TCRBV06-06",
+     3
+    ],
+    [
+     "TCRBV06-02/06-03",
+     2
+    ],
+    [
+     "TCRBV06-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYEGRGTYGYTF",
+     2
+    ],
+    [
+     "CASSYEGRGHYGYTF",
+     2
+    ],
+    [
+     "CASSYEGRGNYGYTF",
+     2
+    ],
+    [
+     "CASSYEGRGEYGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": -1.8032795190811157,
+   "z_DQ8": -1.9792165756225586
+  },
+  {
+   "fam_index": 1973582,
+   "role": "baseline",
+   "motif": "CASSIWDRG.YGYTF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 0.8181818181818182,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 3,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     9
+    ],
+    [
+     "TCRBV13-01",
+     1
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSIWDRGNYGYTF",
+     3
+    ],
+    [
+     "CASSIWDRGAYGYTF",
+     2
+    ],
+    [
+     "CASSIWDRGDYGYTF",
+     1
+    ],
+    [
+     "CASSIWDRGIYGYTF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.8631367087364197,
+   "z_DQ8": 0.6701568961143494
+  },
+  {
+   "fam_index": 1992506,
+   "role": "baseline",
+   "motif": "CASSFRTGA.EKLFF",
+   "occ": 21,
+   "occ_match": true,
+   "member_rows": 21,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.19047619047619047,
+   "frac_rows_family_level_V": 0.09523809523809523,
+   "n_v_calls": 12,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     3
+    ],
+    [
+     "TCRBV05-01",
+     3
+    ],
+    [
+     "TCRBV07-09",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFRTGANEKLFF",
+     10
+    ],
+    [
+     "CASSFRTGAGEKLFF",
+     3
+    ],
+    [
+     "CASSFRTGAVEKLFF",
+     2
+    ],
+    [
+     "CASSFRTGAREKLFF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.9875326156616211,
+   "z_DQ8": 1.466385841369629
+  },
+  {
+   "fam_index": 2001294,
+   "role": "baseline",
+   "motif": "CASSHGTSGR.EQFF",
+   "occ": 28,
+   "occ_match": true,
+   "member_rows": 28,
+   "top_v": "TCRBV03-01/03-02",
+   "top_v_frac": 0.32142857142857145,
+   "frac_rows_family_level_V": 0.03571428571428571,
+   "n_v_calls": 13,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV03-01/03-02",
+     9
+    ],
+    [
+     "TCRBV27-01",
+     4
+    ],
+    [
+     "TCRBV06-05",
+     2
+    ],
+    [
+     "TCRBV04-03",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSHGTSGRNEQFF",
+     13
+    ],
+    [
+     "CASSHGTSGRGEQFF",
+     4
+    ],
+    [
+     "CASSHGTSGRYEQFF",
+     3
+    ],
+    [
+     "CASSHGTSGRSEQFF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.2638261616230011,
+   "z_DQ8": -0.2937566041946411
+  },
+  {
+   "fam_index": 2024292,
+   "role": "top_up",
+   "motif": "CASS.GSRYSNQPQHF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV02-01",
+   "top_v_frac": 0.18181818181818182,
+   "frac_rows_family_level_V": 0.2727272727272727,
+   "n_v_calls": 8,
+   "n_members": 8,
+   "top_v_calls": [
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV27-01",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV19-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSEGSRYSNQPQHF",
+     2
+    ],
+    [
+     "CASSQGSRYSNQPQHF",
+     2
+    ],
+    [
+     "CASSLGSRYSNQPQHF",
+     2
+    ],
+    [
+     "CASSFGSRYSNQPQHF",
+     1
+    ]
+   ],
+   "z_P_adj": 4.687015533447266,
+   "z_DQ8": 1.1825281381607056
+  },
+  {
+   "fam_index": 2036858,
+   "role": "baseline",
+   "motif": "CASS.GGAESYNEQFF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV09-01",
+   "top_v_frac": 0.2727272727272727,
+   "frac_rows_family_level_V": 0.09090909090909091,
+   "n_v_calls": 9,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV09-01",
+     3
+    ],
+    [
+     "TCRBV28-01",
+     1
+    ],
+    [
+     "TCRBV11-03",
+     1
+    ],
+    [
+     "TCRBV14-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPGGAESYNEQFF",
+     3
+    ],
+    [
+     "CASSSGGAESYNEQFF",
+     2
+    ],
+    [
+     "CASSVGGAESYNEQFF",
+     2
+    ],
+    [
+     "CASSRGGAESYNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.1014781966805458,
+   "z_DQ8": -0.8018781542778015
+  },
+  {
+   "fam_index": 2040819,
+   "role": "baseline",
+   "motif": "CASS.GGTSGFYEQYF",
+   "occ": 16,
+   "occ_match": true,
+   "member_rows": 16,
+   "top_v": "TCRBV05-04",
+   "top_v_frac": 0.3125,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 11,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV05-04",
+     5
+    ],
+    [
+     "TCRBV14-01",
+     2
+    ],
+    [
+     "TCRBV11-01",
+     1
+    ],
+    [
+     "TCRBV04-03",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGGTSGFYEQYF",
+     7
+    ],
+    [
+     "CASSQGGTSGFYEQYF",
+     4
+    ],
+    [
+     "CASSPGGTSGFYEQYF",
+     2
+    ],
+    [
+     "CASSFGGTSGFYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.1690899133682251,
+   "z_DQ8": 0.1693858802318573
+  },
+  {
+   "fam_index": 2051199,
+   "role": "baseline",
+   "motif": "CASS.AGTSGPNEQFF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.38461538461538464,
+   "frac_rows_family_level_V": 0.07692307692307693,
+   "n_v_calls": 7,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     5
+    ],
+    [
+     "TCRBV09-01",
+     3
+    ],
+    [
+     "TCRBV06-07",
+     1
+    ],
+    [
+     "TCRBV07-08",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSSAGTSGPNEQFF",
+     4
+    ],
+    [
+     "CASSLAGTSGPNEQFF",
+     3
+    ],
+    [
+     "CASSVAGTSGPNEQFF",
+     2
+    ],
+    [
+     "CASSAAGTSGPNEQFF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.3524048626422882,
+   "z_DQ8": 0.6526798605918884
+  },
+  {
+   "fam_index": 2094951,
+   "role": "baseline",
+   "motif": "CASSI.TGGNNQPQHF",
+   "occ": 14,
+   "occ_match": true,
+   "member_rows": 14,
+   "top_v": "TCRBV19-01",
+   "top_v_frac": 1.0,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 1,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV19-01",
+     14
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSIGTGGNNQPQHF",
+     7
+    ],
+    [
+     "CASSIKTGGNNQPQHF",
+     2
+    ],
+    [
+     "CASSIRTGGNNQPQHF",
+     1
+    ],
+    [
+     "CASSIWTGGNNQPQHF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.9558700323104858,
+   "z_DQ8": -1.1986677646636963
+  },
+  {
+   "fam_index": 2100205,
+   "role": "baseline",
+   "motif": "CASSF.QGAYTGELFF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV05-06",
+   "top_v_frac": 0.16666666666666666,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 9,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV05-06",
+     2
+    ],
+    [
+     "TCRBV13-01",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     2
+    ],
+    [
+     "TCRBV11-03",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSFGQGAYTGELFF",
+     6
+    ],
+    [
+     "CASSFRQGAYTGELFF",
+     2
+    ],
+    [
+     "CASSFTQGAYTGELFF",
+     1
+    ],
+    [
+     "CASSFVQGAYTGELFF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.6477528810501099,
+   "z_DQ8": 1.6388334035873413
+  },
+  {
+   "fam_index": 2111589,
+   "role": "baseline",
+   "motif": "CASSL.GTADNSPLHF",
+   "occ": 12,
+   "occ_match": true,
+   "member_rows": 12,
+   "top_v": "TCRBV05-06",
+   "top_v_frac": 0.3333333333333333,
+   "frac_rows_family_level_V": 0.08333333333333333,
+   "n_v_calls": 8,
+   "n_members": 10,
+   "top_v_calls": [
+    [
+     "TCRBV05-06",
+     4
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLTGTADNSPLHF",
+     2
+    ],
+    [
+     "CASSLLGTADNSPLHF",
+     2
+    ],
+    [
+     "CASSLWGTADNSPLHF",
+     1
+    ],
+    [
+     "CASSLFGTADNSPLHF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.6062167882919312,
+   "z_DQ8": -1.5358613729476929
+  },
+  {
+   "fam_index": 2146732,
+   "role": "baseline",
+   "motif": "CASSSG.SPSTDTQYF",
+   "occ": 18,
+   "occ_match": true,
+   "member_rows": 18,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.2222222222222222,
+   "frac_rows_family_level_V": 0.2222222222222222,
+   "n_v_calls": 10,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV11",
+     3
+    ],
+    [
+     "TCRBV07-09",
+     3
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSSGTSPSTDTQYF",
+     5
+    ],
+    [
+     "CASSSGGSPSTDTQYF",
+     3
+    ],
+    [
+     "CASSSGQSPSTDTQYF",
+     2
+    ],
+    [
+     "CASSSGLSPSTDTQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.6340882778167725,
+   "z_DQ8": 0.04341983050107956
+  },
+  {
+   "fam_index": 2151247,
+   "role": "baseline",
+   "motif": "CASSLV.GLTGNTIYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV11",
+   "top_v_frac": 0.36363636363636365,
+   "frac_rows_family_level_V": 0.36363636363636365,
+   "n_v_calls": 5,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV11",
+     4
+    ],
+    [
+     "TCRBV07-08",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLVGGLTGNTIYF",
+     3
+    ],
+    [
+     "CASSLVAGLTGNTIYF",
+     2
+    ],
+    [
+     "CASSLVSGLTGNTIYF",
+     2
+    ],
+    [
+     "CASSLVPGLTGNTIYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.2081892043352127,
+   "z_DQ8": -0.4325968027114868
+  },
+  {
+   "fam_index": 2161861,
+   "role": "baseline",
+   "motif": "CASSQDG.GVSYEQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV04-01",
+   "top_v_frac": 0.3,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 4,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV04-01",
+     3
+    ],
+    [
+     "TCRBV03-01/03-02",
+     3
+    ],
+    [
+     "TCRBV04-03",
+     2
+    ],
+    [
+     "TCRBV04-02",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQDGTGVSYEQYF",
+     3
+    ],
+    [
+     "CASSQDGAGVSYEQYF",
+     2
+    ],
+    [
+     "CASSQDGSGVSYEQYF",
+     2
+    ],
+    [
+     "CASSQDGQGVSYEQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.33873507380485535,
+   "z_DQ8": -0.0028794780373573303
+  },
+  {
+   "fam_index": 2163888,
+   "role": "baseline",
+   "motif": "CASSVSG.ENTGELFF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV09-01",
+   "top_v_frac": 0.5454545454545454,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 6,
+   "n_members": 4,
+   "top_v_calls": [
+    [
+     "TCRBV09-01",
+     6
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ],
+    [
+     "TCRBV13-01",
+     1
+    ],
+    [
+     "TCRBV06-01",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSVSGTENTGELFF",
+     5
+    ],
+    [
+     "CASSVSGGENTGELFF",
+     3
+    ],
+    [
+     "CASSVSGKENTGELFF",
+     2
+    ],
+    [
+     "CASSVSGRENTGELFF",
+     1
+    ]
+   ],
+   "z_P_adj": 1.5017509460449219,
+   "z_DQ8": 0.06002112478017807
+  },
+  {
+   "fam_index": 2174550,
+   "role": "baseline",
+   "motif": "CASSYSA.PSGNTIYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV06-05",
+   "top_v_frac": 0.9090909090909091,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 2,
+   "n_members": 6,
+   "top_v_calls": [
+    [
+     "TCRBV06-05",
+     10
+    ],
+    [
+     "TCRBV06-02/06-03",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSYSAGPSGNTIYF",
+     5
+    ],
+    [
+     "CASSYSARPSGNTIYF",
+     2
+    ],
+    [
+     "CASSYSATPSGNTIYF",
+     1
+    ],
+    [
+     "CASSYSALPSGNTIYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.2061915397644043,
+   "z_DQ8": 0.734824538230896
+  },
+  {
+   "fam_index": 2176575,
+   "role": "baseline",
+   "motif": "CASSPPV.SYNSPLHF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV28-01",
+   "top_v_frac": 0.4,
+   "frac_rows_family_level_V": 0.1,
+   "n_v_calls": 5,
+   "n_members": 7,
+   "top_v_calls": [
+    [
+     "TCRBV28-01",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ],
+    [
+     "TCRBV19-01",
+     2
+    ],
+    [
+     "TCRBV06",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPPVSSYNSPLHF",
+     4
+    ],
+    [
+     "CASSPPVQSYNSPLHF",
+     1
+    ],
+    [
+     "CASSPPVTSYNSPLHF",
+     1
+    ],
+    [
+     "CASSPPVLSYNSPLHF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.29464784264564514,
+   "z_DQ8": -1.525027871131897
+  },
+  {
+   "fam_index": 2225866,
+   "role": "baseline",
+   "motif": "CASSLSSGR.PYEQYF",
+   "occ": 11,
+   "occ_match": true,
+   "member_rows": 11,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.18181818181818182,
+   "frac_rows_family_level_V": 0.18181818181818182,
+   "n_v_calls": 7,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     2
+    ],
+    [
+     "TCRBV05-04",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLSSGRAPYEQYF",
+     2
+    ],
+    [
+     "CASSLSSGRVPYEQYF",
+     2
+    ],
+    [
+     "CASSLSSGRIPYEQYF",
+     1
+    ],
+    [
+     "CASSLSSGRKPYEQYF",
+     1
+    ]
+   ],
+   "z_P_adj": -0.9806073307991028,
+   "z_DQ8": 0.24901273846626282
+  },
+  {
+   "fam_index": 2240676,
+   "role": "baseline",
+   "motif": "CASSQGRQG.SYEQYF",
+   "occ": 21,
+   "occ_match": true,
+   "member_rows": 21,
+   "top_v": "TCRBV04-01",
+   "top_v_frac": 0.3333333333333333,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 8,
+   "n_members": 12,
+   "top_v_calls": [
+    [
+     "TCRBV04-01",
+     7
+    ],
+    [
+     "TCRBV04-03",
+     5
+    ],
+    [
+     "TCRBV04-02",
+     3
+    ],
+    [
+     "TCRBV03-01/03-02",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSQGRQGSSYEQYF",
+     4
+    ],
+    [
+     "CASSQGRQGVSYEQYF",
+     3
+    ],
+    [
+     "CASSQGRQGTSYEQYF",
+     3
+    ],
+    [
+     "CASSQGRQGASYEQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.4668940603733063,
+   "z_DQ8": -0.13121776282787323
+  },
+  {
+   "fam_index": 2274897,
+   "role": "baseline",
+   "motif": "CASSLAGQGP.ETQYF",
+   "occ": 13,
+   "occ_match": true,
+   "member_rows": 13,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.38461538461538464,
+   "frac_rows_family_level_V": 0.15384615384615385,
+   "n_v_calls": 6,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     5
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV07-06",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLAGQGPQETQYF",
+     5
+    ],
+    [
+     "CASSLAGQGPGETQYF",
+     4
+    ],
+    [
+     "CASSLAGQGPVETQYF",
+     2
+    ],
+    [
+     "CASSLAGQGPWETQYF",
+     1
+    ]
+   ],
+   "z_P_adj": 0.18235482275485992,
+   "z_DQ8": 0.3077887296676636
+  },
+  {
+   "fam_index": 2319913,
+   "role": "baseline",
+   "motif": "CASSLGLAGG.TDTQYF",
+   "occ": 419,
+   "occ_match": true,
+   "member_rows": 553,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.25678119349005424,
+   "frac_rows_family_level_V": 0.13381555153707053,
+   "n_v_calls": 30,
+   "n_members": 20,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     142
+    ],
+    [
+     "TCRBV05-04",
+     49
+    ],
+    [
+     "TCRBV07-02",
+     45
+    ],
+    [
+     "TCRBV07-09",
+     38
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGLAGGSTDTQYF",
+     122
+    ],
+    [
+     "CASSLGLAGGGTDTQYF",
+     68
+    ],
+    [
+     "CASSLGLAGGPTDTQYF",
+     62
+    ],
+    [
+     "CASSLGLAGGRTDTQYF",
+     60
+    ]
+   ],
+   "z_P_adj": -2.0606539249420166,
+   "z_DQ8": 0.624056875705719
+  },
+  {
+   "fam_index": 2321499,
+   "role": "baseline",
+   "motif": "CASSPRRTSG.QETQYF",
+   "occ": 10,
+   "occ_match": true,
+   "member_rows": 10,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.3,
+   "frac_rows_family_level_V": 0.0,
+   "n_v_calls": 7,
+   "n_members": 5,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     3
+    ],
+    [
+     "TCRBV09-01",
+     2
+    ],
+    [
+     "TCRBV07-02",
+     1
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPRRTSGDQETQYF",
+     3
+    ],
+    [
+     "CASSPRRTSGNQETQYF",
+     2
+    ],
+    [
+     "CASSPRRTSGSQETQYF",
+     2
+    ],
+    [
+     "CASSPRRTSGGQETQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 1.008600115776062,
+   "z_DQ8": 0.2419862002134323
+  },
+  {
+   "fam_index": 2322338,
+   "role": "baseline",
+   "motif": "CASSPLAGGL.TDTQYF",
+   "occ": 27,
+   "occ_match": true,
+   "member_rows": 27,
+   "top_v": "TCRBV18-01",
+   "top_v_frac": 0.2222222222222222,
+   "frac_rows_family_level_V": 0.07407407407407407,
+   "n_v_calls": 14,
+   "n_members": 11,
+   "top_v_calls": [
+    [
+     "TCRBV18-01",
+     6
+    ],
+    [
+     "TCRBV04-01",
+     3
+    ],
+    [
+     "TCRBV05-04",
+     2
+    ],
+    [
+     "TCRBV07-06",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSPLAGGLGTDTQYF",
+     9
+    ],
+    [
+     "CASSPLAGGLSTDTQYF",
+     5
+    ],
+    [
+     "CASSPLAGGLNTDTQYF",
+     3
+    ],
+    [
+     "CASSPLAGGLRTDTQYF",
+     2
+    ]
+   ],
+   "z_P_adj": -0.463369220495224,
+   "z_DQ8": -1.2442240715026855
+  },
+  {
+   "fam_index": 2322690,
+   "role": "baseline",
+   "motif": "CASSLGLAGG.KNIQYF",
+   "occ": 21,
+   "occ_match": true,
+   "member_rows": 21,
+   "top_v": "TCRBV05-01",
+   "top_v_frac": 0.19047619047619047,
+   "frac_rows_family_level_V": 0.19047619047619047,
+   "n_v_calls": 13,
+   "n_members": 9,
+   "top_v_calls": [
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV13-01",
+     2
+    ]
+   ],
+   "top_members": [
+    [
+     "CASSLGLAGGAKNIQYF",
+     6
+    ],
+    [
+     "CASSLGLAGGTKNIQYF",
+     4
+    ],
+    [
+     "CASSLGLAGGGKNIQYF",
+     2
+    ],
+    [
+     "CASSLGLAGGFKNIQYF",
+     2
+    ]
+   ],
+   "z_P_adj": 0.4446931779384613,
+   "z_DQ8": -0.301670640707016
+  }
+ ]
+}

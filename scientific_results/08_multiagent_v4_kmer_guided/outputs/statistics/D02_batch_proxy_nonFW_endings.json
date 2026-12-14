@@ -1,0 +1,63 @@
+{
+ "labelfree_hist_frac_not_end_FW": {
+  "0-0.001": 780,
+  "0.001-0.002": 0,
+  "0.002-0.005": 0,
+  "0.005-0.01": 0,
+  "0.01-0.02": 22,
+  "0.02-0.03": 95,
+  "0.03-0.06": 11
+ },
+ "n_elevated_gt_0.5pct": 128,
+ "median_frac_not_start_C_elevated_vs_not": [
+  0.001518353313114462,
+  0.0010638930214086951
+ ],
+ "median_nrows_elevated_vs_not": [
+  102483.0,
+  103051.0
+ ],
+ "elevated_by_group_(n_elevated/n_group)": {
+  "T1D": "43/298",
+  "CTRL": "14/131",
+  "FDR": "58/433",
+  "SDR": "13/46"
+ },
+ "most_affected_file_row": 591,
+ "most_affected_last2_residues_top": {
+  "YV": 7495,
+  "DV": 10,
+  "HV": 9,
+  "NV": 7,
+  "LV": 6,
+  "GV": 6,
+  "SV": 5,
+  "TL": 5,
+  "KV": 4,
+  "VV": 4
+ },
+ "most_affected_jcall_top": {
+  "TCRBJ02-07": 7585,
+  "TCRBJ02": 14,
+  "TCRBJ01-02": 14,
+  "TCRBJ02-03": 10,
+  "TCRBJ01-01": 9,
+  "TCRBJ02-04": 5,
+  "TCRBJ01-03": 4,
+  "TCRBJ01-04": 2
+ },
+ "most_affected_examples": [
+  "ALAPPYEQYV TCRBV29-01 TCRBJ02-07 1",
+  "APTYEQYV TCRBV05-06 TCRBJ02-07 1",
+  "CAAAAGQGSYEQYV TCRBV15-01 TCRBJ02-07 1",
+  "CAAGESNRGGERVVDAEQYV TCRBV24-01 TCRBJ02-07 1",
+  "CAAGSLVKSYEQYV TCRBV06-05 TCRBJ02-07 1",
+  "CAAIIEGGHEQYV TCRBV02-01 TCRBJ02-07 3",
+  "CAALKPGQGIPYTWV TCRBV30-01 TCRBJ02-07 1",
+  "CAAQGTYEQYV TCRBV10-01 TCRBJ02-07 2",
+  "CAASNLYEQYV TCRBV04-02 TCRBJ02-07 1",
+  "CACGRGDEQYV TCRBV06-05 TCRBJ02-07 1",
+  "CACGTAYEQYV TCRBV30-01 TCRBJ02-07 1",
+  "CACLLAAHEQYV TCRBV11-03 TCRBJ02-07 1"
+ ]
+}

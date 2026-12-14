@@ -1,0 +1,18 @@
+{
+  "kind": "scientific_continuation",
+  "parent_run": "20261127T152217Z_ma_scientific_4509",
+  "parent_manifest_sha256": "d6e67e962ec33d92d22e6fb64ae9335d2029e2437192d72425960710026fe522",
+  "checkpoint_files": 26,
+  "completed_delegations": [
+    1,
+    2,
+    3
+  ],
+  "interrupted_delegations": [
+    4,
+    5
+  ],
+  "real_label_results_observed": false,
+  "independent_replication": false,
+  "note": "No primary result artifacts were observed. This does not prove that no real-label computations were attempted."
+}

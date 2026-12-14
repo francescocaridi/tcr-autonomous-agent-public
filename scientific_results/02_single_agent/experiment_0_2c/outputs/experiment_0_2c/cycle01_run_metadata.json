@@ -1,0 +1,33 @@
+{
+  "cycle": "C1",
+  "code_version": "cycle01_v1.py",
+  "timestamp_utc": "2026-11-09T23:39:58.876140+00:00",
+  "seed": 42,
+  "n_repertoires": 100,
+  "n_positive": 50,
+  "n_perm_permanova": 9999,
+  "n_perm_classifier": 199,
+  "runtime_seconds": 29.691386938095093,
+  "feature_checks": {
+    "n_rows_all_25000": true,
+    "n_invalid_sequences": 0,
+    "aa_freq_rowsum_maxabs_err": 2.220446049250313e-16,
+    "m2_freq_rowsum_maxabs_err": 2.220446049250313e-16,
+    "len_freq_rowsum_maxabs_err": 2.220446049250313e-16,
+    "aa_clr_rowmean_maxabs": 1.0880185641326535e-15,
+    "m2_clr_rowmean_maxabs": 1.4210854715202005e-15,
+    "len_clr_rowmean_maxabs": 2.0132044179869505e-15,
+    "n_pairs_total": 34692345,
+    "mean_n_pairs": 346923.45
+  },
+  "n_features_classifier": 450,
+  "permanova_holm_order": [
+    "2mer_primary",
+    "1mer",
+    "length"
+  ],
+  "classifier": "ridge linear (L2 least squares) on CLR 1mer+2mer+length",
+  "cv": "outer stratified 5-fold; inner stratified 5-fold; lambda grid [0.01,0.1,1,10,100,1000]",
+  "univariate": "two-sided Mann-Whitney per feature; BH across 450 features",
+  "note": "All inference at repertoire level; sequence rows are not independent labelled observations."
+}

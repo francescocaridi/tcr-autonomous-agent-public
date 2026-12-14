@@ -1,0 +1,39 @@
+Cycle 2 results — exact shared-sequence prevalence
+============================================================
+shared sequences analysed: 149170; presence entries: 530923
+PRIMARY: S = sum z_i^2
+  S_obs = 153112.531
+  permutation null: mean=149211.937, sd=2165.350, median=149216.156
+  ratio obs/median(null) = 1.0261
+  one-sided p = 0.0355929
+
+FAMILY-WISE max|z|
+  observed max|z| = 4.166
+  null 95th pct = 4.146; 99th pct = 4.492
+  sequences exceeding 95% threshold: 1
+  sequences exceeding 99% threshold: 0
+
+Top 15 candidates by |z|:
+       junction_aa  n_repertoires  n_positive  n_negative         z  hypergeom_p_two_sided  bh_q  exceeds_fwer_95
+    CAITRSTGNGEQYF             29           5          24 -4.166228               0.000047   1.0             True
+CASSNLPSGTGGYNEQFF             88          38          50 -3.674235               0.000231   1.0            False
+   CSARDRTGYQETQYF             74          29          45 -3.629402               0.000473   1.0            False
+    CSASGRDLNTEAFF             85          36          49 -3.622479               0.000388   1.0            False
+     CASSQYLNTEAFF             63          40          23  3.503446               0.000803   1.0            False
+      CASSSLRDTQYF             75          30          45 -3.446738               0.000967   1.0            False
+  CASSGGLAGGTDTQYF             14           1          13 -3.441007               0.000846   1.0            False
+     CASSIQGVTKAFF             87          38          49 -3.254460               0.001807   1.0            False
+   CASSLWTGGENEQFF             87          38          49 -3.254460               0.001807   1.0            False
+ CASSLSAPDSEDYGYTF             13           1          12 -3.254460               0.001807   1.0            False
+   CASSQQNWKAYEQYF             87          38          49 -3.254460               0.001807   1.0            False
+     CASSLTANQPQHF             72          29          43 -3.102418               0.003359   1.0            False
+     CSATERGPYEQYF             72          29          43 -3.102418               0.003359   1.0            False
+     CASSPGRGGELFF             23           5          18 -3.073631               0.003721   1.0            False
+       CASSLSVEQYF             32          23           9  2.986181               0.004905   1.0            False
+
+SECONDARY pairwise exact-sequence overlap:
+  mean PP = 1214.113; NN = 1234.009; PN = 1221.539
+  D = PP - PN = -7.427; permutation mean=-0.097, sd=7.966, one-sided p=0.815837
+
+Checks passed: prevalence reproduced from incidence; identity permutation
+reproduces S; swapping labels leaves S unchanged; hand hypergeometric z check.

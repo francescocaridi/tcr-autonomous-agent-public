@@ -1,0 +1,19 @@
+Cycle 2 post-hoc robustness checks (exploratory, not primary)
+======================================================================
+S_total: obs=153112.5, null mean=149211.9, p=0.03559
+S excluding top candidate CAITRSTGNGEQYF: obs=153095.2, null mean=149210.9, p=0.03619
+S excluding prevalence>60: obs=151528.6, null mean=147797.8, p=0.04359
+
+Prevalence-stratified S:
+      2-5 (n=142225): obs= 145940.9, null mean= 142262.6, p=0.04059
+     6-10 (n= 3504): obs=   3561.5, null mean=   3507.5, p=0.3721
+    11-20 (n=  415): obs=    404.8, null mean=    415.9, p=0.6073
+    21-40 (n=  806): obs=    845.8, null mean=    805.8, p=0.2561
+    41-60 (n=  807): obs=    775.7, null mean=    806.1, p=0.6551
+    61-98 (n= 1413): obs=   1583.9, null mean=   1414.2, p=0.05119
+
+Counts |z|>3: obs=14, null mean=8.2, p=0.1166
+Counts |z|>3.5: obs=5, null mean=1.1, p=0.03059
+Counts |z|>4: obs=1, null mean=0.1, p=0.08598
+
+D_neg = mean(NN)-mean(PN): obs=12.470, null mean=0.145, p=0.06939

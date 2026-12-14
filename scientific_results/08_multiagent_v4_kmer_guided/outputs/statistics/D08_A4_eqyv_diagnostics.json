@@ -1,0 +1,217 @@
+{
+ "flag_definition": "frac junctions not ending F/W > 0.005 (D02)",
+ "n_flagged": 128,
+ "hist_frac_not_end_FW": {
+  "0-0.001": 780,
+  "0.001-0.002": 0,
+  "0.002-0.005": 0,
+  "0.005-0.01": 0,
+  "0.01-0.02": 22,
+  "0.02-0.03": 95,
+  "0.03-0.04": 5,
+  "0.04-0.06": 6,
+  "0.06-1": 0
+ },
+ "frac_noncanonical_among_TRBJ02-07_junctions": {
+  "flagged": {
+   "q0": 0.148,
+   "q5": 0.1599,
+   "q25": 0.1896,
+   "q50": 0.2063,
+   "q75": 0.2347,
+   "q95": 0.2957,
+   "q100": 0.9993
+  },
+  "unflagged": {
+   "q0": 0.0005,
+   "q5": 0.0011,
+   "q25": 0.0015,
+   "q50": 0.002,
+   "q75": 0.0028,
+   "q95": 0.0039,
+   "q100": 0.006
+  }
+ },
+ "frac_noncanonical_among_other_J": {
+  "flagged": {
+   "q0": 0.0007,
+   "q5": 0.0009,
+   "q25": 0.0012,
+   "q50": 0.0018,
+   "q75": 0.0022,
+   "q95": 0.0031,
+   "q100": 0.0037
+  },
+  "unflagged": {
+   "q0": 0.0005,
+   "q5": 0.0009,
+   "q25": 0.0012,
+   "q50": 0.0015,
+   "q75": 0.0023,
+   "q95": 0.003,
+   "q100": 0.0044
+  }
+ },
+ "hist_frac_noncanon_TRBJ02-07_flagged": {
+  "0-0.05": 0,
+  "0.05-0.1": 0,
+  "0.1-0.2": 54,
+  "0.2-0.3": 68,
+  "0.3-0.4": 0,
+  "0.4-0.5": 0,
+  "0.5-0.6": 0,
+  "0.6-0.7": 0,
+  "0.7-0.8": 0,
+  "0.8-0.9": 0,
+  "0.9-1.01": 6
+ },
+ "TRBJ02-07_usage_all_rows": {
+  "flagged": {
+   "q0": 0.0429,
+   "q5": 0.0854,
+   "q25": 0.1012,
+   "q50": 0.1091,
+   "q75": 0.1275,
+   "q95": 0.1397,
+   "q100": 0.1477
+  },
+  "unflagged": {
+   "q0": 0.0949,
+   "q5": 0.1352,
+   "q25": 0.1522,
+   "q50": 0.1656,
+   "q75": 0.1788,
+   "q95": 0.1973,
+   "q100": 0.2188
+  },
+  "MW_AUC_p": [
+   0.01647636217948718,
+   5.551030770068431e-69
+  ]
+ },
+ "HWE_expectation": {
+  "carrier_freq": 0.14096916299559473,
+  "allele_freq_if_dominant_marker": 0.07316083541727403,
+  "expected_homozygotes": 4.86007711776974
+ },
+ "association_with_QC_age_sex": {
+  "n_rows": {
+   "AUC_flagged_gt_unflagged": 0.4964,
+   "p": 0.8972882810959939,
+   "median_flagged": 102483.0,
+   "median_unflagged": 103051.0
+  },
+  "total_templates": {
+   "AUC_flagged_gt_unflagged": 0.4931,
+   "p": 0.8025922018996557,
+   "median_flagged": 137069.5,
+   "median_unflagged": 138033.5
+  },
+  "frac_templates_eq1": {
+   "AUC_flagged_gt_unflagged": 0.5162,
+   "p": 0.5556882664242582,
+   "median_flagged": 0.8682176096947816,
+   "median_unflagged": 0.8689454525444298
+  },
+  "templates_median": {
+   "AUC_flagged_gt_unflagged": 0.5,
+   "p": NaN,
+   "median_flagged": 1.0,
+   "median_unflagged": 1.0
+  },
+  "top10_template_share": {
+   "AUC_flagged_gt_unflagged": 0.5293,
+   "p": 0.287587978410086,
+   "median_flagged": 0.028906766866419235,
+   "median_unflagged": 0.026243145600683963
+  },
+  "len_mean": {
+   "AUC_flagged_gt_unflagged": 0.5203,
+   "p": 0.4616313098456448,
+   "median_flagged": 14.625793672068642,
+   "median_unflagged": 14.623548112335586
+  },
+  "frac_not_start_C": {
+   "AUC_flagged_gt_unflagged": 0.5589,
+   "p": 0.03258018002865245,
+   "median_flagged": 0.001518353313114462,
+   "median_unflagged": 0.0010638930214086951
+  },
+  "v_frac_ambiguous": {
+   "AUC_flagged_gt_unflagged": 0.5277,
+   "p": 0.3153031422005734,
+   "median_flagged": 0.061692682037753216,
+   "median_unflagged": 0.06173958424148322
+  },
+  "v_frac_family_only": {
+   "AUC_flagged_gt_unflagged": 0.4731,
+   "p": 0.32952731825637627,
+   "median_flagged": 0.1549607903626445,
+   "median_unflagged": 0.15611782759856152
+  },
+  "d_frac_unknown": {
+   "AUC_flagged_gt_unflagged": 0.6101,
+   "p": 6.400527781052253e-05,
+   "median_flagged": 0.22308964068573592,
+   "median_unflagged": 0.21932896987390899
+  },
+  "frac_canonical": {
+   "AUC_flagged_gt_unflagged": 0.0,
+   "p": 1.2360814776135838e-73,
+   "median_flagged": 0.9742706002437413,
+   "median_unflagged": 0.9984261292280302
+  },
+  "age": {
+   "AUC_flagged_gt_unflagged": 0.4720853365384615,
+   "p": 0.3109420104521752
+  },
+  "sexF": {
+   "OR": 1.8535469107551488,
+   "p": 0.0026570835977457272,
+   "table": [
+    [
+     90,
+     38
+    ],
+    [
+     437,
+     342
+    ]
+   ]
+  }
+ },
+ "HLA_identical_components": {
+  "n_components_ge2": 19,
+  "n_repertoires": 40,
+  "n_pairs": 23,
+  "n_flagged_in_components": 4,
+  "obs_both_flagged_pairs": 1,
+  "null_mean_both": 0.4573,
+  "p_both_ge_obs": 0.3635636436356364,
+  "obs_concordant_pairs": 20,
+  "null_mean_concordant": 17.4193,
+  "p_conc_ge_obs": 0.17478252174782521,
+  "caveat": "relatives may share genotype AND processing batch; components are HLA-identical, not verified families"
+ },
+ "group_distribution_descriptive": {
+  "T1D": "43/298",
+  "CTRL": "14/131",
+  "FDR": "58/433",
+  "SDR": "13/46"
+ },
+ "fisher_flag_vs_label_descriptive": {
+  "OR": 1.041522491349481,
+  "p": 0.8395953000060135,
+  "table": [
+   [
+    43,
+    85
+   ],
+   [
+    255,
+    525
+   ]
+  ]
+ },
+ "seconds": 0.8
+}

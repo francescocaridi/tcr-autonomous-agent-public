@@ -1,0 +1,56 @@
+{
+ "delegation": "D30",
+ "timestamp_utc_pre": "2026-11-29T21:17:11.121799+00:00",
+ "manifest_path": "/workspace/results/statistics/08_cycle4_design/freeze_manifest_cycle4.json",
+ "manifest_sha256": "b9dbba152e8e3e345ba8cc43a14b7fe407cc1c4d10cd2020f870ab39a7a6276e",
+ "manifest_sha256_expected": "b9dbba152e8e3e345ba8cc43a14b7fe407cc1c4d10cd2020f870ab39a7a6276e",
+ "manifest_check_passed": true,
+ "output_dir_absent_pre": true,
+ "command_literal": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/08_cycle4_d27/h7_run.py --labels real",
+ "argv_expanded": [
+  "/home/francesco/tcr_science_v2_env/bin/python",
+  "/workspace/work/statistics/08_cycle4_d27/h7_run.py",
+  "--labels",
+  "real"
+ ],
+ "cwd": "/workspace",
+ "gated_files": {
+  "runner": {
+   "path": "/workspace/work/statistics/08_cycle4_d27/h7_run.py",
+   "sha256": "2199d098354a9c6f5b8321851b4a385afc36b0270a3bd46d9ab564c0405e4805",
+   "manifest_sha256": "2199d098354a9c6f5b8321851b4a385afc36b0270a3bd46d9ab564c0405e4805",
+   "matches_manifest": true
+  },
+  "h7_core": {
+   "path": "/workspace/work/statistics/08_cycle4/h7_core.py",
+   "sha256": "73967dd93ed7b168f3969742abad7608587a99cdb76e777f0b9dee01cf52ab67",
+   "manifest_sha256": "73967dd93ed7b168f3969742abad7608587a99cdb76e777f0b9dee01cf52ab67",
+   "matches_manifest": true
+  },
+  "c3_core": {
+   "path": "/workspace/work/statistics/05_cycle3/c3_core.py",
+   "sha256": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "manifest_sha256": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "matches_manifest": true
+  },
+  "npz": {
+   "path": "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz",
+   "sha256": "57ab733acea9efa900c33759847d3a10cfb01a3c073ca696f6d49f59c31ae4d6",
+   "manifest_sha256": "57ab733acea9efa900c33759847d3a10cfb01a3c073ca696f6d49f59c31ae4d6",
+   "matches_manifest": true
+  },
+  "npz_sidecar": {
+   "path": "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz.sha256",
+   "sha256": "b883f573641a6a2e1c209b2eb5d7e331be20df707e0d51ec4808979d192be43d",
+   "manifest_sha256": "b883f573641a6a2e1c209b2eb5d7e331be20df707e0d51ec4808979d192be43d",
+   "matches_manifest": true
+  },
+  "prereg": {
+   "path": "/workspace/results/statistics/08_cycle4_design/design_preregistration_cycle4.md",
+   "sha256": "402a38f5927f108cfc3f573572a20ac6018c9f295666a88df89746a9950589c4",
+   "manifest_sha256": "402a38f5927f108cfc3f573572a20ac6018c9f295666a88df89746a9950589c4",
+   "matches_manifest": true
+  }
+ },
+ "note": "Wrapper does not read labels; the runner performs its own hash gate before any label read."
+}

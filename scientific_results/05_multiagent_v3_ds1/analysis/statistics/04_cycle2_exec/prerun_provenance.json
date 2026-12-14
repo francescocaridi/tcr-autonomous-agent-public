@@ -1,0 +1,124 @@
+{
+ "recorded_utc": "2026-11-28T16:56:55Z",
+ "python": "3.14.4",
+ "manifest": "/workspace/results/statistics/03_cycle2_design/freeze_manifest_cycle2.json",
+ "manifest_sha256": "74a53b2c689a71762e7fa01ec42c549d20cfbd6f7d1017573681b07f50778188",
+ "manifest_freeze_utc": "2026-11-28T12:09:43Z",
+ "real_label_command": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/03_cycle2/c2_run.py --labels real --B 9999",
+ "frozen_manifest_checks": {
+  "design_document": {
+   "path": "/workspace/results/statistics/03_cycle2_design/design_preregistration_cycle2.md",
+   "expected": "7d8a7b1d7168c7317d3ce2615b58eaf16ae0b3af6994f16a39b10c6b974a2a00",
+   "observed": "7d8a7b1d7168c7317d3ce2615b58eaf16ae0b3af6994f16a39b10c6b974a2a00",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T12:09:33Z",
+   "critical": true
+  },
+  "real_run_script_c2_run": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_run.py",
+   "expected": "5b27e15292bd0b9979005e0a19904f97a66aa8dce77e6469faaf5098a7ec1409",
+   "observed": "5b27e15292bd0b9979005e0a19904f97a66aa8dce77e6469faaf5098a7ec1409",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T11:53:21Z",
+   "critical": true
+  },
+  "real_run_module_c2_core": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_core.py",
+   "expected": "53fcf49771ece5343dc19ffd9abc6f7a172f13a7d18dda33ff2cac64c3049e29",
+   "observed": "53fcf49771ece5343dc19ffd9abc6f7a172f13a7d18dda33ff2cac64c3049e29",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T11:45:07Z",
+   "critical": true
+  },
+  "simulation_script_c2_simulate": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_simulate.py",
+   "expected": "69963146551817769d37ddcf63cae2cf3380b0f201d70dfae79245b5fb1074d4",
+   "observed": "69963146551817769d37ddcf63cae2cf3380b0f201d70dfae79245b5fb1074d4",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T11:52:13Z",
+   "critical": false
+  },
+  "freeze_script": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_freeze.py",
+   "expected": "acf2a9a9c5c50a5c3749e1b6cdcb4ff55a40b3a5e7f64025c41cc0c3692f8c55",
+   "observed": "acf2a9a9c5c50a5c3749e1b6cdcb4ff55a40b3a5e7f64025c41cc0c3692f8c55",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T12:09:39Z",
+   "critical": false
+  },
+  "simulation_output": {
+   "path": "/workspace/results/statistics/03_cycle2_design/power_simulation_cycle2.json",
+   "expected": "dcfe854f0e616fc029fda303ef5bae8f8ab30cf241d4393d686348cb94389b31",
+   "observed": "dcfe854f0e616fc029fda303ef5bae8f8ab30cf241d4393d686348cb94389b31",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T12:06:51Z",
+   "critical": false
+  },
+  "pilot_smoke_output": {
+   "path": "/workspace/results/statistics/03_cycle2_design/pilot_smoke.json",
+   "expected": "bb6d2d7116f46667ddd6a532fd18060a4cb3a3fde0d8653d2fb3a00890c4c645",
+   "observed": "bb6d2d7116f46667ddd6a532fd18060a4cb3a3fde0d8653d2fb3a00890c4c645",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T11:47:16Z",
+   "critical": false
+  },
+  "dress_rehearsal_random_output": {
+   "path": "/workspace/work/statistics/03_cycle2/dress_rehearsal_random/cycle2_results.json",
+   "expected": "a862b03d4ff7bccdb1bdc1062b46ff66181333b6863030250645914971712006",
+   "observed": "a862b03d4ff7bccdb1bdc1062b46ff66181333b6863030250645914971712006",
+   "match": true,
+   "exists": true,
+   "mtime_utc": "2026-11-28T11:54:05Z",
+   "critical": false
+  }
+ },
+ "all_manifest_hashes_match": true,
+ "critical_hashes_match": true,
+ "pre_run_records": {
+  "amendment_C2A": {
+   "path": "/workspace/results/coordination/amendment_C2A_pre_observation_clarifications.md",
+   "exists": true,
+   "sha256": "796747e804da183ef30988e61ebe689990ca20e761dc6e3c5f8e5ac3e9f690aa",
+   "mtime_utc": "2026-11-28T16:44:38Z",
+   "size_bytes": 7263
+  },
+  "reviewer_D14": {
+   "path": "/workspace/results/coordination/14_reviewer_cycle2_prereg_review.md",
+   "exists": true,
+   "sha256": "a6d55d9545bd25a9e1f8702b4af1fb3853302202fa528f7e5aa721e019746b01",
+   "mtime_utc": "2026-11-28T16:43:59Z",
+   "size_bytes": 25791
+  },
+  "postprocess_04b": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/04b_postprocess.py",
+   "exists": true,
+   "sha256": "1e20fbad831cb83d5a6df4d786c06898a20153f43056b4464aa84518fffc5674",
+   "mtime_utc": "2026-11-28T16:55:45Z",
+   "size_bytes": 53278
+  },
+  "postprocess_rehearsal_test_output": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/postprocess_rehearsal_random.json",
+   "exists": true,
+   "sha256": "245bc2de869a74129794b6886e2f2a9e8f76b63f325474cdd8048f5917135c3b",
+   "mtime_utc": "2026-11-28T16:56:30Z",
+   "size_bytes": 174546
+  }
+ },
+ "rehearsal_test": {
+  "status": "ok",
+  "self_tests_all_pass": true,
+  "script_sha256_in_test_output": "1e20fbad831cb83d5a6df4d786c06898a20153f43056b4464aa84518fffc5674",
+  "label_mode": "random"
+ },
+ "postprocess_sha256_equals_tested_version": true,
+ "real_results_dir_exists": false,
+ "real_results_file_exists": false,
+ "GATE": "PASSED"
+}

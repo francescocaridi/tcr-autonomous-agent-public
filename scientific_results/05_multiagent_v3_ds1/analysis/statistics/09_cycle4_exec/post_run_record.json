@@ -1,0 +1,13 @@
+{
+ "timestamp_utc_start": "2026-11-29T21:17:11.122475+00:00",
+ "timestamp_utc_end": "2026-11-29T21:20:39.402653+00:00",
+ "exit_status": 0,
+ "wall_time_s": 208.2973814609977,
+ "console_log": "/workspace/work/statistics/09_cycle4_exec/real_run_console_log.txt",
+ "output_dir_exists_post": true,
+ "output_hashes_file": "/workspace/work/statistics/09_cycle4_exec/output_hashes.json",
+ "output_files": [
+  "/workspace/results/statistics/09_cycle4_primary/cycle4_results.json",
+  "/workspace/results/statistics/09_cycle4_primary/label_vector.json"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "labels": "RANDOM (seed 202611279); no real labels read",
+ "env": {
+  "python": "3.14.4",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.9.1",
+  "platform": "Linux-6.18.33.2-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpus": 12
+ },
+ "blas_threads": "2",
+ "implementation_checks": {
+  "partner_score_without_removal_equals_primary_auc": [
+   0.4964,
+   0.4964
+  ],
+  "main_shortcut_max_abs_oof_diff": 1.7881393432617188e-07,
+  "main_kmin_40_40": 4,
+  "lw_max_abs_diff_vs_sklearn": 2.220446049250313e-16,
+  "lw_shrinkage_ours_sklearn": [
+   0.8099846764238309,
+   0.8099846764238304
+  ],
+  "partner_shortcut_auc_fast_slow": [
+   0.4652,
+   0.4652,
+   0.4752,
+   0.4752
+  ],
+  "partner_kmin": [
+   4,
+   4
+  ]
+ },
+ "measured": {
+  "one_cv_repeat_h1_s": 0.030031010000129754,
+  "one_permutation_replicate_h1_h4_s": {
+   "mean": 0.36359986979999426,
+   "min": 0.34184157900017453,
+   "max": 0.4320611450002616,
+   "n": 30
+  },
+  "one_permutation_replicate_partner_s": {
+   "mean": 1.1663068015000135,
+   "n": 2
+  },
+  "observed_all_repeats_s": {
+   "observed_h1_all_repeats_s": 0.31197794299987436,
+   "observed_h4_all_repeats_s": 0.07724481999957789,
+   "observed_partner_all_repeats_s": 2.346940813999936
+  },
+  "vectorised_blocks_for_31_labelings_s": {
+   "h1b": 0.10741874599989387,
+   "h3": 0.002123253999343433
+  },
+  "load_s": 6.051633643000059,
+  "h3_build_s": 0.13480635700034327,
+  "max_rss_mb": 457.76171875
+ },
+ "planned": {
+  "n_perm": 1999,
+  "cv_repeats": 10,
+  "cv_folds": 5,
+  "partner_n_perm": 99,
+  "partner_repeats": 10,
+  "execution_counts": {
+   "h1_fold_fits_main": 100000,
+   "h4_lda_fits_main": 400000,
+   "partner_refits": 101000,
+   "h1b_h3_labelings": 2000,
+   "nested_tuning_fits": 0
+  }
+ },
+ "extrapolated_s": {
+  "load_s": 6.051633643000059,
+  "h3_build_s": 0.13480635700034327,
+  "observed_s": 2.736163576999388,
+  "main_permutations_s": 726.8361397301885,
+  "partner_permutations_s": 115.46437334850134,
+  "vectorised_h1b_h3_s": 7.067225806402407,
+  "total_s": 858.2903424620921
+ },
+ "extrapolated_min": 14.30483904103487,
+ "timing_script_wall_s": 24.17409183900054
+}

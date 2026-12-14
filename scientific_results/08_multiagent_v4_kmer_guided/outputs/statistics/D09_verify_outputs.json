@@ -1,0 +1,47 @@
+{
+ "frozen_primary_recomputed": {
+  "dAUC": -0.022406755418637913,
+  "p": 0.021630615640599003,
+  "n_null_ge_obs": 12,
+  "P": 600,
+  "json_dAUC": -0.022406755418637913,
+  "json_p": 0.021630615640599003,
+  "MC_SE_of_p": 0.005938957836131363
+ },
+ "frozen_B0_sklearn": {
+  "auc_base": 0.7734965342721971,
+  "auc_m100": 0.7555363626361535,
+  "dAUC": -0.017960171636043576
+ },
+ "frozen_B0HX_sklearn": {
+  "auc_base": 0.8361227857850148,
+  "auc_m100": 0.813716030366377,
+  "dAUC": -0.02240675541863779
+ },
+ "dv1_B0_sklearn": {
+  "auc_base": 0.774989547805039,
+  "auc_m100": 0.779177027175707,
+  "dAUC": 0.00418747937066799
+ },
+ "dv1_B0HX_sklearn": {
+  "auc_base": 0.8357883155462649,
+  "auc_m100": 0.8351578831554626,
+  "dAUC": -0.0006304323908022935
+ },
+ "dv1_json_B0HX_dAUC": -0.0006304323908020715,
+ "dv1_json_B0_dAUC": 0.0041874793706678124,
+ "null_calibration_B0": {
+  "real_base_auc": 0.7734965342721972,
+  "frac_null_base_auc_ge_real": 0.0
+ },
+ "null_calibration_B0H": {
+  "real_base_auc": 0.8221063923423919,
+  "frac_null_base_auc_ge_real": 0.215
+ },
+ "null_calibration_B0HX": {
+  "real_base_auc": 0.836122785785015,
+  "frac_null_base_auc_ge_real": 0.015
+ },
+ "dv1_B0_p_recomputed": 0.004975124378109453,
+ "dv1_B0HX_p_recomputed": 0.34328358208955223
+}

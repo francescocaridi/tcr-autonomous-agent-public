@@ -1,0 +1,38 @@
+{
+ "DRB3": {
+  "expected0_observedNon9901nonNA0_NA0": 249,
+  "expected0_observedNon9901nonNA0_NA1": 6,
+  "expected0_observedNon9901nonNA1_NA0": 2,
+  "expected1_observedNon9901nonNA0_NA0": 1,
+  "expected1_observedNon9901nonNA0_NA1": 4,
+  "expected1_observedNon9901nonNA1_NA0": 374,
+  "expected1_observedNon9901nonNA1_NA1": 2,
+  "expected1_observedNon9901nonNA2_NA0": 2,
+  "expected2_observedNon9901nonNA1_NA0": 3,
+  "expected2_observedNon9901nonNA1_NA1": 2,
+  "expected2_observedNon9901nonNA2_NA0": 116,
+  "unevaluable": 147
+ },
+ "DRB4": {
+  "expected0_observedNon9901nonNA0_NA0": 310,
+  "expected0_observedNon9901nonNA1_NA0": 1,
+  "expected1_observedNon9901nonNA0_NA0": 2,
+  "expected1_observedNon9901nonNA0_NA1": 18,
+  "expected1_observedNon9901nonNA1_NA0": 343,
+  "expected1_observedNon9901nonNA1_NA1": 1,
+  "expected1_observedNon9901nonNA2_NA0": 1,
+  "expected2_observedNon9901nonNA1_NA0": 1,
+  "expected2_observedNon9901nonNA1_NA1": 9,
+  "expected2_observedNon9901nonNA2_NA0": 75,
+  "unevaluable": 147
+ },
+ "DRB5": {
+  "expected0_observedNon9901nonNA0_NA0": 636,
+  "expected1_observedNon9901nonNA0_NA0": 7,
+  "expected1_observedNon9901nonNA0_NA1": 1,
+  "expected1_observedNon9901nonNA1_NA0": 111,
+  "expected2_observedNon9901nonNA1_NA0": 1,
+  "expected2_observedNon9901nonNA2_NA0": 5,
+  "unevaluable": 147
+ }
+}

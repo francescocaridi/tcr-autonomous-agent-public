@@ -1,0 +1,83 @@
+{
+  "k3": {
+    "k": 3,
+    "possible_kmer_space": 8000,
+    "distinct_kmers_observed": 7952,
+    "fraction_of_possible_observed": 0.994,
+    "prevalence_quantiles": {
+      "0": 1.0,
+      "1": 2.0,
+      "5": 6.550000000000011,
+      "25": 66.0,
+      "50": 99.0,
+      "75": 100.0,
+      "95": 100.0,
+      "99": 100.0,
+      "100": 100.0
+    },
+    "fraction_ubiquitous_100": 0.4987424547283702,
+    "fraction_present_ge2": 0.9911971830985915,
+    "fraction_present_in_1": 0.008802816901408451,
+    "mean_distinct_kmers_per_repertoire": 6284.09,
+    "mean_kmer_occurrences_per_repertoire": 321762.94,
+    "n_prevalence_1": 70,
+    "n_prevalence_2_5": 269,
+    "n_prevalence_6_20": 556,
+    "n_prevalence_21_60": 977,
+    "n_prevalence_61_99": 2114
+  },
+  "k4": {
+    "k": 4,
+    "possible_kmer_space": 160000,
+    "distinct_kmers_observed": 129182,
+    "fraction_of_possible_observed": 0.8073875,
+    "prevalence_quantiles": {
+      "0": 1.0,
+      "1": 1.0,
+      "5": 1.0,
+      "25": 4.0,
+      "50": 15.0,
+      "75": 52.0,
+      "95": 100.0,
+      "99": 100.0,
+      "100": 100.0
+    },
+    "fraction_ubiquitous_100": 0.06250096762706879,
+    "fraction_present_ge2": 0.8947918440649626,
+    "fraction_present_in_1": 0.10520815593503739,
+    "mean_distinct_kmers_per_repertoire": 40102.47,
+    "mean_kmer_occurrences_per_repertoire": 296777.36,
+    "n_prevalence_1": 13591,
+    "n_prevalence_2_5": 25574,
+    "n_prevalence_6_20": 33366,
+    "n_prevalence_21_60": 28512,
+    "n_prevalence_61_99": 20065
+  },
+  "k5": {
+    "k": 5,
+    "possible_kmer_space": 3200000,
+    "distinct_kmers_observed": 1046644,
+    "fraction_of_possible_observed": 0.32707625,
+    "prevalence_quantiles": {
+      "0": 1.0,
+      "1": 1.0,
+      "5": 1.0,
+      "25": 1.0,
+      "50": 3.0,
+      "75": 8.0,
+      "95": 47.0,
+      "99": 95.0,
+      "100": 100.0
+    },
+    "fraction_ubiquitous_100": 0.005641841925239146,
+    "fraction_present_ge2": 0.6673759176950329,
+    "fraction_present_in_1": 0.3326240823049671,
+    "mean_distinct_kmers_per_repertoire": 97072.87,
+    "mean_kmer_occurrences_per_repertoire": 271791.88,
+    "n_prevalence_1": 348139,
+    "n_prevalence_2_5": 363454,
+    "n_prevalence_6_20": 213894,
+    "n_prevalence_21_60": 84215,
+    "n_prevalence_61_99": 31037
+  }
+}

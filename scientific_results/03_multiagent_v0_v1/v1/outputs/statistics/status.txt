@@ -1,0 +1,2 @@
+DONE: s1_load, s2_diag (H3), s3_h1 (H1 nested CV + 1000 perm null). NOT RUN: H2 k-mer/similarity.
+Result: no detectable signal. See h3_diagnostics.json, h1_nested_cv.json.

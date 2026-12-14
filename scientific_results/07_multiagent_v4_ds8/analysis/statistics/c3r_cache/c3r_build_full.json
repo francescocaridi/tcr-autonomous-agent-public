@@ -1,0 +1,183 @@
+{
+ "tag": "_full",
+ "nrep": 908,
+ "tstar": 55901,
+ "NT": 41748305,
+ "nonstd": 0,
+ "dup_exact_same_rep": 0,
+ "collided_kept_families": 1,
+ "n_rare": {
+  "min": 24711,
+  "median": 47314.5,
+  "max": 53536
+ },
+ "exact_inc_ge": {
+  "1": 25689855,
+  "2": 3672656,
+  "5": 880575,
+  "10": 344930,
+  "50": 36174,
+  "100": 11729
+ },
+ "fam_occ_ge": {
+  "1": 190423808,
+  "2": 29509024,
+  "5": 7784734,
+  "10": 3292502,
+  "20": 1409978,
+  "50": 436789,
+  "100": 166612,
+  "300": 25937
+ },
+ "kept_loose_k10": 2332205,
+ "kept_conv_k10": 1729964,
+ "ladder_counts": {
+  "10": {
+   "conv": 1729964,
+   "loose": 2332205,
+   "loose_nnz": 79363912
+  },
+  "15": {
+   "conv": 1087388,
+   "loose": 1448022,
+   "loose_nnz": 69068607
+  },
+  "20": {
+   "conv": 782230,
+   "loose": 1029651,
+   "loose_nnz": 62059739
+  },
+  "30": {
+   "conv": 485939,
+   "loose": 631080,
+   "loose_nnz": 52578014
+  },
+  "50": {
+   "conv": 260429,
+   "loose": 332988,
+   "loose_nnz": 41342531
+  }
+ },
+ "K_conv": 10,
+ "K_loose": 10,
+ "saved_families": 2332205,
+ "saved_conv": 1729964,
+ "saved_nnz": 79363912,
+ "saved_conv_nnz": 60595777,
+ "nb_frac": {
+  "min": 0.15993476299535012,
+  "median": 0.22379491855436562,
+  "max": 0.2818828792191948
+ },
+ "pc2": [
+  {
+   "j": 3,
+   "occ": 49,
+   "maxinc": 49,
+   "nent": 49,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 4,
+   "occ": 52,
+   "maxinc": 49,
+   "nent": 53,
+   "n_mem": 4,
+   "members": [
+    "CAWSHDSGSGNTIYF",
+    "CAWSKDSGSGNTIYF",
+    "CAWSRDSGSGNTIYF",
+    "CAWSVDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 5,
+   "occ": 50,
+   "maxinc": 49,
+   "nent": 50,
+   "n_mem": 2,
+   "members": [
+    "CAWSRDSGSGNTIYF",
+    "CAWSRSSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 6,
+   "occ": 54,
+   "maxinc": 49,
+   "nent": 55,
+   "n_mem": 5,
+   "members": [
+    "CAWSRDFGSGNTIYF",
+    "CAWSRDQGSGNTIYF",
+    "CAWSRDRGSGNTIYF",
+    "CAWSRDSGSGNTIYF",
+    "CAWSRDTGSGNTIYF"
+   ]
+  },
+  {
+   "j": 7,
+   "occ": 59,
+   "maxinc": 49,
+   "nent": 59,
+   "n_mem": 7,
+   "members": [
+    "CAWSRDSFSGNTIYF",
+    "CAWSRDSGSGNTIYF",
+    "CAWSRDSLSGNTIYF",
+    "CAWSRDSNSGNTIYF",
+    "CAWSRDSSSGNTIYF",
+    "CAWSRDSTSGNTIYF",
+    "CAWSRDSYSGNTIYF"
+   ]
+  },
+  {
+   "j": 8,
+   "occ": 52,
+   "maxinc": 49,
+   "nent": 56,
+   "n_mem": 4,
+   "members": [
+    "CAWSRDSGAGNTIYF",
+    "CAWSRDSGLGNTIYF",
+    "CAWSRDSGQGNTIYF",
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 9,
+   "occ": 49,
+   "maxinc": 49,
+   "nent": 49,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 10,
+   "occ": 49,
+   "maxinc": 49,
+   "nent": 49,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 11,
+   "occ": 49,
+   "maxinc": 49,
+   "nent": 49,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  }
+ ],
+ "runtime_s": 353.0767422200006,
+ "peak_rss_mb": 3594.59765625
+}

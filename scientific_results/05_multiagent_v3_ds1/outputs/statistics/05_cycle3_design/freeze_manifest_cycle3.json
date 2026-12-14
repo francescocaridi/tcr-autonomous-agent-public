@@ -1,0 +1,48 @@
+{
+ "created": "2026-11-29 00:09:52",
+ "delegation": "D21 (Cycle 3 design)",
+ "real_labels_read": false,
+ "primary_execution_command": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/05_cycle3/c3_run.py --labels real --B 9999",
+ "checked_by_c3_run": [
+  "/workspace/work/statistics/05_cycle3/c3_run.py",
+  "/workspace/work/statistics/05_cycle3/c3_core.py",
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz"
+ ],
+ "seeds": {
+  "hash_constants": 20261300,
+  "feasibility": 20261310,
+  "pilot_sim": 20261320,
+  "pilot_perm": 20261330,
+  "main_sim": 20261360,
+  "main_perm": 20261340,
+  "N0": 20261350,
+  "p5adj_sim_perm": 20261370,
+  "rehearsal_labels": 20261390,
+  "P5_perm": 20261399
+ },
+ "files": {
+  "/workspace/work/statistics/05_cycle3/c3_core.py": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+  "/workspace/work/statistics/05_cycle3/c3_run.py": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+  "/workspace/work/statistics/05_cycle3/c3_simulate.py": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+  "/workspace/work/statistics/05_cycle3/c3_sim_analyze.py": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+  "/workspace/work/statistics/05_cycle3/c3_freeze_scores.py": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+  "/workspace/work/statistics/05_cycle3/c3_feasibility.py": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+  "/workspace/work/statistics/05_cycle3/c3_print_summary.py": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+  "/workspace/work/statistics/05_cycle3/c3_freeze_manifest.py": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+  "/workspace/work/statistics/05_cycle3/scratch_profile.py": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+  "/workspace/work/statistics/05_cycle3/sim_main.npz": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+  "/workspace/work/statistics/05_cycle3/sim_pilot.npz": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+  "/workspace/work/statistics/05_cycle3/feasibility_base_scores.npz": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/cycle3_results.json": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/label_vector.json": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/candidates_hypotheses_only.json": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz.sha256": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+  "/workspace/results/statistics/05_cycle3_design/design_preregistration_cycle3.md": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+  "/workspace/results/statistics/05_cycle3_design/power_simulation_cycle3.json": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+  "/workspace/results/statistics/05_cycle3_design/p5adj_simulation.json": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+  "/workspace/results/statistics/05_cycle3_design/pilot_selection.json": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+  "/workspace/results/statistics/05_cycle3_design/feasibility.json": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores_summary.json": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f"
+ }
+}

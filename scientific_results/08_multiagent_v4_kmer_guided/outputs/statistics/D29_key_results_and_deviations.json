@@ -1,0 +1,683 @@
+{
+ "delegation": "D29 (cycle 5), tcr-ma-statistics; H12 CTRL vs relatives among label-negatives",
+ "frozen_plan": "/workspace/results/statistics/D29_frozen_plan.md (mtime 2026-12-11T21:29:13Z; first outcome-using computation = timing unit ~21:31:13Z)",
+ "execution_log": [
+  {
+   "step": "timing unit R=1, PA=PB=1000",
+   "script": "work/statistics/d29_main.py timing 1 1000 1000",
+   "seconds": 18.5,
+   "end_utc": "2026-12-11T21:31:32+00:00",
+   "exit": 0
+  },
+  {
+   "step": "PRIMARY R=10, PA=PB=1000",
+   "script": "work/statistics/d29_main.py full 10 1000 1000",
+   "start_utc": "2026-12-11T21:31:42+00:00",
+   "end_utc": "2026-12-11T21:34:26+00:00",
+   "seconds": 164.5,
+   "exit": 0
+  },
+  {
+   "step": "robustness R1,R2,R3,R3b(post-hoc),SP,S5 (R=10, P=500 for R1)",
+   "script": "work/statistics/d29_robust.py 10 500 R1,R2,R3,R3b,SP,S5",
+   "exit": 0,
+   "section_end_utc": {
+    "R1_adults_age_ge20": "2026-12-11T21:35:45+00:00",
+    "R2_richer_base": "2026-12-11T21:36:04+00:00",
+    "R3_grouped_HLA_identical": "2026-12-11T21:36:27+00:00",
+    "R3b_grouped_HLA_q999_POSTHOC": "2026-12-11T21:36:48+00:00",
+    "SP_pooled_relatives": "2026-12-11T21:37:12+00:00",
+    "S5_technical_QC_block": "2026-12-11T21:37:13+00:00"
+   }
+  },
+  {
+   "step": "verification",
+   "script": "work/statistics/d29_verify.py",
+   "exit": 0,
+   "max_abs_diff_P1_P2_recomputed": 1.43982048506075e-16
+  },
+  {
+   "step": "OPTIONAL Kexp (R=10, P=500)",
+   "script": "work/statistics/d29_optional_cexp.py 10 500",
+   "start_utc": "2026-12-11T21:38:53+00:00",
+   "end_utc": "2026-12-11T21:39:22+00:00",
+   "exit": 0
+  },
+  {
+   "step": "POST-HOC directional check on saved D03 OOF (no fitting)",
+   "script": "work/statistics/d29_posthoc_direction.py",
+   "start_utc": "2026-12-11T21:40:25+00:00",
+   "exit": 0
+  }
+ ],
+ "rows": {
+  "n_rows": 564,
+  "n_FDR": 433,
+  "n_CTRL": 131,
+  "n_hla_all_empty": {
+   "CTRL": 4,
+   "FDR": 19
+  },
+  "n_Hrich_cols": 44,
+  "permcellsA_n_cells": 37,
+  "permcellsA_n_informative_cells": 27,
+  "permcellsB_n_cells": 29,
+  "permcellsB_n_informative_cells": 21,
+  "hla_stratum_counts_CTRL_FDR": {
+   "S1_DR3+DR4-": [
+    26,
+    121
+   ],
+   "S2_DR3-DR4+": [
+    22,
+    119
+   ],
+   "S3_DR3+DR4+": [
+    4,
+    24
+   ],
+   "S4_DR3-DR4-": [
+    64,
+    95
+   ],
+   "S5_DR3orDR4_unknown": [
+    15,
+    74
+   ]
+  },
+  "hla_identical_components_multi_member_in_rows": 6,
+  "hla_identical_rows_in_multi_components": 13,
+  "hla_identical_mixed_CTRL_FDR_components": 1
+ },
+ "primary": {
+  "P1_marginal_Kc_over_B0": {
+   "auc_base": 0.7637,
+   "auc_full": 0.779,
+   "dAUC": 0.0153,
+   "dAUC_boot95": [
+    -0.0,
+    0.0305
+   ],
+   "p_one_sided": 0.003,
+   "null_q95": 0.0016,
+   "null_P": 1000
+  },
+  "P2_Kc_beyond_B0+H": {
+   "auc_base": 0.8048,
+   "auc_full": 0.8029,
+   "dAUC": -0.0019,
+   "dAUC_boot95": [
+    -0.0059,
+    0.0022
+   ],
+   "p_one_sided": 0.5315,
+   "null_q95": 0.0016,
+   "null_P": 1000
+  },
+  "A_H": {
+   "point": 1.1226,
+   "boot95": [
+    0.553,
+    2.6957
+   ],
+   "n_finite_boot": 1000,
+   "boot_frac_marginal_le_0": 0.026
+  },
+  "decision_category": "G2 Detected and HLA-attenuated (corroborates genetic-background reading)",
+  "modifiers": {
+   "AGE_R1_ratio": 1.453561252507743,
+   "AGE_R1_ci": [
+    0.002079789782595598,
+    0.041045472240522136
+   ],
+   "AGE_flag": "not explained by FDR age bimodality",
+   "DEP_R3_ratio": 1.0251586843623786,
+   "DEP_flag": "not dependence-sensitive (weak proxy: 13 grouped rows)"
+  }
+ },
+ "secondary": {
+  "S1_Kc_beyond_B0+Hx": {
+   "auc_base": 0.779,
+   "auc_full": 0.7791,
+   "dAUC": 0.0001,
+   "dAUC_boot95": [
+    -0.002,
+    0.0022
+   ],
+   "p_one_sided": 0.1089,
+   "null_q95": 0.0029,
+   "null_P": 1000
+  },
+  "A_Hx": {
+   "point": 0.9936526255049051,
+   "boot95": [
+    0.7718463299489793,
+    1.3829537843546518
+   ],
+   "n_finite_boot": 1000,
+   "boot_frac_marginal_le_0": 0.026
+  },
+  "S2a_imprint_I_over_B0": {
+   "auc_base": 0.7637,
+   "auc_full": 0.7937,
+   "dAUC": 0.03,
+   "dAUC_boot95": [
+    0.007,
+    0.0532
+   ],
+   "p_one_sided": 0.001,
+   "null_q95": 0.003,
+   "null_P": 1000
+  },
+  "S2b_Kc_beyond_B0+I": {
+   "auc_base": 0.7937,
+   "auc_full": 0.7921,
+   "dAUC": -0.0017,
+   "dAUC_boot95": [
+    -0.0052,
+    0.0019
+   ],
+   "p_one_sided": 0.3786,
+   "null_q95": 0.0025,
+   "null_P": 1000
+  },
+  "imprint_share": {
+   "point": 1.9653779572994818,
+   "boot95": [
+    0.14072447104989283,
+    6.4834296198756505
+   ],
+   "n_finite_boot": 1000
+  },
+  "S3a_H_over_B0": {
+   "auc_base": 0.7637,
+   "auc_full": 0.8048,
+   "dAUC": 0.0411,
+   "dAUC_boot95": [
+    0.0085,
+    0.0714
+   ],
+   "p_one_sided": 0.001,
+   "null_q95": -0.0026,
+   "null_P": 1000
+  },
+  "S3b_Hx_over_B0": {
+   "auc_base": 0.7637,
+   "auc_full": 0.779,
+   "dAUC": 0.0153,
+   "dAUC_boot95": [
+    -0.0302,
+    0.0587
+   ],
+   "p_one_sided": 0.001,
+   "null_q95": -0.0291,
+   "null_P": 1000
+  },
+  "imprint_own_marker_OOF_auc": {
+   "DR3_any(DRB1*03)": [
+    0.9312956989247312,
+    0.9258781362007168,
+    0.9370430107526881
+   ],
+   "DR4_any(DRB1*04)": [
+    0.9582038644237294,
+    0.9537126325940212,
+    0.9649094610521805
+   ],
+   "DQ8(DQB1*03:02)": [
+    0.9122743376332785,
+    0.8996999644025563,
+    0.9229569609953723
+   ],
+   "DQ2(DQB1*02:01)": [
+    0.9136947923533288,
+    0.9032465392221489,
+    0.9200065919578114
+   ],
+   "DQB1*06:02(protective)": [
+    0.9587123929784284,
+    0.9525039460467786,
+    0.9624049361457885
+   ]
+  },
+  "single_auc": {
+   "M0_B0": 0.7637,
+   "M1_B0+Kc": 0.779,
+   "M2_B0+H": 0.8048,
+   "M3_B0+H+Kc": 0.8029,
+   "M4_B0+Hx": 0.779,
+   "M5_B0+Hx+Kc": 0.7791,
+   "M6_B0+I": 0.7937,
+   "M7_B0+I+Kc": 0.7921,
+   "Kc_only": 0.6455
+  }
+ },
+ "robustness": {
+  "R1_adults_ge20": {
+   "marg_Kc_over_B0": {
+    "auc_base": 0.7151,
+    "auc_full": 0.7373,
+    "dAUC": 0.0222,
+    "dAUC_boot95": [
+     0.0021,
+     0.041
+    ],
+    "p_one_sided": 0.002,
+    "null_q95": 0.0021,
+    "null_P": 500
+   },
+   "cond_Kc_beyond_B0+H": {
+    "auc_base": 0.7833,
+    "auc_full": 0.7808,
+    "dAUC": -0.0025,
+    "dAUC_boot95": [
+     -0.007,
+     0.0017
+    ],
+    "p_one_sided": 0.8663,
+    "null_q95": 0.0038,
+    "null_P": 500
+   },
+   "H_over_B0": {
+    "auc_base": 0.7151,
+    "auc_full": 0.7833,
+    "dAUC": 0.0683,
+    "dAUC_boot95": [
+     0.0214,
+     0.1138
+    ],
+    "p_one_sided": 0.002,
+    "null_q95": 0.0055,
+    "null_P": 500
+   }
+  },
+  "R2_richer_base": {
+   "marg_Kc_over_B0+": {
+    "auc_base": 0.7628,
+    "auc_full": 0.791,
+    "dAUC": 0.0282,
+    "dAUC_boot95": [
+     0.0112,
+     0.0475
+    ]
+   },
+   "cond_Kc_beyond_B0+H+": {
+    "auc_base": 0.8204,
+    "auc_full": 0.818,
+    "dAUC": -0.0024,
+    "dAUC_boot95": [
+     -0.0054,
+     0.0005
+    ]
+   }
+  },
+  "R3_grouped_HLA_identical": {
+   "marg_Kc_over_B0": {
+    "auc_base": 0.7635,
+    "auc_full": 0.7792,
+    "dAUC": 0.0157,
+    "dAUC_boot95": [
+     0.0004,
+     0.031
+    ]
+   },
+   "cond_Kc_beyond_B0+H": {
+    "auc_base": 0.8048,
+    "auc_full": 0.8037,
+    "dAUC": -0.0011,
+    "dAUC_boot95": [
+     -0.0056,
+     0.0031
+    ]
+   },
+   "H_over_B0": {
+    "auc_base": 0.7635,
+    "auc_full": 0.8048,
+    "dAUC": 0.0413,
+    "dAUC_boot95": [
+     0.0086,
+     0.0718
+    ]
+   }
+  },
+  "R3b_grouped_q999_POSTHOC": {
+   "marg_Kc_over_B0": {
+    "auc_base": 0.7642,
+    "auc_full": 0.7788,
+    "dAUC": 0.0146,
+    "dAUC_boot95": [
+     -0.0004,
+     0.0299
+    ]
+   },
+   "cond_Kc_beyond_B0+H": {
+    "auc_base": 0.8081,
+    "auc_full": 0.8072,
+    "dAUC": -0.001,
+    "dAUC_boot95": [
+     -0.005,
+     0.0031
+    ]
+   },
+   "H_over_B0": {
+    "auc_base": 0.7642,
+    "auc_full": 0.8081,
+    "dAUC": 0.0439,
+    "dAUC_boot95": [
+     0.0122,
+     0.0751
+    ]
+   }
+  },
+  "SP_pooled_CTRL_vs_FDR+SDR": {
+   "marg_Kc_over_B0": {
+    "auc_base": 0.7646,
+    "auc_full": 0.7761,
+    "dAUC": 0.0116,
+    "dAUC_boot95": [
+     -0.0032,
+     0.026
+    ]
+   },
+   "cond_Kc_beyond_B0+H": {
+    "auc_base": 0.7977,
+    "auc_full": 0.7983,
+    "dAUC": 0.0006,
+    "dAUC_boot95": [
+     -0.0063,
+     0.0066
+    ]
+   },
+   "H_over_B0": {
+    "auc_base": 0.7646,
+    "auc_full": 0.7977,
+    "dAUC": 0.0331,
+    "dAUC_boot95": [
+     0.0018,
+     0.0661
+    ]
+   }
+  },
+  "SP_subgroup_CTRL_vs_SDR": {
+   "n": 177,
+   "marg": {
+    "auc_base": 0.7270328576169931,
+    "auc_full": 0.732608695652174,
+    "dAUC": 0.005575838035180913,
+    "dAUC_boot95": [
+     -0.021213076667773053,
+     0.03127157318287418
+    ]
+   },
+   "cond_H": {
+    "auc_base": 0.6957351476933289,
+    "auc_full": 0.70461334218387,
+    "dAUC": 0.008878194490541058,
+    "dAUC_boot95": [
+     -0.002688765350149361,
+     0.020544307998672354
+    ]
+   },
+   "H_over_B0": {
+    "auc_base": 0.7270328576169931,
+    "auc_full": 0.6957351476933289,
+    "dAUC": -0.03129770992366421,
+    "dAUC_boot95": [
+     -0.09582144042482577,
+     0.031001493528045095
+    ]
+   }
+  },
+  "S5_QC_block_over_B0": {
+   "auc_base": 0.7637,
+   "auc_full": 0.7725,
+   "dAUC": 0.0088,
+   "dAUC_boot95": [
+    -0.0092,
+    0.0253
+   ]
+  }
+ },
+ "optional_Kexp": {
+  "marg_Kexp_over_B0e__permA": {
+   "auc_base": 0.7696,
+   "auc_full": 0.768,
+   "dAUC": -0.0016,
+   "dAUC_boot95": [
+    -0.006,
+    0.0031
+   ],
+   "p_one_sided": 0.9102,
+   "null_q95": 0.0019,
+   "null_P": 500
+  },
+  "cond_Kexp_beyond_B0e+H__permB": {
+   "auc_base": 0.8069,
+   "auc_full": 0.806,
+   "dAUC": -0.0009,
+   "dAUC_boot95": [
+    -0.0019,
+    0.0001
+   ],
+   "p_one_sided": 0.5549,
+   "null_q95": 0.0016,
+   "null_P": 500
+  },
+  "H_over_B0e__permA": {
+   "auc_base": 0.7696,
+   "auc_full": 0.8069,
+   "dAUC": 0.0373,
+   "dAUC_boot95": [
+    0.0057,
+    0.0676
+   ],
+   "p_one_sided": 0.002,
+   "null_q95": -0.0035,
+   "null_P": 500
+  },
+  "Kexp_over_B0(desc)": {
+   "auc_base": 0.7637,
+   "auc_full": 0.7632,
+   "dAUC": -0.0005,
+   "dAUC_boot95": [
+    -0.0052,
+    0.0048
+   ]
+  }
+ },
+ "optional_Kexp_attenuation": {
+  "point": 0.44588744588745777,
+  "boot95": [
+   -2.1393014604559695,
+   3.052270163563957
+  ],
+  "boot_frac_marginal_le_0": 0.737
+ },
+ "posthoc_direction": {
+  "CTRL_vs_FDR": {
+   "n": 564,
+   "n_pos": 433,
+   "mean_delta_CTRL": -0.03913406223906932,
+   "mean_delta_pos": -0.006198469479508371,
+   "raw": {
+    "auc": 0.5993336036528393,
+    "boot95": [
+     0.5421552985561412,
+     0.6522235248488267
+    ],
+    "perm_p_one_sided_gt": 0.0001999600079984003,
+    "perm_null_mean": 0.48769107064153866
+   },
+   "resid_B0": {
+    "auc": 0.5966891737037886,
+    "boot95": [
+     0.5393266399873067,
+     0.64995812985914
+    ],
+    "perm_p_one_sided_gt": 0.0001999600079984003,
+    "perm_null_mean": 0.4869106394231616
+   },
+   "resid_B0+H": {
+    "auc": 0.5040636073550412,
+    "boot95": [
+     0.44688706521164256,
+     0.5615248664562875
+    ],
+    "perm_p_one_sided_gt": 0.2489502099580084,
+    "perm_null_mean": 0.4861362903936675
+   },
+   "resid_B0+Hx": {
+    "auc": 0.47756641926555365,
+    "boot95": [
+     0.4188398004336865,
+     0.5330514077182095
+    ],
+    "perm_p_one_sided_gt": 0.5924815036992601,
+    "perm_null_mean": 0.4836874072245826
+   }
+  },
+  "CTRL_vs_SDR": {
+   "n": 177,
+   "n_pos": 46,
+   "mean_delta_CTRL": -0.03913406223906932,
+   "mean_delta_pos": -0.04768845334934564,
+   "raw": {
+    "auc": 0.46946564885496184,
+    "boot95": [
+     0.37105044805841353,
+     0.5662587122469297
+    ],
+    "perm_p_one_sided_gt": 0.627874425114977,
+    "perm_null_mean": 0.4832230999004314
+   },
+   "resid_B0": {
+    "auc": 0.4678061732492532,
+    "boot95": [
+     0.36590607368071687,
+     0.5642217059409227
+    ],
+    "perm_p_one_sided_gt": 0.7908418316336733,
+    "perm_null_mean": 0.504267739794225
+   },
+   "resid_B0+H": {
+    "auc": 0.39578493196150016,
+    "boot95": [
+     0.3023440092930634,
+     0.49271490209093916
+    ],
+    "perm_p_one_sided_gt": 0.9878024395120976,
+    "perm_null_mean": 0.4826502821108529
+   },
+   "resid_B0+Hx": {
+    "auc": 0.4201792233654165,
+    "boot95": [
+     0.32624875539329573,
+     0.5204198473282443
+    ],
+    "perm_p_one_sided_gt": 0.9278144371125775,
+    "perm_null_mean": 0.47483398606040483
+   }
+  }
+ },
+ "posthoc_cross_contrast": {
+  "note": "added after viewing D29 results; ratios of point estimates from saved artifacts; T1D = D14 H9 (T1D vs all negatives, R=5); not inferential",
+  "H12_Kc_over_B0__div__H_over_B0": 0.37180862475863524,
+  "T1D_Kc_over_B0__div__H_over_B0": 0.7991060171919772,
+  "H12_I_over_B0__div__H_over_B0": 0.7307444754344561,
+  "T1D_I_over_B0__div__H_over_B0": 0.7968137535816621,
+  "H12_values": {
+   "P1_Kc_over_B0__permA": 0.01527599033901591,
+   "S2a_I_over_B0__permA": 0.03002309468822171,
+   "S3a_H_over_B0__permA": 0.041085626641750264
+  },
+  "T1D_values": {
+   "Kc_over_B0": 0.0383551545824623,
+   "I_over_B0": 0.038245131477610286,
+   "H_over_B0": 0.04799757949169323
+  }
+ },
+ "T1D_reference": {
+  "D03_marginal_M2vsM0": 0.0392,
+  "D03_marginal_boot95": [
+   0.0267,
+   0.0527
+  ],
+  "D03_HLAcond_M4vsM3": 0.0047,
+  "D03_HLAcond_boot95": [
+   0.0004,
+   0.0092
+  ],
+  "D03_attenuation_H": 0.88,
+  "D03_A3_Hrich_cond": -0.0011,
+  "D14_imprint_share": 0.997,
+  "D14_imprint_share_boot95": [
+   0.777,
+   1.261
+  ],
+  "source": "results/statistics/D03_key_results_and_deviations.json; D14_H9_imprint_results.json (no new T1D-label fitting)"
+ },
+ "deviations": [
+  {
+   "id": "DEV-1",
+   "type": "post-hoc addition",
+   "what": "R3b grouped CV with D02 q999 HLA-similarity components (35 multi-member groups, 186 rows, largest 49)",
+   "why": "pre-specified R3 grouped only 13 rows (6 HLA-identical components) -> nearly uninformative dependence check",
+   "when": "after primary results"
+  },
+  {
+   "id": "DEV-2",
+   "type": "post-hoc addition",
+   "what": "directional check on saved cycle-1 T1D OOF scores (Kc component), no new T1D fitting",
+   "when": "after primary results"
+  },
+  {
+   "id": "DEV-3",
+   "type": "post-hoc descriptive",
+   "what": "cross-contrast ratios Kc/H and I/H (H12 vs D14 T1D) from saved point estimates; no CIs",
+   "when": "after primary results"
+  },
+  {
+   "id": "DEV-4",
+   "type": "specification detail",
+   "what": "fold seeds not fixed in plan: R1 202612310+r, R3 202612320+r, R3b 202612330+r, SP 202612340+r; chosen in code before those sections ran"
+  },
+  {
+   "id": "DEV-5",
+   "type": "specification detail",
+   "what": "optional Kexp used base B0e (D08 compartment-size adjustment; B0 version descriptive) and PA/PB nulls P=500; secondary, outside the frozen decision rule"
+  },
+  {
+   "id": "DEV-6",
+   "type": "implementation detail",
+   "what": "imprint inner folds = plain KFold (outcome-free) instead of D14's label-stratified inner folds, so I is outcome-free and valid for all null columns"
+  },
+  {
+   "id": "NOTE-1",
+   "what": "P2 p: 0.5315 (engine, strict >=) vs 0.5325 (recomputed) = one floating-point tie among 1000 nulls; immaterial"
+  },
+  {
+   "id": "NOTE-2",
+   "what": "sklearn warning: one CTRL age<10 row makes a 1-member stratification class (outcome x age band); folds still valid"
+  }
+ ],
+ "artifacts": {
+  "plan": "/workspace/results/statistics/D29_frozen_plan.md",
+  "primary": "/workspace/results/statistics/D29_primary_results.json",
+  "timing": "/workspace/results/statistics/D29_timing_unit.json",
+  "robustness": "/workspace/results/statistics/D29_robustness_results.json",
+  "verify": "/workspace/results/statistics/D29_verify.json",
+  "optional_Kexp": "/workspace/results/statistics/D29_optional_Kexp_results.json",
+  "posthoc_direction": "/workspace/results/statistics/D29_posthoc_direction_results.json",
+  "oof_and_nulls": "/workspace/work/statistics/d29_primary_oof.npz",
+  "code": [
+   "/workspace/work/statistics/d29_common.py",
+   "/workspace/work/statistics/d29_main.py",
+   "/workspace/work/statistics/d29_robust.py",
+   "/workspace/work/statistics/d29_verify.py",
+   "/workspace/work/statistics/d29_optional_cexp.py",
+   "/workspace/work/statistics/d29_posthoc_direction.py",
+   "/workspace/work/statistics/d29_inspect_d03oof.py",
+   "/workspace/work/statistics/d29_summary.py"
+  ]
+ }
+}

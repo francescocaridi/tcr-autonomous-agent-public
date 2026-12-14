@@ -1,0 +1,240 @@
+{
+ "purpose": "Cycle 3 pre-run provenance gate for the single real-label execution of c3_run.py (D22)",
+ "recorded_utc": "2026-11-28T23:13:44.937528+00:00",
+ "python_executable": "/home/francesco/tcr_science_v2_env/bin/python",
+ "manifest": {
+  "path": "/workspace/results/statistics/05_cycle3_design/freeze_manifest_cycle3.json",
+  "sha256": "412cee2d5d014ec60fd0ec389e498a6d11741be2f421a43f44b77d1bb6144a9d",
+  "mtime_utc": "2026-11-28T23:09:52.171027+00:00",
+  "created": "2026-11-29 00:09:52",
+  "real_labels_read": false,
+  "primary_execution_command": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/05_cycle3/c3_run.py --labels real --B 9999"
+ },
+ "files": {
+  "/workspace/work/statistics/05_cycle3/c3_core.py": {
+   "expected_sha256": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "exists": true,
+   "observed_sha256": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "size_bytes": 26079,
+   "mtime_utc": "2026-11-28T23:07:58.465896+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_run.py": {
+   "expected_sha256": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "exists": true,
+   "observed_sha256": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "size_bytes": 10028,
+   "mtime_utc": "2026-11-28T23:07:02.363149+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_simulate.py": {
+   "expected_sha256": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "exists": true,
+   "observed_sha256": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "size_bytes": 5986,
+   "mtime_utc": "2026-11-28T22:13:13.994502+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_sim_analyze.py": {
+   "expected_sha256": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "exists": true,
+   "observed_sha256": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "size_bytes": 6115,
+   "mtime_utc": "2026-11-28T22:13:39.191415+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_scores.py": {
+   "expected_sha256": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "exists": true,
+   "observed_sha256": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "size_bytes": 15078,
+   "mtime_utc": "2026-11-28T23:02:44.873644+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_feasibility.py": {
+   "expected_sha256": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "exists": true,
+   "observed_sha256": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "size_bytes": 5740,
+   "mtime_utc": "2026-11-28T22:06:30.308680+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_print_summary.py": {
+   "expected_sha256": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "exists": true,
+   "observed_sha256": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "size_bytes": 1756,
+   "mtime_utc": "2026-11-28T23:05:49.691818+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_manifest.py": {
+   "expected_sha256": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "exists": true,
+   "observed_sha256": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "size_bytes": 2431,
+   "mtime_utc": "2026-11-28T23:09:50.810531+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/scratch_profile.py": {
+   "expected_sha256": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "exists": true,
+   "observed_sha256": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "size_bytes": 1081,
+   "mtime_utc": "2026-11-28T22:10:14.761960+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/sim_main.npz": {
+   "expected_sha256": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "exists": true,
+   "observed_sha256": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "size_bytes": 16621382,
+   "mtime_utc": "2026-11-28T22:59:35.717515+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/sim_pilot.npz": {
+   "expected_sha256": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "exists": true,
+   "observed_sha256": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "size_bytes": 799514,
+   "mtime_utc": "2026-11-28T22:18:20.618176+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/feasibility_base_scores.npz": {
+   "expected_sha256": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "exists": true,
+   "observed_sha256": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "size_bytes": 23480,
+   "mtime_utc": "2026-11-28T22:14:39.766628+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/cycle3_results.json": {
+   "expected_sha256": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "exists": true,
+   "observed_sha256": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "size_bytes": 7482,
+   "mtime_utc": "2026-11-28T23:07:04.820352+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/label_vector.json": {
+   "expected_sha256": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "exists": true,
+   "observed_sha256": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "size_bytes": 3940,
+   "mtime_utc": "2026-11-28T23:07:04.818546+00:00",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/candidates_hypotheses_only.json": {
+   "expected_sha256": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "exists": true,
+   "observed_sha256": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "size_bytes": 13854,
+   "mtime_utc": "2026-11-28T23:07:04.816832+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": {
+   "expected_sha256": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "exists": true,
+   "observed_sha256": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "size_bytes": 422826,
+   "mtime_utc": "2026-11-28T23:04:04.911571+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz.sha256": {
+   "expected_sha256": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "exists": true,
+   "observed_sha256": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "size_bytes": 88,
+   "mtime_utc": "2026-11-28T23:04:04.920172+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/design_preregistration_cycle3.md": {
+   "expected_sha256": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "exists": true,
+   "observed_sha256": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "size_bytes": 25776,
+   "mtime_utc": "2026-11-28T23:09:35.856963+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/power_simulation_cycle3.json": {
+   "expected_sha256": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "exists": true,
+   "observed_sha256": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "size_bytes": 113162,
+   "mtime_utc": "2026-11-28T23:00:25.751417+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/p5adj_simulation.json": {
+   "expected_sha256": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "exists": true,
+   "observed_sha256": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "size_bytes": 13711,
+   "mtime_utc": "2026-11-28T23:05:33.431494+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/pilot_selection.json": {
+   "expected_sha256": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "exists": true,
+   "observed_sha256": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "size_bytes": 18498,
+   "mtime_utc": "2026-11-28T22:18:33.067427+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/feasibility.json": {
+   "expected_sha256": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "exists": true,
+   "observed_sha256": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "size_bytes": 8271,
+   "mtime_utc": "2026-11-28T22:15:30.823928+00:00",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores_summary.json": {
+   "expected_sha256": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "exists": true,
+   "observed_sha256": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "size_bytes": 3547,
+   "mtime_utc": "2026-11-28T23:05:33.435068+00:00",
+   "match": true
+  }
+ },
+ "checks": {
+  "n_manifest_files": 23,
+  "n_manifest_files_matching": 23,
+  "all_manifest_files_match": true,
+  "checked_by_c3_run_all_in_manifest_and_match": true,
+  "amendment_exists_and_hashed": true,
+  "real_output_dir": "/workspace/results/statistics/06_cycle3_primary",
+  "real_output_dir_absent": true,
+  "npz_matches_sidecar": true,
+  "amendment_cited_prefixes_match": {
+   "/workspace/work/statistics/05_cycle3/c3_core.py": true,
+   "/workspace/work/statistics/05_cycle3/c3_run.py": true,
+   "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": true,
+   "/workspace/results/statistics/05_cycle3_design/design_preregistration_cycle3.md": true
+  },
+  "amendment_cited_prefixes_all_match": true
+ },
+ "amendment_C3A": {
+  "path": "/workspace/results/coordination/amendment_C3A_pre_observation_clarifications.md",
+  "exists": true,
+  "sha256": "857f43932f0355a1249bbbfa82cad83eb8e8e5f495fb6935b2bbc7602e67160c",
+  "mtime_utc": "2026-11-28T23:12:14.061515+00:00"
+ },
+ "informational": {
+  "metadata_csv_gz_sha256": "790b779af19321b8699be5b44065584055783f5affec17acba7399ecd4b3971b",
+  "n_repertoire_files": 100,
+  "repertoire_files_aggregate_sha256_of_name_and_hash": "7ee89041abb57afc5de659e9e5f9b5795582d51b0c09c9edaa892361b2b35c3f"
+ },
+ "gate_conditions": {
+  "all_manifest_files_match": true,
+  "checked_by_c3_run_all_in_manifest_and_match": true,
+  "amendment_exists_and_hashed": true,
+  "real_output_dir_absent": true,
+  "npz_matches_sidecar": true,
+  "amendment_cited_prefixes_all_match": true
+ },
+ "GATE": "PASSED",
+ "this_script": {
+  "path": "/workspace/work/statistics/06_cycle3_exec/06a_prerun_provenance.py",
+  "sha256": "0b9b1d0df960eeee71c5bd9b4f745ba266d5d32b009dfa9148d73046ceddb12c"
+ }
+}

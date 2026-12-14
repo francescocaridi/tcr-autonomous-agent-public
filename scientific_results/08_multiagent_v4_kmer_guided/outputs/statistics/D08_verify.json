@@ -1,0 +1,85 @@
+{
+ "H6::E2_B0e+Hx": {
+  "sklearn_mean": 0.8359065903839806,
+  "engine_mean": 0.8359065903839806,
+  "max_absdiff": 2.220446049250313e-16
+ },
+ "H6::E3_B0e+Hx+Kexp": {
+  "sklearn_mean": 0.8350038508086698,
+  "engine_mean": 0.8350038508086698,
+  "max_absdiff": 2.220446049250313e-16
+ },
+ "H6::E0_B0e": {
+  "sklearn_mean": 0.7733083947629001,
+  "engine_mean": 0.7733083947629001,
+  "max_absdiff": 2.220446049250313e-16
+ },
+ "H6::E1_B0e+Kexp": {
+  "sklearn_mean": 0.7875305314115965,
+  "engine_mean": 0.7875305314115965,
+  "max_absdiff": 2.220446049250313e-16
+ },
+ "H6::E16_Kexp_only": {
+  "sklearn_mean": 0.7074117064583563,
+  "engine_mean": 0.7074117064583563,
+  "max_absdiff": 1.1102230246251565e-16
+ },
+ "A2::B0": {
+  "sklearn_mean": 0.7734965342721971,
+  "engine_mean": 0.7734965342721972,
+  "max_absdiff": 1.1102230246251565e-16
+ },
+ "A2::B0+S": {
+  "sklearn_mean": 0.8084987347342942,
+  "engine_mean": 0.8084987347342942,
+  "max_absdiff": 1.1102230246251565e-16
+ },
+ "A2::B0+Hrich": {
+  "sklearn_mean": 0.8405594674881725,
+  "engine_mean": 0.8405594674881725,
+  "max_absdiff": 1.1102230246251565e-16
+ },
+ "A2::B0+Hrich+S": {
+  "sklearn_mean": 0.8393002530531412,
+  "engine_mean": 0.8393002530531412,
+  "max_absdiff": 1.1102230246251565e-16
+ },
+ "primary_null_pbootHx": {
+  "P": 1000,
+  "min": -0.002026867148511413,
+  "q05": -0.0011869995549850742,
+  "q50": -0.0003248737943247204,
+  "q95": 0.0006334429989933887,
+  "max": 0.0037499930380346935,
+  "frac_exactly_0": 0.038
+ },
+ "primary_real_dAUC_recomputed": -0.0009027395753108403,
+ "primary_p_recomputed": 0.8811188811188811,
+ "A4_allele_model": {
+  "u0_median_usage_unflagged": 0.1655541179402631,
+  "median_variant_fraction_het": 0.20591418803327227,
+  "implied_relative_use_r": 0.259309743267268,
+  "pred_usage_het": 0.10424195688009585,
+  "obs_median_usage_het": 0.1093508220965139,
+  "pred_usage_hom": 0.04292979581992863,
+  "obs_usage_hom": [
+   0.0462,
+   0.0541,
+   0.0456,
+   0.0429,
+   0.0486,
+   0.0429
+  ],
+  "obs_variant_fraction_hom": [
+   0.9992,
+   0.9988,
+   0.9988,
+   0.9993,
+   0.9989,
+   0.9989
+  ],
+  "n_het_like": 122,
+  "n_hom_like": 6,
+  "spearman_f27_vs_usage_among_het": -0.48226329302989546
+ }
+}

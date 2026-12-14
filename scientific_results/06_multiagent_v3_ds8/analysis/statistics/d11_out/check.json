@@ -1,0 +1,94 @@
+{
+ "setup_s": 10.6,
+ "index_rows": 2115252,
+ "pseudo_family": {
+  "n_hla_identical_links": 14,
+  "n_rare_sharing_links": 4,
+  "n_groups": 891,
+  "n_multi_member_groups": 15
+ },
+ "n_keep_s4": 891,
+ "depth_cut": [
+  89870.39734406552,
+  115663.99853876176
+ ],
+ "unit_time_one_cv_both_arms_single_process_s": 13.26,
+ "eq_scores_maxabs": 0.0,
+ "eq_keys_same": true,
+ "eq_nsel": true,
+ "eq_folds": true,
+ "synthetic_C1_sauc108": 0.5562714776632303,
+ "reproduce_d05_null_b0": {
+  "C|0.0001|oe": {
+   "mine": {
+    "auc": 0.4661046319727143,
+    "sauc_all": 0.4511742892459827
+   },
+   "d05": {
+    "auc": 0.4661046319727143,
+    "sauc_all": 0.4511742892459827
+   },
+   "absdiff": 0.0
+  },
+  "M|0.0001|oe": {
+   "mine": {
+    "auc": 0.47292881505116074,
+    "sauc_all": 0.44066749072929545
+   },
+   "d05": {
+    "auc": 0.47292881505116074,
+    "sauc_all": 0.44066749072929545
+   },
+   "absdiff": 0.0
+  },
+  "M|0.001|oe": {
+   "mine": {
+    "auc": 0.533623060842777,
+    "sauc_all": 0.4820766378244747
+   },
+   "d05": {
+    "auc": 0.533623060842777,
+    "sauc_all": 0.4820766378244747
+   },
+   "absdiff": 0.0
+  },
+  "C|0.001|oe": {
+   "mine": {
+    "auc": 0.4996149191330179,
+    "sauc_all": 0.522867737948084
+   },
+   "d05": {
+    "auc": 0.4996149191330179,
+    "sauc_all": 0.522867737948084
+   },
+   "absdiff": 0.0
+  },
+  "M|0.0001|raw": {
+   "mine": {
+    "auc": 0.5211574430630432,
+    "sauc_all": 0.4419035846724351
+   },
+   "d05": {
+    "auc": 0.5211574430630432,
+    "sauc_all": 0.4419035846724351
+   },
+   "absdiff": 0.0
+  }
+ },
+ "reproduce_d05_null_b0_nsel_equal": true,
+ "reproduce_d05_null_b0_n_flipped": [
+  266,
+  266
+ ],
+ "undet_invariance_maxabs": 0.0,
+ "undet_invariance_folds_equal": true,
+ "undet_invariance_nsel_equal": true,
+ "n_det_A0201": 851,
+ "testfold_invariance": true,
+ "perm216_counts_preserved": true,
+ "perm216_undet_untouched": true,
+ "perm216_n_flipped": 310,
+ "planted_margins_exact": true,
+ "carriage_tokens_ok": true,
+ "total_s": 97.5
+}

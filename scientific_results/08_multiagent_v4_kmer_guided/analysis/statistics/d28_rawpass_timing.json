@@ -1,0 +1,16 @@
+{
+ "mode": "timing",
+ "n_files": 20,
+ "seconds": 4.62,
+ "per_file_mean_s": 0.23055510520935057,
+ "per_file_max_s": 0.4418504238128662,
+ "n_mismatch_kmer": 0,
+ "n_mismatch_vcanon": 0,
+ "max_count": 412,
+ "n_sub_stratum_total": 22,
+ "n_v_empty_total": 1,
+ "rows": 2056558,
+ "rows_other_frac": 0.2522929088311635,
+ "projected_full_seconds": 209.3440355300903,
+ "end": "2026-12-11T22:30:20"
+}

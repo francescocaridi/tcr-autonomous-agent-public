@@ -1,0 +1,41 @@
+{
+ "rarefied_S4": {
+  "T1D_gene_only": 11,
+  "T1D_family_only": 8,
+  "NEG_gene_only": 2,
+  "NEG_family_only": 7,
+  "mixed_other": {},
+  "fisher_OR": 4.8125,
+  "fisher_p": 0.11449275362318839,
+  "carriage_gene_only": "T1D 11/298 vs NEG 2/610",
+  "carriage_family_only": "T1D 8/298 vs NEG 7/610"
+ },
+ "unrarefied": {
+  "T1D_gene_only": 13,
+  "T1D_family_only": 10,
+  "NEG_gene_only": 10,
+  "NEG_family_only": 27,
+  "mixed_other": {
+   "mixed/other|0": 1,
+   "mixed/other|1": 1
+  },
+  "fisher_OR": 3.51,
+  "fisher_p": 0.03036162458286681,
+  "carriage_gene_only": "T1D 13/298 vs NEG 10/610",
+  "carriage_family_only": "T1D 10/298 vs NEG 27/610"
+ },
+ "retention_T1D": {
+  "unrarefied": 24,
+  "retained": 19,
+  "median_pi_unrarefied_carriers": 0.4264906810081489,
+  "median_pi_label": 0.3894771175192315,
+  "median_total_templates_label": 143528.5
+ },
+ "retention_NEG": {
+  "unrarefied": 38,
+  "retained": 9,
+  "median_pi_unrarefied_carriers": 0.4072209039628717,
+  "median_pi_label": 0.41400481619413776,
+  "median_total_templates_label": 135025.0
+ }
+}

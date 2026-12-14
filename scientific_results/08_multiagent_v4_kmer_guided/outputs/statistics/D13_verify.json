@@ -1,0 +1,30 @@
+{
+ "HVVW": {
+  "z_loop": 4.502434523112085,
+  "z_scan": 4.502434523112085,
+  "abs_diff": 0.0,
+  "pFWER_recomputed": 0.36226377362263773,
+  "pFWER_stored": 0.36226377362263773,
+  "carriers_T1D": 25,
+  "carriers_neg": 8
+ },
+ "PMPH": {
+  "z_loop": 3.9884707086275832,
+  "z_scan": 3.9884707086275846,
+  "abs_diff": 1.3322676295501878e-15,
+  "pFWER_recomputed": 0.9898010198980102,
+  "pFWER_stored": 0.9898010198980102,
+  "carriers_T1D": 25,
+  "carriers_neg": 9
+ },
+ "HRLP": {
+  "z_loop": -4.095977979599206,
+  "z_scan": -4.095977979599203,
+  "abs_diff": 2.6645352591003757e-15,
+  "pFWER_recomputed": 0.942905709429057,
+  "pFWER_stored": 0.942905709429057,
+  "carriers_T1D": 117,
+  "carriers_neg": 291
+ },
+ "all_checks_passed": true
+}

@@ -1,0 +1,13 @@
+{
+ "start": "2026-12-10T21:23:49",
+ "end": "2026-12-10T21:30:35",
+ "wall_seconds": 406.4872570037842,
+ "workers": 2,
+ "n_files": 908,
+ "per_file_seconds_mean": 0.8545979573863194,
+ "per_file_seconds_max": 1.5892589092254639,
+ "total_rows": 93636523,
+ "other_nonstd_chars": {},
+ "status": "completed",
+ "seed": "none (deterministic, no randomness)"
+}

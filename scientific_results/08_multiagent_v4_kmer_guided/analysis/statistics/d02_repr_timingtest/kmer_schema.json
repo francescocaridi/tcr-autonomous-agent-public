@@ -1,0 +1,39 @@
+{
+ "description": "Label-free derived representations of DS8 (D02). Row order = metadata.csv row order (index_repertoires.tsv). No labels stored.",
+ "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+ "kmer_code": "base-20 integer over alphabet index, first residue most significant",
+ "canonical_junction": "non-empty, only 20 standard residues, starts with C, ends with F or W",
+ "pos11_classes": [
+  "N0",
+  "N1",
+  "N2",
+  "N3",
+  "N4",
+  "C0",
+  "C1",
+  "C2",
+  "C3",
+  "C4",
+  "CENT"
+ ],
+ "pos11_definition": "p=0-based start, q=L-p-k, m=min(p,q), side=N if p<=q else C; classes N0..N4,C0..C4 for m<5; CENT for m>=5. Trim-t central = sum classes with m>=t.",
+ "k4_pos2_classes": [
+  "flank(m<4)",
+  "central(m>=4)"
+ ],
+ "files": {
+  "k3_pos11_unique.npy": "(N,11,8000) uint32, canonical junctions, each unique junction once",
+  "k3_pos11_templates.npy": "(N,11,8000) uint64, canonical junctions, occurrence weighted by templates (NOT biological abundance)",
+  "k4_pos2_unique.npy": "(N,2,160000) uint32, canonical junctions",
+  "k3_alljunctions_unique.npy": "(N,8000) uint32, ALL junctions (incl. non-canonical), 3-mers composed of standard residues only, no positional split",
+  "k2_pos11_unique.npy": "(N,11,400) uint32 canonical",
+  "k1_pos11_unique.npy": "(N,11,20) uint32 canonical",
+  "junction_length_hist_all.npy": "(N,61) counts by junction length 0..59, 60=>=60, all rows",
+  "junction_length_hist_canonical.npy": "(N,61) canonical rows",
+  "v_usage.npz/j_usage.npz/d_usage.npz": "vocab (raw call strings) + matrices unique / canonical_unique / templates",
+  "vj_usage.npz": "vocab 'V|J' + unique / canonical_unique",
+  "junction_hash_sketch_1in32.npz": "deterministic 64-bit hash (poly+splitmix64) of junction_aa; hashes with top 5 bits zero (1/32); concatenated with offsets",
+  "qc_per_repertoire.tsv": "per-repertoire QC metrics"
+ },
+ "n_repertoires": 8
+}

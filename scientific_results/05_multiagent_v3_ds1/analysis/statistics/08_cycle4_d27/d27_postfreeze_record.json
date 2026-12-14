@@ -1,0 +1,63 @@
+{
+ "real_labels_read": false,
+ "manifest": "/workspace/results/statistics/08_cycle4_design/freeze_manifest_cycle4.json",
+ "manifest_sha256": "b9dbba152e8e3e345ba8cc43a14b7fe407cc1c4d10cd2020f870ab39a7a6276e",
+ "manifest_entries": 27,
+ "manifest_mismatches": {},
+ "inherited_files_checked": 9,
+ "inherited_files_changed": {},
+ "real_output_dir_exists": false,
+ "post_manifest_artifacts": {
+  "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/candidates_hypotheses_only.json": "4e1ff51cad6d7536f8c63d08979aac2bed18c771b4cb7e0ab5198f2c61df6f04",
+  "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/candidates_hypotheses_only.json.sha256": "d2147cc6033b7f0e0f026546a6b9afda419d2a2a308b1e9ba3ecbf67375e390f",
+  "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/cycle4_results.json": "8fcfa78e2e3878b3f03ead2598b603348ee0fc8b18bb2448432b30727d05202a",
+  "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/label_vector.json": "60ac5fe22226a4421ba2d1569d65f5778cf4403625afe909f2832ce4142eab67",
+  "/workspace/work/statistics/08_cycle4_d27/d27_f_hashgate_test.py": "6d9b1ebc7af10e8121550b92ea79286d4b3a1d02fbde0eb4b9742e55d6fa7107",
+  "/workspace/work/statistics/08_cycle4_d27/d27_hashgate_test.json": "ca75c0e339a229575d7d0d5145cc4d401875cfc6d80a2eba9dfe65841eeab1a4",
+  "/workspace/work/statistics/08_cycle4_d27/d27_g_postfreeze_verify.py": "902e14cf94d8a9ce1477c73c105229c831d362a033ea9d26923b1d5bd1e849fb",
+  "/workspace/work/statistics/08_cycle4_d27/scratch_manifest_debug.json": "59cdcf7285eee175acc13edfe0fafb2fc8241f16a28e32ac91d551993bbbb91b",
+  "/workspace/work/statistics/08_cycle4_d27/scratch_manifest_debug2.json": "85d6aa53d87a28a571deb1130a47050999951966b53f541e5738168cf8526ff9",
+  "/workspace/work/statistics/08_cycle4_d27/scratch_manifest_debug3.json": "f177371831cd8607f05b05f6367be503265146106bf0f09dc03255dd5e9a7b34"
+ },
+ "rehearsal_summary": {
+  "labels": "random",
+  "seed": 20261480,
+  "B": 19999,
+  "permseed": 20261490,
+  "hash_gate_passed": true,
+  "manifest_used": "/workspace/results/statistics/08_cycle4_design/freeze_manifest_cycle4.json",
+  "P6": 0.53065,
+  "P6_mc_ci95": [
+   0.5236808179241284,
+   0.5375633382242777
+  ],
+  "runtime_s": 191.37585045000014,
+  "reading_category": "null (No H7 association was detected)",
+  "top_level_keys": [
+   "B",
+   "F",
+   "P6",
+   "P6_mc_borderline_0.05",
+   "P6_mc_borderline_holm_threshold",
+   "P6_mc_ci95",
+   "candidates_file",
+   "component",
+   "cumulative_holm_m6",
+   "diagnostics",
+   "diagnostics_interpretable",
+   "frozen_parameters",
+   "labels",
+   "leading_components",
+   "permseed",
+   "random_label_seed",
+   "reading_category",
+   "runtime_s",
+   "statement",
+   "test",
+   "verification",
+   "within_cycle"
+  ],
+  "candidates_file": "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/candidates_hypotheses_only.json",
+  "verification_sha256_equal_manifest": true
+ }
+}
