@@ -1,0 +1,35 @@
+{
+ "seed0_fold0": {
+  "n_cand": 164911,
+  "m_star": 4516,
+  "family": 4516,
+  "n_selected": 0,
+  "selected": [],
+  "max_abs_diff_scores_vs_pipeline": 0.0,
+  "n_nonzero_manual": 0
+ },
+ "seed2_fold2": {
+  "n_cand": 167528,
+  "m_star": 4480,
+  "family": 4480,
+  "n_selected": 2,
+  "selected": [
+   [
+    "CASIGGSSYNSPLHF",
+    17,
+    17,
+    8.643942877181066e-06,
+    1
+   ],
+   [
+    "CASSFLGLAGVEANTGELFF",
+    16,
+    16,
+    1.8522734736816567e-05,
+    1
+   ]
+  ],
+  "max_abs_diff_scores_vs_pipeline": 0.0,
+  "n_nonzero_manual": 4
+ }
+}

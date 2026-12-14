@@ -1,0 +1,43 @@
+{
+ "freeze_utc": "2026-11-28T12:09:43Z",
+ "statement": "no real-label computation performed before freeze",
+ "real_label_command": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/03_cycle2/c2_run.py --labels real --B 9999",
+ "scripts_executed_by_real_run": [
+  "c2_run.py",
+  "c2_core.py"
+ ],
+ "sha256": {
+  "design_document": {
+   "path": "/workspace/results/statistics/03_cycle2_design/design_preregistration_cycle2.md",
+   "sha256": "7d8a7b1d7168c7317d3ce2615b58eaf16ae0b3af6994f16a39b10c6b974a2a00"
+  },
+  "real_run_script_c2_run": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_run.py",
+   "sha256": "5b27e15292bd0b9979005e0a19904f97a66aa8dce77e6469faaf5098a7ec1409"
+  },
+  "real_run_module_c2_core": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_core.py",
+   "sha256": "53fcf49771ece5343dc19ffd9abc6f7a172f13a7d18dda33ff2cac64c3049e29"
+  },
+  "simulation_script_c2_simulate": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_simulate.py",
+   "sha256": "69963146551817769d37ddcf63cae2cf3380b0f201d70dfae79245b5fb1074d4"
+  },
+  "freeze_script": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_freeze.py",
+   "sha256": "acf2a9a9c5c50a5c3749e1b6cdcb4ff55a40b3a5e7f64025c41cc0c3692f8c55"
+  },
+  "simulation_output": {
+   "path": "/workspace/results/statistics/03_cycle2_design/power_simulation_cycle2.json",
+   "sha256": "dcfe854f0e616fc029fda303ef5bae8f8ab30cf241d4393d686348cb94389b31"
+  },
+  "pilot_smoke_output": {
+   "path": "/workspace/results/statistics/03_cycle2_design/pilot_smoke.json",
+   "sha256": "bb6d2d7116f46667ddd6a532fd18060a4cb3a3fde0d8653d2fb3a00890c4c645"
+  },
+  "dress_rehearsal_random_output": {
+   "path": "/workspace/work/statistics/03_cycle2/dress_rehearsal_random/cycle2_results.json",
+   "sha256": "a862b03d4ff7bccdb1bdc1062b46ff66181333b6863030250645914971712006"
+  }
+ }
+}

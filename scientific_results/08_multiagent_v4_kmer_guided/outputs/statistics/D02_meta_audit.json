@@ -1,0 +1,332 @@
+{
+ "start": "2026-12-10T21:32:57",
+ "seed": 20261210,
+ "n": 908,
+ "label_by_group": {
+  "False|CTRL": 131,
+  "False|FDR": 433,
+  "False|SDR": 46,
+  "True|T1D": 298
+ },
+ "sex_label_fisher": {
+  "table_rows_T1D_NEG_cols_F_M": [
+   [
+    151,
+    147
+   ],
+   [
+    376,
+    233
+   ]
+  ],
+  "odds_ratio": 0.6365429150383558,
+  "p": 0.00162736467005717
+ },
+ "sex_fisher_T1D_vs_CTRL": {
+  "table": [
+   [
+    151,
+    147
+   ],
+   [
+    84,
+    47
+   ]
+  ],
+  "p": 0.011439939999920289
+ },
+ "sex_fisher_T1D_vs_FDR": {
+  "table": [
+   [
+    151,
+    147
+   ],
+   [
+    258,
+    174
+   ]
+  ],
+  "p": 0.018625676914559405
+ },
+ "sex_fisher_T1D_vs_SDR": {
+  "table": [
+   [
+    151,
+    147
+   ],
+   [
+    34,
+    12
+   ]
+  ],
+  "p": 0.003925302588085662
+ },
+ "age_missing": 0,
+ "age_separation": [
+  {
+   "comparison": "T1D_vs_ALL_NEG",
+   "n_pos": 298,
+   "n_neg": 610,
+   "auc_younger_is_positive": 0.7143277588293542,
+   "auc_boot95_lo": 0.6792478545494556,
+   "auc_boot95_hi": 0.7500191852789085,
+   "mannwhitney_p": 8.715048349250195e-26,
+   "frac_neg_within_T1D_minmax": 0.9836065573770492,
+   "frac_neg_within_T1D_p5_p95": 0.7245901639344262,
+   "frac_T1D_within_neg_minmax": 1.0,
+   "hist_overlap_coef_1yr": 0.5059522499724942,
+   "cv_auc_age_linear(mean,min,max over 20x5fold)": [
+    0.7129640224447134,
+    0.7105072065133676,
+    0.7141902299482891
+   ],
+   "cv_auc_age_spline": [
+    0.7673335900539113,
+    0.7609803058642315,
+    0.7717405655187589
+   ],
+   "cv_auc_age_spline_plus_sex": [
+    0.7653674771702057,
+    0.7585900539113215,
+    0.771374738695126
+   ]
+  },
+  {
+   "comparison": "T1D_vs_CTRL",
+   "n_pos": 298,
+   "n_neg": 131,
+   "auc_younger_is_positive": 0.8311004662124085,
+   "auc_boot95_lo": 0.7913052666632512,
+   "auc_boot95_hi": 0.8696212664583226,
+   "mannwhitney_p": 8.463124405267854e-28,
+   "frac_neg_within_T1D_minmax": 1.0,
+   "frac_neg_within_T1D_p5_p95": 0.8625954198473282,
+   "frac_T1D_within_neg_minmax": 0.9563758389261745,
+   "hist_overlap_coef_1yr": 0.34151339720272555,
+   "cv_auc_age_linear(mean,min,max over 20x5fold)": [
+    0.8290812797786773,
+    0.8271171678876992,
+    0.8308827296480352
+   ],
+   "cv_auc_age_spline": [
+    0.8441204723602643,
+    0.8397202725549465,
+    0.8482504226650955
+   ],
+   "cv_auc_age_spline_plus_sex": [
+    0.8419495107331318,
+    0.8392335672934064,
+    0.8469952354116502
+   ]
+  },
+  {
+   "comparison": "T1D_vs_FDR",
+   "n_pos": 298,
+   "n_neg": 433,
+   "auc_younger_is_positive": 0.6784684656757133,
+   "auc_boot95_lo": 0.6377515809786567,
+   "auc_boot95_hi": 0.718523799928701,
+   "mannwhitney_p": 2.248341383224855e-16,
+   "frac_neg_within_T1D_minmax": 0.9907621247113164,
+   "frac_neg_within_T1D_p5_p95": 0.6997690531177829,
+   "frac_T1D_within_neg_minmax": 1.0,
+   "hist_overlap_coef_1yr": 0.5186462482756482,
+   "cv_auc_age_linear(mean,min,max over 20x5fold)": [
+    0.6766780460963777,
+    0.6732799107212052,
+    0.6780770959592047
+   ],
+   "cv_auc_age_spline": [
+    0.7676759613745214,
+    0.761764341181394,
+    0.7749507881643598
+   ],
+   "cv_auc_age_spline_plus_sex": [
+    0.7666357316676223,
+    0.7602066122107353,
+    0.7729396903141806
+   ]
+  },
+  {
+   "comparison": "T1D_vs_SDR",
+   "n_pos": 298,
+   "n_neg": 46,
+   "auc_younger_is_positive": 0.7193244820542749,
+   "auc_boot95_lo": 0.6186898161657427,
+   "auc_boot95_hi": 0.8124525824336154,
+   "mannwhitney_p": 1.6818097550676837e-06,
+   "frac_neg_within_T1D_minmax": 0.8695652173913043,
+   "frac_neg_within_T1D_p5_p95": 0.5652173913043478,
+   "frac_T1D_within_neg_minmax": 0.9664429530201343,
+   "hist_overlap_coef_1yr": 0.4018091625328275,
+   "cv_auc_age_linear(mean,min,max over 20x5fold)": [
+    0.7104975196965275,
+    0.7032025094835133,
+    0.7181937554712576
+   ],
+   "cv_auc_age_spline": [
+    0.6989604610446454,
+    0.6723081412313977,
+    0.7281149693609571
+   ],
+   "cv_auc_age_spline_plus_sex": [
+    0.7256456084038517,
+    0.697986577181208,
+    0.7500729501021302
+   ]
+  }
+ ],
+ "age_window_T1D_p5_p95": [
+  8.6594113625,
+  43.109240244
+ ],
+ "n_in_window_by_group": {
+  "T1D": 268,
+  "CTRL": 113,
+  "FDR": 303,
+  "SDR": 26
+ },
+ "auc_age_within_window_T1D_vs_allneg": 0.7104578915377862,
+ "hla_rows_all_loci_empty": 44,
+ "hla_rows_all_loci_empty_by_group": {
+  "T1D": 19,
+  "CTRL": 4,
+  "FDR": 19,
+  "SDR": 2
+ },
+ "hla_rows_partial_empty": 0,
+ "hla_rows_with_NA_token_by_locus_group": {
+  "A": {
+   "T1D": 6,
+   "CTRL": 5,
+   "FDR": 8,
+   "SDR": 0
+  },
+  "B": {
+   "T1D": 31,
+   "CTRL": 10,
+   "FDR": 44,
+   "SDR": 4
+  },
+  "C": {
+   "T1D": 6,
+   "CTRL": 5,
+   "FDR": 8,
+   "SDR": 3
+  },
+  "DPA1": {
+   "T1D": 4,
+   "CTRL": 1,
+   "FDR": 3,
+   "SDR": 1
+  },
+  "DPB1": {
+   "T1D": 26,
+   "CTRL": 14,
+   "FDR": 34,
+   "SDR": 5
+  },
+  "DQA1": {
+   "T1D": 6,
+   "CTRL": 9,
+   "FDR": 13,
+   "SDR": 2
+  },
+  "DQB1": {
+   "T1D": 19,
+   "CTRL": 9,
+   "FDR": 23,
+   "SDR": 4
+  },
+  "DRB1": {
+   "T1D": 31,
+   "CTRL": 11,
+   "FDR": 55,
+   "SDR": 6
+  },
+  "DRB3": {
+   "T1D": 3,
+   "CTRL": 3,
+   "FDR": 10,
+   "SDR": 1
+  },
+  "DRB4": {
+   "T1D": 20,
+   "CTRL": 4,
+   "FDR": 12,
+   "SDR": 2
+  },
+  "DRB5": {
+   "T1D": 0,
+   "CTRL": 0,
+   "FDR": 1,
+   "SDR": 1
+  }
+ },
+ "hla_9901_consistency": {
+  "DRB3": {
+   "expected0_observedNon9901nonNA0_NA0": 249,
+   "expected0_observedNon9901nonNA0_NA1": 6,
+   "expected0_observedNon9901nonNA1_NA0": 2,
+   "expected1_observedNon9901nonNA0_NA0": 1,
+   "expected1_observedNon9901nonNA0_NA1": 4,
+   "expected1_observedNon9901nonNA1_NA0": 374,
+   "expected1_observedNon9901nonNA1_NA1": 2,
+   "expected1_observedNon9901nonNA2_NA0": 2,
+   "expected2_observedNon9901nonNA1_NA0": 3,
+   "expected2_observedNon9901nonNA1_NA1": 2,
+   "expected2_observedNon9901nonNA2_NA0": 116,
+   "unevaluable": 147
+  },
+  "DRB4": {
+   "expected0_observedNon9901nonNA0_NA0": 310,
+   "expected0_observedNon9901nonNA1_NA0": 1,
+   "expected1_observedNon9901nonNA0_NA0": 2,
+   "expected1_observedNon9901nonNA0_NA1": 18,
+   "expected1_observedNon9901nonNA1_NA0": 343,
+   "expected1_observedNon9901nonNA1_NA1": 1,
+   "expected1_observedNon9901nonNA2_NA0": 1,
+   "expected2_observedNon9901nonNA1_NA0": 1,
+   "expected2_observedNon9901nonNA1_NA1": 9,
+   "expected2_observedNon9901nonNA2_NA0": 75,
+   "unevaluable": 147
+  },
+  "DRB5": {
+   "expected0_observedNon9901nonNA0_NA0": 636,
+   "expected1_observedNon9901nonNA0_NA0": 7,
+   "expected1_observedNon9901nonNA0_NA1": 1,
+   "expected1_observedNon9901nonNA1_NA0": 111,
+   "expected2_observedNon9901nonNA1_NA0": 1,
+   "expected2_observedNon9901nonNA2_NA0": 5,
+   "unevaluable": 147
+  }
+ },
+ "cv_auc_hla_markers_T1D_vs_allneg": [
+  0.6854868522389702,
+  0.676025965452745,
+  0.6955165584772803
+ ],
+ "cv_auc_hla_markers_T1D_vs_CTRL": [
+  0.7670859162866951,
+  0.7568394897279574,
+  0.7764870126543368
+ ],
+ "cv_auc_hla_markers_T1D_vs_FDR": [
+  0.6511456282840182,
+  0.6358866655300154,
+  0.6653168932219414
+ ],
+ "cv_auc_age_sex_hla_T1D_vs_allneg": [
+  0.8193989987897459,
+  0.8150621630542414,
+  0.824339861370888
+ ],
+ "cv_auc_age_sex_hla_T1D_vs_CTRL": [
+  0.905348634663661,
+  0.896664788155131,
+  0.9107792407397921
+ ],
+ "cv_note": "Repeated stratified 5-fold CV (20 repeats, seed 20261210); AUC computed on pooled out-of-fold predictions per repeat; reported (mean, min, max) over repeats. Repertoire-level; no group/family structure available -> may be optimistic if relatives share covariates. Unknown HLA carrier status encoded with explicit indicator, not imputed.",
+ "end": "2026-12-10T21:33:39",
+ "seconds": 42.221577167510986
+}

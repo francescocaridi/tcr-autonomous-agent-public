@@ -25,3 +25,9 @@ __pycache__/
 
 # Logs
 *.log
+
+# Selected scientific outputs
+!scientific_results/**/outputs/**/*.tsv
+!scientific_results/**/outputs/**/*.tsv.gz
+!scientific_results/**/outputs/**/*.csv
+!scientific_results/**/outputs/**/*.csv.gz

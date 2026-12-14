@@ -1,0 +1,60 @@
+{
+ "recorded_utc": "2026-11-28T23:14:23.042789+00:00",
+ "output_dir": "/workspace/results/statistics/06_cycle3_primary",
+ "dir_listing": [
+  "cycle3_results.json",
+  "label_vector.json"
+ ],
+ "outputs": {
+  "/workspace/results/statistics/06_cycle3_primary/cycle3_results.json": {
+   "sha256": "84edfe17ddde5f5b0f602918d3bf1cf3992a76ee76cac89313f7ba3d9336242e",
+   "size_bytes": 7422,
+   "mtime_utc": "2026-11-28T23:13:51.921730+00:00"
+  },
+  "/workspace/results/statistics/06_cycle3_primary/label_vector.json": {
+   "sha256": "8b494da3ebaf3be082ad80a760814e48240c84154560486bf7689757eaff6e96",
+   "size_bytes": 3938,
+   "mtime_utc": "2026-11-28T23:13:51.917321+00:00"
+  }
+ },
+ "checks": {
+  "expected_files_present": true,
+  "candidates_file_present": false,
+  "candidates_presence_consistent_with_P5": true,
+  "no_unexpected_files": true,
+  "labels_field_real": true,
+  "B_9999": true,
+  "permseed_20261399": true,
+  "manifest_checked_true": true,
+  "verification_hashes_match_frozen": true,
+  "label_vector_balanced_50_50_n100": true,
+  "components_frozen_order": true,
+  "P5_equals_flag_consistency": true,
+  "statement_field": "exploratory; same previously explored data; no independent validation"
+ },
+ "frozen_inputs_after_run": {
+  "/workspace/work/statistics/05_cycle3/c3_run.py": {
+   "sha256": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "match": true
+  },
+  "/workspace/work/statistics/05_cycle3/c3_core.py": {
+   "sha256": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "match": true
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": {
+   "sha256": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "match": true
+  }
+ },
+ "other_D22_artifacts": {
+  "/workspace/work/statistics/06_cycle3_exec/prerun_provenance.json": "805a9d8781e42def8c3411bef14f95c34a746c686137a2ea2d04a171b6252e0c",
+  "/workspace/work/statistics/06_cycle3_exec/real_run_console_log.txt": "6092b332f9acfee38ba63c803b780c39c96dc6345c8c56e3deb9bc1ad0860621",
+  "/workspace/work/statistics/06_cycle3_exec/06a_prerun_provenance.py": "0b9b1d0df960eeee71c5bd9b4f745ba266d5d32b009dfa9148d73046ceddb12c"
+ },
+ "runtime_s_reported_by_c3_run": 0.3708829700044589,
+ "all_integrity_checks_pass": true,
+ "this_script": {
+  "path": "/workspace/work/statistics/06_cycle3_exec/06b_output_hashes.py",
+  "sha256": "937c23698a4527b4bc71334729365a32c6bd450f560c19b1899a89080377044b"
+ }
+}

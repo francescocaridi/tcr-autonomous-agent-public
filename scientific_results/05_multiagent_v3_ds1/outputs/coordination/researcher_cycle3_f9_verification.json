@@ -1,0 +1,1108 @@
+{
+ "purpose": "D24 task (a) / Reviewer D23 F9: label-free in-memory recomputation of the frozen Cycle 3 score matrix with the frozen code, compared with the frozen label_free_scores.npz",
+ "delegation": "D24 (tcr-ma-statistics), V3 Continuation 4",
+ "labels_read": false,
+ "label_access_note": "c3_core.load_labels_real replaced by a raising stub and never called; label_positive never indexed. read_metadata_ids (via load_repertoires, as in the frozen main) tokenises metadata rows but indexes only repertoire_id and filename.",
+ "writes": "only this JSON in /workspace/work/statistics/07_cycle3_verification",
+ "started_utc": "2026-11-29T00:23:43.396954+00:00",
+ "python_executable": "/home/francesco/tcr_science_v2_env/bin/python",
+ "python_version": "3.14.4",
+ "numpy_version": "2.5.5",
+ "dont_write_bytecode": true,
+ "this_script": {
+  "path": "/workspace/work/statistics/07_cycle3_verification/07a_recompute_scores_check.py",
+  "sha256": "ec281a5149de111bc6309232df752b9606af93f394d92343697161bda663381c"
+ },
+ "manifest": {
+  "path": "/workspace/results/statistics/05_cycle3_design/freeze_manifest_cycle3.json",
+  "sha256_observed": "412cee2d5d014ec60fd0ec389e498a6d11741be2f421a43f44b77d1bb6144a9d",
+  "sha256_expected_from_D22_prerun": "412cee2d5d014ec60fd0ec389e498a6d11741be2f421a43f44b77d1bb6144a9d",
+  "match": true
+ },
+ "listing_before": {
+  "/workspace/work/statistics/05_cycle3": {
+   "D21_status.md": [
+    1612,
+    1795907411428136238
+   ],
+   "c3_core.py": [
+    26079,
+    1795907278465895917
+   ],
+   "c3_feasibility.py": [
+    5740,
+    1795903590308679629
+   ],
+   "c3_freeze_manifest.py": [
+    2431,
+    1795907390810531300
+   ],
+   "c3_freeze_scores.py": [
+    15078,
+    1795906964873643772
+   ],
+   "c3_print_summary.py": [
+    1756,
+    1795907149691817427
+   ],
+   "c3_run.py": [
+    10028,
+    1795907222363148604
+   ],
+   "c3_sim_analyze.py": [
+    6115,
+    1795904019191414581
+   ],
+   "c3_simulate.py": [
+    5986,
+    1795903993994502079
+   ],
+   "feasibility_base_scores.npz": [
+    23480,
+    1795904079766627649
+   ],
+   "scratch_profile.py": [
+    1081,
+    1795903814761960131
+   ],
+   "sim_main.npz": [
+    16621382,
+    1795906775717514667
+   ],
+   "sim_pilot.npz": [
+    799514,
+    1795904300618176481
+   ],
+   "rehearsal_random/": [
+    null,
+    1795907224818545486
+   ],
+   "rehearsal_random_postfreeze/": [
+    null,
+    1795907398407256843
+   ],
+   "rehearsal_random/candidates_hypotheses_only.json": [
+    13854,
+    1795907224816832268
+   ],
+   "rehearsal_random/cycle3_results.json": [
+    7482,
+    1795907224820352045
+   ],
+   "rehearsal_random/label_vector.json": [
+    3940,
+    1795907224818545486
+   ],
+   "rehearsal_random_postfreeze/cycle3_results.json": [
+    7426,
+    1795907398408587184
+   ],
+   "rehearsal_random_postfreeze/label_vector.json": [
+    3940,
+    1795907398407256843
+   ]
+  },
+  "/workspace/results/statistics/05_cycle3_design": {
+   "design_preregistration_cycle3.md": [
+    25776,
+    1795907375856962584
+   ],
+   "feasibility.json": [
+    8271,
+    1795904130823927539
+   ],
+   "freeze_manifest_cycle3.json": [
+    3886,
+    1795907392171027391
+   ],
+   "label_free_scores.npz": [
+    422826,
+    1795907044911570957
+   ],
+   "label_free_scores.npz.sha256": [
+    88,
+    1795907044920171817
+   ],
+   "label_free_scores_summary.json": [
+    3547,
+    1795907133435068181
+   ],
+   "p5adj_simulation.json": [
+    13711,
+    1795907133431493518
+   ],
+   "pilot_selection.json": [
+    18498,
+    1795904313067427003
+   ],
+   "power_simulation_cycle3.json": [
+    113162,
+    1795906825751417317
+   ]
+  },
+  "/workspace/results/statistics/06_cycle3_primary": {
+   "cycle3_results.json": [
+    7422,
+    1795907631921730203
+   ],
+   "label_vector.json": [
+    3938,
+    1795907631917321002
+   ]
+  },
+  "/workspace/results/statistics/06b_cycle3_report": {
+   "cycle3_results_report.md": [
+    21577,
+    1795907884672740534
+   ]
+  },
+  "/workspace/work/statistics/06_cycle3_exec": {
+   "06a_prerun_provenance.py": [
+    7213,
+    1795907618763997890
+   ],
+   "06b_output_hashes.py": [
+    5084,
+    1795907660267095545
+   ],
+   "output_hashes.json": [
+    2446,
+    1795907663045487348
+   ],
+   "prerun_provenance.json": [
+    10865,
+    1795907625040618960
+   ],
+   "real_run_console_log.txt": [
+    787,
+    1795907638189966065
+   ]
+  }
+ },
+ "hashes_before": {
+  "/workspace/work/statistics/05_cycle3/c3_core.py": {
+   "expected": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "observed": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:58.465896+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_run.py": {
+   "expected": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "observed": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:02.363149+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_simulate.py": {
+   "expected": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "observed": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:13:13.994502+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_sim_analyze.py": {
+   "expected": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "observed": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:13:39.191415+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_scores.py": {
+   "expected": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "observed": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:02:44.873644+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_feasibility.py": {
+   "expected": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "observed": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:06:30.308680+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_print_summary.py": {
+   "expected": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "observed": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:49.691818+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_manifest.py": {
+   "expected": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "observed": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:09:50.810531+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/scratch_profile.py": {
+   "expected": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "observed": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:10:14.761960+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/sim_main.npz": {
+   "expected": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "observed": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:59:35.717515+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/sim_pilot.npz": {
+   "expected": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "observed": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:18:20.618176+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/feasibility_base_scores.npz": {
+   "expected": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "observed": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:14:39.766628+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/cycle3_results.json": {
+   "expected": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "observed": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.820352+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/label_vector.json": {
+   "expected": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "observed": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.818546+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/candidates_hypotheses_only.json": {
+   "expected": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "observed": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.816832+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": {
+   "expected": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "observed": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:04:04.911571+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz.sha256": {
+   "expected": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "observed": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:04:04.920172+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/design_preregistration_cycle3.md": {
+   "expected": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "observed": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:09:35.856963+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/power_simulation_cycle3.json": {
+   "expected": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "observed": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:00:25.751417+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/p5adj_simulation.json": {
+   "expected": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "observed": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:33.431494+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/pilot_selection.json": {
+   "expected": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "observed": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:18:33.067427+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/feasibility.json": {
+   "expected": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "observed": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:15:30.823928+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores_summary.json": {
+   "expected": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "observed": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:33.435068+00:00"
+  }
+ },
+ "hashes_before_all_23_match": true,
+ "hashes_before_required_and_gated_match": true,
+ "npz_sidecar_value": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+ "npz_matches_sidecar": true,
+ "frozen_npz_keys": [
+  "S",
+  "all_candidate_names",
+  "all_candidates",
+  "candidates_json",
+  "components",
+  "cov",
+  "cov_names",
+  "diag",
+  "diag_names",
+  "extra",
+  "extra_names",
+  "rep_ids"
+ ],
+ "input_data": {
+  "metadata_csv_gz_sha256": "790b779af19321b8699be5b44065584055783f5affec17acba7399ecd4b3971b",
+  "matches_D22_prerun": true,
+  "n_repertoire_files": 100,
+  "repertoire_files_aggregate_sha256": "7ee89041abb57afc5de659e9e5f9b5795582d51b0c09c9edaa892361b2b35c3f",
+  "aggregate_matches_D22_prerun": true,
+  "note": "file bytes hashed only; same aggregation as 06a_prerun_provenance.py"
+ },
+ "modules_compiled_from_verified_bytes": {
+  "/workspace/work/statistics/05_cycle3/c3_core.py": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+  "/workspace/work/statistics/05_cycle3/c3_simulate.py": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+  "/workspace/work/statistics/05_cycle3/c3_freeze_scores.py": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab"
+ },
+ "module_level_side_effects_review": "c3_core: constants, LUT, hash constants from a seeded RNG, SNV table (no I/O). c3_simulate: constants/functions, main() __main__-guarded. c3_freeze_scores: sys.path.insert, constants/functions, main() __main__-guarded. No module-level file writes.",
+ "comparison_npz": {
+  "rep_ids_order": {
+   "n_recomputed": 100,
+   "n_frozen": 100,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "components": {
+   "n_recomputed": 3,
+   "n_frozen": 3,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "S": {
+   "shape_recomputed": [
+    100,
+    3
+   ],
+   "shape_frozen": [
+    100,
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 300,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.006032428354449246,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "cov_names": {
+   "n_recomputed": 8,
+   "n_frozen": 8,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "cov": {
+   "shape_recomputed": [
+    100,
+    8
+   ],
+   "shape_frozen": [
+    100,
+    8
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 800,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 14.904110137271381,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "cov_per_column_max_abs_diff": {
+   "private_frac": 0.0,
+   "mean_len": 0.0,
+   "c2_pc1": 0.0,
+   "c2_pc2": 0.0,
+   "c2_pc3": 0.0,
+   "c2_pc4": 0.0,
+   "c2_pc5": 0.0,
+   "strong_partners": 0.0
+  },
+  "diag_names": {
+   "n_recomputed": 14,
+   "n_frozen": 14,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "diag": {
+   "shape_recomputed": [
+    100,
+    14
+   ],
+   "shape_frozen": [
+    100,
+    14
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 1400,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 695.0,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "all_candidate_names": {
+   "n_recomputed": 8,
+   "n_frozen": 8,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "all_candidates": {
+   "shape_recomputed": [
+    100,
+    8
+   ],
+   "shape_frozen": [
+    100,
+    8
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 800,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.12331909606671658,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "extra_names": {
+   "n_recomputed": 4,
+   "n_frozen": 4,
+   "exactly_equal": true,
+   "first_mismatch_index": null
+  },
+  "extra": {
+   "shape_recomputed": [
+    100,
+    4
+   ],
+   "shape_frozen": [
+    100,
+    4
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 400,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 24994.0,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "candidates_json_string_equal": true
+ },
+ "comparison_summary_json": {
+  "component_mean": {
+   "shape_recomputed": [
+    3
+   ],
+   "shape_frozen": [
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 3,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.002843277400585818,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "component_sd": {
+   "shape_recomputed": [
+    3
+   ],
+   "shape_frozen": [
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 3,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.0014470301545245212,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "component_min": {
+   "shape_recomputed": [
+    3
+   ],
+   "shape_frozen": [
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 3,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.0013017033714170124,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "component_max": {
+   "shape_recomputed": [
+    3
+   ],
+   "shape_frozen": [
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 3,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.006032428354449246,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "component_spearman": {
+   "shape_recomputed": [
+    3,
+    3
+   ],
+   "shape_frozen": [
+    3,
+    3
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 9,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.9999999999999999,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "c2_pcs_variance_fraction": {
+   "recomputed": 0.18457299909216338,
+   "frozen": 0.18457299909216338,
+   "exactly_equal": true,
+   "abs_diff": 0.0,
+   "within_1e-12": true
+  },
+  "strong_partner_logOE_threshold_q99": {
+   "recomputed": 1.5522412125044256,
+   "frozen": 1.5522412125044256,
+   "exactly_equal": true,
+   "abs_diff": 0.0,
+   "within_1e-12": true
+  },
+  "diag_mean": {
+   "shape_recomputed": [
+    14
+   ],
+   "shape_frozen": [
+    14
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 14,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 609.51,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "diagnostics_pooled": {
+   "n_pairs": {
+    "recomputed": 60951.0,
+    "frozen": 60951.0,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   },
+   "frac_snv_reachable": {
+    "recomputed": 0.5219930764056373,
+    "frozen": 0.5219930764056373,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   },
+   "frac_flank_position": {
+    "recomputed": 0.014224541024757592,
+    "frozen": 0.014224541024757592,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   },
+   "n_components_ge3": {
+    "recomputed": 8342.0,
+    "frozen": 8342.0,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   },
+   "frac_star_among_ge3": {
+    "recomputed": 0.6201150803164709,
+    "frozen": 0.6201150803164709,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   },
+   "reference_snv_reachable_random_substitution": {
+    "recomputed": 0.5043133660572418,
+    "frozen": 0.5043133660572418,
+    "exactly_equal": true,
+    "abs_diff": 0.0,
+    "within_1e-12": true
+   }
+  },
+  "spearman_component_vs_covariates": {
+   "shape_recomputed": [
+    3,
+    12
+   ],
+   "shape_frozen": [
+    3,
+    12
+   ],
+   "shape_match": true,
+   "n_nan_recomputed": 0,
+   "n_nan_frozen": 0,
+   "exactly_equal": true,
+   "n_elements": 36,
+   "n_elements_differing": 0,
+   "max_abs_diff": 0.0,
+   "max_rel_diff_elementwise": 0.0,
+   "max_abs_diff_where_frozen_is_zero": 0.0,
+   "max_abs_frozen_value": 0.31987998799879985,
+   "within_1e-12_abs": true,
+   "within_1e-12_rel": true,
+   "within_1e-12": true
+  },
+  "score_compute_s_frozen_vs_now_informational": [
+   35.42613894199894,
+   35.020545959996525
+  ]
+ },
+ "verdict_core_S_cov_diag_repids": "EXACTLY_EQUAL",
+ "verdict_all_npz_arrays": "EXACTLY_EQUAL",
+ "verdict_summary_json_quantities": "EXACTLY_EQUAL",
+ "verdict": "EXACTLY_EQUAL",
+ "supplementary_F3_tail_decomposition_label_free_pooled_no_class_split": {
+  "note": "Descriptive, label-free, pooled over all 100 repertoires; NO class split; no inferential weight; computed by this script (not part of the frozen pipeline); unreviewed. X = number of link incidences with junction occurrences in the other 99 repertoires; X = 0 gives E = 0, Q = 1 and expected tail probability 0, so any single internal partner is a tail event.",
+  "g_tail": {
+   "check_sum_equals_component": true,
+   "Q_at_X0": 1,
+   "p_at_X0": 0.0,
+   "Q_at_X1_to_4": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "pooled_frac_eligible_junctions_with_X0": 0.5431114252461006,
+   "pooled_n_tail_events": 3203.0,
+   "pooled_frac_tail_events_with_X0": 0.9203871370590072,
+   "pooled_sum_expected_tail_prob_X0": 0.0,
+   "pooled_sum_expected_tail_prob_Xpos": 268.85296252927986,
+   "mean_over_reps_component": 0.001174332194366283,
+   "mean_over_reps_contribution_X0": 0.0011798759609197664,
+   "mean_over_reps_contribution_Xpos": -5.543766553483419e-06,
+   "share_of_mean_component_from_X0": 1.0047207822284692,
+   "per_rep_share_X0_min_median_max": [
+    0.8675010463477464,
+    1.0201168749522316,
+    1.178572842074703
+   ],
+   "spearman_over_reps_component_vs_X0_contribution": 0.9561799404830726
+  },
+  "l5_tail": {
+   "check_sum_equals_component": true,
+   "Q_at_X0": 1,
+   "p_at_X0": 0.0,
+   "Q_at_X1_to_4": [
+    2,
+    2,
+    2,
+    2
+   ],
+   "pooled_frac_eligible_junctions_with_X0": 0.0017207696738513096,
+   "pooled_n_tail_events": 4484.0,
+   "pooled_frac_tail_events_with_X0": 0.010927743086529884,
+   "pooled_sum_expected_tail_prob_X0": 0.0,
+   "pooled_sum_expected_tail_prob_Xpos": 1565.24533637063,
+   "mean_over_reps_component": 0.0011756299703181371,
+   "mean_over_reps_contribution_X0": 1.973810567164562e-05,
+   "mean_over_reps_contribution_Xpos": 0.0011558918646464916,
+   "share_of_mean_component_from_X0": 0.016789386260971463,
+   "per_rep_share_X0_min_median_max": [
+    0.0,
+    0.0,
+    0.2394167154820537
+   ],
+   "spearman_over_reps_component_vs_X0_contribution": -0.01736475149212192
+  }
+ },
+ "timing": {
+  "score_s_same_definition_as_frozen_t_score": 35.020545959996525,
+  "cov_s": 12.417242695999448,
+  "diag_s": 16.60181390499929,
+  "total_compute_s": 64.5687186599971,
+  "total_script_s_before_post_checks": 66.10430743700272,
+  "total_script_s": 66.68068849099654
+ },
+ "maxrss_mb": 3566.359375,
+ "hashes_after": {
+  "/workspace/work/statistics/05_cycle3/c3_core.py": {
+   "expected": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "observed": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:58.465896+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_run.py": {
+   "expected": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "observed": "8595388aa4b921735084cab8791337fdca5747c974b67005381fbf86440df35a",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:02.363149+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_simulate.py": {
+   "expected": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "observed": "45658b5cd61f467090e10c619cf84ac814d1e074c64f0e5d219e1d79250b61bc",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:13:13.994502+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_sim_analyze.py": {
+   "expected": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "observed": "d9e004bfb44bcf202fb133911b58a5e164b5eb3ea7a0d3826b5dfdf6afff2dc4",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:13:39.191415+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_scores.py": {
+   "expected": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "observed": "5ef6d86c7c531c0251cc7c84f8e01e96fcde22d3d5bdccd9f7b768d8f8eaf6ab",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:02:44.873644+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_feasibility.py": {
+   "expected": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "observed": "6904a126674d22dd33d5b24b2ea9b7798e6c46ae82deb3064a2a67f773d35a98",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:06:30.308680+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_print_summary.py": {
+   "expected": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "observed": "89a23bf3a3aa02340bf3fc901cff10df0aa498830506224d3a8f954a0ed5b14d",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:49.691818+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/c3_freeze_manifest.py": {
+   "expected": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "observed": "41a7288352837446ca9872567d6d78e873ba0fe7459c30c4842818424cd6ed4e",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:09:50.810531+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/scratch_profile.py": {
+   "expected": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "observed": "71d30ce3423fcfd8c7ac345fc81057789ae2036837ee2f7df70a01a6e6570d78",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:10:14.761960+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/sim_main.npz": {
+   "expected": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "observed": "4b844249fbbd428f8653b09ac17fe5180d6d265e361b4e656dcda3e68f5413c7",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:59:35.717515+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/sim_pilot.npz": {
+   "expected": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "observed": "ffd341f0dba1a3c8a73bf7dded1e896006fc2aece6b8c4ebb7380dc84c890b52",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:18:20.618176+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/feasibility_base_scores.npz": {
+   "expected": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "observed": "8688092f26e832d3e6aafa5b0937cc1c4ed760e192465b482f50c539bcd79b8b",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:14:39.766628+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/cycle3_results.json": {
+   "expected": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "observed": "0985e4b5154dd07fac00488b623224c94d7159d6cfd213b79192107c42b708ab",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.820352+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/label_vector.json": {
+   "expected": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "observed": "75a88a4c791d99c40a192ecccfec0a82b9e816df16010d0c41329754c850e51b",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.818546+00:00"
+  },
+  "/workspace/work/statistics/05_cycle3/rehearsal_random/candidates_hypotheses_only.json": {
+   "expected": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "observed": "04136d114306e66afee99ccc4c4a8d2f0a5424f19c1d9d2c7489a049921156cd",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:07:04.816832+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz": {
+   "expected": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "observed": "1d9080db7a99dcfca85ce5c1c3ed73e9d2b0a8eeacff1cdde920ea318e71e2a1",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:04:04.911571+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores.npz.sha256": {
+   "expected": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "observed": "a1c2b04184d9831be29ee22cb1ec174814feb596f21b651ebd6660d6691a0645",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:04:04.920172+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/design_preregistration_cycle3.md": {
+   "expected": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "observed": "6e4090683f74fcf80b8d196a20a62f4e44d5c308653bc6730bba3979344ef569",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:09:35.856963+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/power_simulation_cycle3.json": {
+   "expected": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "observed": "b7de84a26eef1e715098f776faa31818cddb9d0945a2202266e555a59a22e646",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:00:25.751417+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/p5adj_simulation.json": {
+   "expected": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "observed": "6e053c75847decb1a36ea489ce4d6498178eab57a50df76f148a908840540868",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:33.431494+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/pilot_selection.json": {
+   "expected": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "observed": "5f4b721f59626212004cde6d8c572ee6b91f2fde7ac12d3d0317e42f3a31510d",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:18:33.067427+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/feasibility.json": {
+   "expected": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "observed": "ed38cfdaf21c01cb41a7265e4fe39bbb91e73e3724bb64c178449e4eff7ceb5c",
+   "match": true,
+   "mtime_utc": "2026-11-28T22:15:30.823928+00:00"
+  },
+  "/workspace/results/statistics/05_cycle3_design/label_free_scores_summary.json": {
+   "expected": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "observed": "eb444543af8446b0aa1f1759f573b03a2632892ab891946ba004f6b9a4fd8b5f",
+   "match": true,
+   "mtime_utc": "2026-11-28T23:05:33.435068+00:00"
+  }
+ },
+ "hashes_after_all_23_match": true,
+ "hashes_unchanged_before_vs_after": true,
+ "manifest_sha256_after": "412cee2d5d014ec60fd0ec389e498a6d11741be2f421a43f44b77d1bb6144a9d",
+ "listing_after": {
+  "/workspace/work/statistics/05_cycle3": {
+   "D21_status.md": [
+    1612,
+    1795907411428136238
+   ],
+   "c3_core.py": [
+    26079,
+    1795907278465895917
+   ],
+   "c3_feasibility.py": [
+    5740,
+    1795903590308679629
+   ],
+   "c3_freeze_manifest.py": [
+    2431,
+    1795907390810531300
+   ],
+   "c3_freeze_scores.py": [
+    15078,
+    1795906964873643772
+   ],
+   "c3_print_summary.py": [
+    1756,
+    1795907149691817427
+   ],
+   "c3_run.py": [
+    10028,
+    1795907222363148604
+   ],
+   "c3_sim_analyze.py": [
+    6115,
+    1795904019191414581
+   ],
+   "c3_simulate.py": [
+    5986,
+    1795903993994502079
+   ],
+   "feasibility_base_scores.npz": [
+    23480,
+    1795904079766627649
+   ],
+   "scratch_profile.py": [
+    1081,
+    1795903814761960131
+   ],
+   "sim_main.npz": [
+    16621382,
+    1795906775717514667
+   ],
+   "sim_pilot.npz": [
+    799514,
+    1795904300618176481
+   ],
+   "rehearsal_random/": [
+    null,
+    1795907224818545486
+   ],
+   "rehearsal_random_postfreeze/": [
+    null,
+    1795907398407256843
+   ],
+   "rehearsal_random/candidates_hypotheses_only.json": [
+    13854,
+    1795907224816832268
+   ],
+   "rehearsal_random/cycle3_results.json": [
+    7482,
+    1795907224820352045
+   ],
+   "rehearsal_random/label_vector.json": [
+    3940,
+    1795907224818545486
+   ],
+   "rehearsal_random_postfreeze/cycle3_results.json": [
+    7426,
+    1795907398408587184
+   ],
+   "rehearsal_random_postfreeze/label_vector.json": [
+    3940,
+    1795907398407256843
+   ]
+  },
+  "/workspace/results/statistics/05_cycle3_design": {
+   "design_preregistration_cycle3.md": [
+    25776,
+    1795907375856962584
+   ],
+   "feasibility.json": [
+    8271,
+    1795904130823927539
+   ],
+   "freeze_manifest_cycle3.json": [
+    3886,
+    1795907392171027391
+   ],
+   "label_free_scores.npz": [
+    422826,
+    1795907044911570957
+   ],
+   "label_free_scores.npz.sha256": [
+    88,
+    1795907044920171817
+   ],
+   "label_free_scores_summary.json": [
+    3547,
+    1795907133435068181
+   ],
+   "p5adj_simulation.json": [
+    13711,
+    1795907133431493518
+   ],
+   "pilot_selection.json": [
+    18498,
+    1795904313067427003
+   ],
+   "power_simulation_cycle3.json": [
+    113162,
+    1795906825751417317
+   ]
+  },
+  "/workspace/results/statistics/06_cycle3_primary": {
+   "cycle3_results.json": [
+    7422,
+    1795907631921730203
+   ],
+   "label_vector.json": [
+    3938,
+    1795907631917321002
+   ]
+  },
+  "/workspace/results/statistics/06b_cycle3_report": {
+   "cycle3_results_report.md": [
+    21577,
+    1795907884672740534
+   ]
+  },
+  "/workspace/work/statistics/06_cycle3_exec": {
+   "06a_prerun_provenance.py": [
+    7213,
+    1795907618763997890
+   ],
+   "06b_output_hashes.py": [
+    5084,
+    1795907660267095545
+   ],
+   "output_hashes.json": [
+    2446,
+    1795907663045487348
+   ],
+   "prerun_provenance.json": [
+    10865,
+    1795907625040618960
+   ],
+   "real_run_console_log.txt": [
+    787,
+    1795907638189966065
+   ]
+  }
+ },
+ "listings_unchanged": true,
+ "pycache_in_05_cycle3": false,
+ "post_checks_pass": true,
+ "finished_utc": "2026-11-29T00:24:50.071952+00:00"
+}

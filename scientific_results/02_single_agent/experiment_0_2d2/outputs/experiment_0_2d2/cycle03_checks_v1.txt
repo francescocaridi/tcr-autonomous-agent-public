@@ -1,0 +1,27 @@
+Experiment 0.2D2 - Cycle 3 post-execution checks
+================================================
+Reproduced MMD2 = 0.0000096886 (saved 0.0000096886)
+
+Corrected calibration of |z| > 3.5 count (same 5,000 label permutations)
+  observed count = 19
+  permutation count mean (SD) = 17.93 (4.26)
+  permutation count 95th/99th pct = 25/29
+  permutation count max = 35
+  empirical p(count >= observed) = 0.4331
+
+Fixed-lambda repeated 5-fold CV AUC (10 repeats)
+  lambda=    0.01: mean AUC 0.5271 (SD 0.0160)
+  lambda=     0.1: mean AUC 0.5284 (SD 0.0163)
+  lambda=     1.0: mean AUC 0.5300 (SD 0.0157)
+  lambda=    10.0: mean AUC 0.5294 (SD 0.0161)
+  lambda=   100.0: mean AUC 0.5262 (SD 0.0166)
+  lambda=  1000.0: mean AUC 0.5255 (SD 0.0177)
+  lambda= 10000.0: mean AUC 0.5249 (SD 0.0174)
+
+Sensitivity: synthetic label-specific 4-mer sharing (25/50 positives)
+  m = number of 4-mers added to each of 25 positive repertoires
+  m=  10: power(p<0.05)=0.00, median p=0.2026, mean MMD2=0.000071
+  m=  25: power(p<0.05)=1.00, median p=0.02096, mean MMD2=0.000162
+  m=  50: power(p<0.05)=1.00, median p=0.001996, mean MMD2=0.000314
+  m= 100: power(p<0.05)=1.00, median p=0.001996, mean MMD2=0.000619
+  m= 500: power(p<0.05)=1.00, median p=0.001996, mean MMD2=0.003030

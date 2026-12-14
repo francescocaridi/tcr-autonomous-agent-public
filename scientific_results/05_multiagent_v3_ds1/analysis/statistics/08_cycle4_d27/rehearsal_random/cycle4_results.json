@@ -1,0 +1,388 @@
+{
+ "test": "P6 (H7)",
+ "labels": "random",
+ "random_label_seed": 20261480,
+ "B": 19999,
+ "permseed": 20261490,
+ "verification": {
+  "manifest": "/workspace/results/statistics/08_cycle4_design/freeze_manifest_cycle4.json",
+  "sha256": {
+   "runner": "2199d098354a9c6f5b8321851b4a385afc36b0270a3bd46d9ab564c0405e4805",
+   "h7_core": "73967dd93ed7b168f3969742abad7608587a99cdb76e777f0b9dee01cf52ab67",
+   "c3_core": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "npz": "57ab733acea9efa900c33759847d3a10cfb01a3c073ca696f6d49f59c31ae4d6",
+   "npz_sidecar": "b883f573641a6a2e1c209b2eb5d7e331be20df707e0d51ec4808979d192be43d",
+   "prereg": "402a38f5927f108cfc3f573572a20ac6018c9f295666a88df89746a9950589c4"
+  },
+  "hash_gate_passed": true
+ },
+ "frozen_parameters": {
+  "B_real": 19999,
+  "permseed_real": 20261490,
+  "CTAIL": 2.0,
+  "components": [
+   "ball1",
+   "red8"
+  ],
+  "aggregation": "odd (signed tail asymmetry), two-sided via |T|",
+  "minP": "single-step"
+ },
+ "F": {
+  "ball1": 69188,
+  "red8": 54870
+ },
+ "P6": 0.53065,
+ "P6_mc_ci95": [
+  0.5236808179241284,
+  0.5375633382242777
+ ],
+ "P6_mc_borderline_0.05": false,
+ "P6_mc_borderline_holm_threshold": false,
+ "component": {
+  "ball1": {
+   "T_obs": -5.325250656972003,
+   "perm_mean_T": 0.18905356511804794,
+   "perm_sd_T": 26.015259297709544,
+   "z_of_T": -0.21196422295800624,
+   "raw_p_two_sided": 0.8343,
+   "minP_adjusted_p": 0.96975,
+   "dominant_direction": "label_0-enriched families dominate"
+  },
+  "red8": {
+   "T_obs": 16.1774065921486,
+   "perm_mean_T": 0.04565121405639767,
+   "perm_sd_T": 17.284577016011735,
+   "z_of_T": 0.9333034509984476,
+   "raw_p_two_sided": 0.32935,
+   "minP_adjusted_p": 0.53065,
+   "dominant_direction": "label_1-enriched families dominate"
+  }
+ },
+ "leading_components": [
+  "red8"
+ ],
+ "within_cycle": {
+  "alpha": 0.05,
+  "P6_le_alpha": false
+ },
+ "cumulative_holm_m6": {
+  "raw": {
+   "P1": 0.333,
+   "P2": 0.1375,
+   "P3": 0.045,
+   "P4": 0.2207,
+   "P5": 0.1499,
+   "P6": 0.53065
+  },
+  "adjusted": {
+   "P3": 0.27,
+   "P2": 0.6875,
+   "P5": 0.6875,
+   "P4": 0.6875,
+   "P1": 0.6875,
+   "P6": 0.6875
+  },
+  "P6_adjusted": 0.6875,
+  "P6_survives_cumulative_holm": false,
+  "note": "Given P1-P5, Holm-adjusted P6 <= 0.05 iff P6 <= 0.05/6 (= 0.0083 on the 1/(B+1) grid)"
+ },
+ "reading_category": "null (No H7 association was detected)",
+ "diagnostics_interpretable": false,
+ "diagnostics": {
+  "ball1": {
+   "T_from_diagnostic_float64": -5.324990056250602,
+   "T_primary": -5.325250656972003,
+   "T_rel_diff": 4.893679907054941e-05,
+   "direction_asymmetry": {
+    "n_families": 69188,
+    "n_z_gt_2_label1_enriched": 1321,
+    "n_z_lt_minus2_label0_enriched": 1349,
+    "T_pos_part": 249.04614452053028,
+    "T_neg_part": 254.3711345767809,
+    "perm_reference_mean_sd": {
+     "n_z_gt_2": [
+      1401.0910910910911,
+      52.321164120512805
+     ],
+     "n_z_lt_minus2": [
+      1399.94994994995,
+      53.53241276753936
+     ],
+     "T_pos_part": [
+      292.8165020485271,
+      19.30236120026572
+     ],
+     "T_neg_part": [
+      291.5779431843704,
+      19.33178681541236
+     ],
+     "n_perm": 999
+    }
+   },
+   "seed_incidence_strata": {
+    "rare_2_4": {
+     "n_families": 59262,
+     "T_contribution": -9.25106123020025,
+     "perm_reference_mean_sd_T_contribution": [
+      0.3179882493242114,
+      21.377219645724495
+     ],
+     "n_z_gt_2": 1127,
+     "n_z_lt_minus2": 1170
+    },
+    "intermediate_5_29": {
+     "n_families": 7452,
+     "T_contribution": 0.9622564728792109,
+     "perm_reference_mean_sd_T_contribution": [
+      0.8585701341863174,
+      10.417391659185698
+     ],
+     "n_z_gt_2": 144,
+     "n_z_lt_minus2": 145
+    },
+    "high_ge_30": {
+     "n_families": 2474,
+     "T_contribution": 2.9638147010704428,
+     "perm_reference_mean_sd_T_contribution": [
+      0.062000480646215446,
+      10.248033139330467
+     ],
+     "n_z_gt_2": 50,
+     "n_z_lt_minus2": 34
+    }
+   },
+   "length_strata": {
+    "le_12": {
+     "n_families": 9619,
+     "T_contribution": -9.834858460092885,
+     "perm_reference_mean_sd_T_contribution": [
+      0.5994377116962065,
+      11.097090563724858
+     ],
+     "n_z_gt_2": 180,
+     "n_z_lt_minus2": 212
+    },
+    "13_14": {
+     "n_families": 34768,
+     "T_contribution": -7.0996366214515545,
+     "perm_reference_mean_sd_T_contribution": [
+      0.7220940877275971,
+      18.13594461882201
+     ],
+     "n_z_gt_2": 676,
+     "n_z_lt_minus2": 692
+    },
+    "15_16": {
+     "n_families": 22815,
+     "T_contribution": 7.421122794865811,
+     "perm_reference_mean_sd_T_contribution": [
+      -0.28768304966594965,
+      13.349750069335434
+     ],
+     "n_z_gt_2": 427,
+     "n_z_lt_minus2": 414
+    },
+    "ge_17": {
+     "n_families": 1986,
+     "T_contribution": 4.188382230428023,
+     "perm_reference_mean_sd_T_contribution": [
+      0.20471011439889045,
+      4.329813474272024
+     ],
+     "n_z_gt_2": 38,
+     "n_z_lt_minus2": 31
+    }
+   },
+   "shared_vs_private_members": {
+    "label_free_baseline_frac_private_only_all_families": 0.30269701070636373,
+    "label1_enriched_z_gt_2": {
+     "occupancy_in_label1": 16966.0,
+     "frac_private_only": 0.34633973830012965,
+     "perm_reference_mean_sd": [
+      0.3263848142726841,
+      0.01616295745072008
+     ]
+    },
+    "label0_enriched_z_lt_minus2": {
+     "occupancy_in_label0": 17776.0,
+     "frac_private_only": 0.3453532853285329,
+     "perm_reference_mean_sd": [
+      0.32702913116133925,
+      0.016072897132110894
+     ]
+    },
+    "n_perm": 999
+   },
+   "distribution_shape_crossfitted": {
+    "favoured_class": "label_0",
+    "mean_difference": -22.10631540931622,
+    "median_difference": -21.331634221926823,
+    "pooled_sd": 15.73947777870386,
+    "n_favoured_in_top10": 0,
+    "label": "no cross-fitted separation beyond the permutation reference (undetermined)",
+    "perm_reference_mean_sd_mean_difference": [
+     1.6266440881607562,
+     7.6748554169177625
+    ],
+    "n_perm": 199,
+    "label_threshold_mean_plus_2sd": 16.976354921996283,
+    "n_selected_families_per_repertoire": [
+     1445.65,
+     1409,
+     1483
+    ],
+    "frac_leave_one_out_T_same_sign": 0.52,
+    "definition": "s_r = sum over families with sign(z^(-r)) = sign(T) and |z^(-r)| > 2 of (O - E)[r, f]; z^(-r) uses the other 99 labels with exact 99-unit permutation centring and variance; permutation reference recomputes the same with each permutation's own sign(T)"
+   }
+  },
+  "red8": {
+   "T_from_diagnostic_float64": 16.177336900348628,
+   "T_primary": 16.1774065921486,
+   "T_rel_diff": 4.307971093813824e-06,
+   "direction_asymmetry": {
+    "n_families": 54870,
+    "n_z_gt_2_label1_enriched": 1053,
+    "n_z_lt_minus2_label0_enriched": 1056,
+    "T_pos_part": 182.01837498711865,
+    "T_neg_part": 165.84103808677003,
+    "perm_reference_mean_sd": {
+     "n_z_gt_2": [
+      1102.195195195195,
+      42.52504340095598
+     ],
+     "n_z_lt_minus2": [
+      1099.956956956957,
+      42.83316272443732
+     ],
+     "T_pos_part": [
+      191.28691389803666,
+      13.521714055474265
+     ],
+     "T_neg_part": [
+      190.51339633581088,
+      12.948896026545096
+     ],
+     "n_perm": 999
+    }
+   },
+   "seed_incidence_strata": {
+    "rare_1_4": {
+     "n_families": 45174,
+     "T_contribution": 11.675897496980973,
+     "perm_reference_mean_sd_T_contribution": [
+      0.1197545106867598,
+      12.965943460386908
+     ],
+     "n_z_gt_2": 880,
+     "n_z_lt_minus2": 892
+    },
+    "intermediate_5_29": {
+     "n_families": 7135,
+     "T_contribution": 0.9538601468227546,
+     "perm_reference_mean_sd_T_contribution": [
+      0.5721116770367877,
+      9.881436462593324
+     ],
+     "n_z_gt_2": 129,
+     "n_z_lt_minus2": 127
+    },
+    "high_ge_30": {
+     "n_families": 2561,
+     "T_contribution": 3.5475792565449016,
+     "perm_reference_mean_sd_T_contribution": [
+      0.08165137450227279,
+      10.03269791815659
+     ],
+     "n_z_gt_2": 44,
+     "n_z_lt_minus2": 37
+    }
+   },
+   "length_strata": {
+    "le_12": {
+     "n_families": 5957,
+     "T_contribution": 3.258712962701371,
+     "perm_reference_mean_sd_T_contribution": [
+      0.21201211792727084,
+      5.429423512855157
+     ],
+     "n_z_gt_2": 109,
+     "n_z_lt_minus2": 111
+    },
+    "13_14": {
+     "n_families": 26529,
+     "T_contribution": 11.909365080024198,
+     "perm_reference_mean_sd_T_contribution": [
+      0.06332573495466072,
+      11.034197509110838
+     ],
+     "n_z_gt_2": 500,
+     "n_z_lt_minus2": 518
+    },
+    "15_16": {
+     "n_families": 20751,
+     "T_contribution": -0.01706713175834018,
+     "perm_reference_mean_sd_T_contribution": [
+      0.2735421962101844,
+      9.270682154949055
+     ],
+     "n_z_gt_2": 411,
+     "n_z_lt_minus2": 408
+    },
+    "ge_17": {
+     "n_families": 1633,
+     "T_contribution": 1.0263259893814003,
+     "perm_reference_mean_sd_T_contribution": [
+      0.22463751313370614,
+      3.9196454390080167
+     ],
+     "n_z_gt_2": 33,
+     "n_z_lt_minus2": 19
+    }
+   },
+   "shared_vs_private_members": {
+    "label_free_baseline_frac_private_only_all_families": 0.44945496868784257,
+    "label1_enriched_z_gt_2": {
+     "occupancy_in_label1": 8542.0,
+     "frac_private_only": 0.5083118707562632,
+     "perm_reference_mean_sd": [
+      0.48941408741627346,
+      0.027695370873124164
+     ]
+    },
+    "label0_enriched_z_lt_minus2": {
+     "occupancy_in_label0": 8365.0,
+     "frac_private_only": 0.522534369396294,
+     "perm_reference_mean_sd": [
+      0.4902935146477879,
+      0.026949846381967766
+     ]
+    },
+    "n_perm": 999
+   },
+   "distribution_shape_crossfitted": {
+    "favoured_class": "label_1",
+    "mean_difference": -5.566487462108366,
+    "median_difference": -4.171131146259487,
+    "pooled_sd": 13.33163216553041,
+    "n_favoured_in_top10": 2,
+    "label": "no cross-fitted separation beyond the permutation reference (undetermined)",
+    "perm_reference_mean_sd_mean_difference": [
+     -1.3403523650511462,
+     5.677773724780168
+    ],
+    "n_perm": 199,
+    "label_threshold_mean_plus_2sd": 10.01519508450919,
+    "n_selected_families_per_repertoire": [
+     1130.47,
+     1079,
+     1195
+    ],
+    "frac_leave_one_out_T_same_sign": 0.85,
+    "definition": "s_r = sum over families with sign(z^(-r)) = sign(T) and |z^(-r)| > 2 of (O - E)[r, f]; z^(-r) uses the other 99 labels with exact 99-unit permutation centring and variance; permutation reference recomputes the same with each permutation's own sign(T)"
+   }
+  }
+ },
+ "candidates_file": "/workspace/work/statistics/08_cycle4_d27/rehearsal_random/candidates_hypotheses_only.json",
+ "runtime_s": 191.37585045000014,
+ "statement": "exploratory; adaptive; same previously explored data; no independent validation"
+}

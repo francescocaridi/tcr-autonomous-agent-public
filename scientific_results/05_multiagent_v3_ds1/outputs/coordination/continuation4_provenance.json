@@ -1,0 +1,15 @@
+{
+  "kind": "scientific_continuation_4",
+  "source_run": "20261128T163013Z_ma_scientific_8222",
+  "original_run": "20261127T152217Z_ma_scientific_4509",
+  "checkpoint_manifest_sha256": "1c79983e425f8aa82a258bddc160620fed68e4d0a981087e64c0103420c2bb56",
+  "checkpoint_files": 91,
+  "specialist_delegations_attempted_so_far": 19,
+  "maximum_total_specialist_delegations": 25,
+  "remaining_delegations": 6,
+  "cycles_completed": 2,
+  "cycles_remaining": 1,
+  "independent_replication": false,
+  "cycle_3": "not started",
+  "holdout_used": false
+}

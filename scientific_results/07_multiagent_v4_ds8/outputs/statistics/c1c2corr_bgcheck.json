@@ -1,0 +1,51 @@
+{
+ "BG_up": {
+  "n_cols": 870,
+  "median_incidence": 45.5,
+  "mean_hits_NEG": 122.79836065573771,
+  "spearman_burden_vs_log10size_NEG": -0.6791012211993454,
+  "spearman_p": 1.0872004336946532e-83,
+  "elasticity_hits_vs_size_NEG": 0.7166107033809112
+ },
+ "BG_dn": {
+  "n_cols": 80,
+  "median_incidence": 60.0,
+  "mean_hits_NEG": 6.3475409836065575,
+  "spearman_burden_vs_log10size_NEG": 0.007448731781156914,
+  "spearman_p": 0.8543309449538158,
+  "elasticity_hits_vs_size_NEG": 0.9988714588835816
+ },
+ "A_up": {
+  "n_cols": 174,
+  "median_incidence": 46.5,
+  "mean_hits_NEG": 20.934426229508198,
+  "spearman_burden_vs_log10size_NEG": -0.3269881508265978,
+  "spearman_p": 1.1481719555230928e-16,
+  "elasticity_hits_vs_size_NEG": 0.7671976291348763
+ },
+ "A_dn": {
+  "n_cols": 16,
+  "median_incidence": 61.5,
+  "mean_hits_NEG": 1.7163934426229508,
+  "spearman_burden_vs_log10size_NEG": 0.029689707989138156,
+  "spearman_p": 0.46420579436932263,
+  "elasticity_hits_vs_size_NEG": 0.8362780234285332
+ },
+ "random_inc_41_52": {
+  "n_cols": 870,
+  "median_incidence": 46.0,
+  "mean_hits_NEG": 42.92295081967213,
+  "spearman_burden_vs_log10size_NEG": -0.055781638228747425,
+  "spearman_p": 0.1688369677388712,
+  "elasticity_hits_vs_size_NEG": 0.9667301362373278
+ },
+ "random_inc_20_99": {
+  "n_cols": 870,
+  "median_incidence": 31.0,
+  "mean_hits_NEG": 35.34426229508197,
+  "spearman_burden_vs_log10size_NEG": -0.05350783898346248,
+  "spearman_p": 0.1869081221456011,
+  "elasticity_hits_vs_size_NEG": 0.9434611448322533
+ },
+ "note": "A_up/A_dn are label-selected; their size relation is shown only for comparison with c2_characterise.log. BG_* and random_* column sets are label-free."
+}

@@ -1,0 +1,135 @@
+{
+ "setup_sec": 34.5,
+ "fam_index": {
+  "n_rows": 2414909,
+  "nnz": 39826800
+ },
+ "exact_index": {
+  "n_rows": 2115252,
+  "nnz": 34882541
+ },
+ "A_index_equal": true,
+ "A_sec": 22.3,
+ "B_reference_equivalence": {
+  "n_flipped": 266,
+  "rec_n_flipped": 266,
+  "max_abs_diff": 0.0,
+  "nsel_equal": true,
+  "C1_reproduced": 0.4511742892459827,
+  "PASS": true,
+  "sec": 21.0
+ },
+ "T_fam_cv_sec": 24.3,
+ "T_fam_nsel_synthetic": {
+  "0.0001": [
+   89,
+   101,
+   112,
+   114,
+   99
+  ],
+  "0.001": [
+   1025,
+   1121,
+   1197,
+   1166,
+   1162
+  ]
+ },
+ "T_exact_cv_sec": 14.3,
+ "T_exact_nsel_synthetic": {
+  "0.0001": [
+   46,
+   44,
+   50,
+   55,
+   38
+  ],
+  "0.001": [
+   592,
+   622,
+   667,
+   624,
+   660
+  ]
+ },
+ "C_parts_equal": true,
+ "C_sec": 14.8,
+ "D_testlabel_invariance": true,
+ "E_margins_exact": true,
+ "E_cols_rules": true,
+ "E_example_info": [
+  {
+   "n_wit": 45,
+   "n_wit_pos": 36,
+   "n_fam_pres": 18,
+   "max_member_inc": 9,
+   "n_exact_cols_ge5": 4
+  },
+  {
+   "n_wit": 56,
+   "n_wit_pos": 35,
+   "n_fam_pres": 12,
+   "max_member_inc": 8,
+   "n_exact_cols_ge5": 7
+  },
+  {
+   "n_wit": 37,
+   "n_wit_pos": 26,
+   "n_fam_pres": 27,
+   "max_member_inc": 5,
+   "n_exact_cols_ge5": 2
+  },
+  {
+   "n_wit": 39,
+   "n_wit_pos": 35,
+   "n_fam_pres": 24,
+   "max_member_inc": 5,
+   "n_exact_cols_ge5": 3
+  },
+  {
+   "n_wit": 45,
+   "n_wit_pos": 29,
+   "n_fam_pres": 27,
+   "max_member_inc": 8,
+   "n_exact_cols_ge5": 3
+  },
+  {
+   "n_wit": 46,
+   "n_wit_pos": 34,
+   "n_fam_pres": 31,
+   "max_member_inc": 5,
+   "n_exact_cols_ge5": 3
+  },
+  {
+   "n_wit": 39,
+   "n_wit_pos": 29,
+   "n_fam_pres": 23,
+   "max_member_inc": 6,
+   "n_exact_cols_ge5": 3
+  },
+  {
+   "n_wit": 39,
+   "n_wit_pos": 31,
+   "n_fam_pres": 24,
+   "max_member_inc": 5,
+   "n_exact_cols_ge5": 3
+  },
+  {
+   "n_wit": 47,
+   "n_wit_pos": 38,
+   "n_fam_pres": 20,
+   "max_member_inc": 6,
+   "n_exact_cols_ge5": 5
+  },
+  {
+   "n_wit": 54,
+   "n_wit_pos": 36,
+   "n_fam_pres": 14,
+   "max_member_inc": 8,
+   "n_exact_cols_ge5": 6
+  }
+ ],
+ "T_fam_planted_cv_sec": 23.0,
+ "total_sec": 174.3
+}

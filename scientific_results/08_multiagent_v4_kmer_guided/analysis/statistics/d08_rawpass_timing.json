@@ -1,0 +1,14 @@
+{
+ "mode": "timing",
+ "n_files": 10,
+ "seconds": 1.6,
+ "per_file_mean_s": 0.16386525630950927,
+ "per_file_max_s": 0.38359570503234863,
+ "n_mismatch_unique_vs_D02": 0,
+ "n_mismatch_weighted_vs_D02": 0,
+ "mismatch_rows_unique": [],
+ "mismatch_rows_weighted": [],
+ "n_rows_total": 1026342,
+ "n_tmpl_le0_total": 0,
+ "end": "2026-12-11T02:27:43"
+}

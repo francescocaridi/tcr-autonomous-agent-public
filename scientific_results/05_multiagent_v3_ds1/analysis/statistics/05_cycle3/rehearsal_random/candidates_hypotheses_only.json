@@ -1,0 +1,747 @@
+{
+ "caveat": "Hypotheses only. Label-free within-repertoire Hamming-1 clusters (size>=3, ranked by excess over LOO expectation) from the 10 highest-scoring repertoires of the higher class on the leading component. Not individually tested; may be technical error stars; no external database queries.",
+ "forced_rehearsal": true,
+ "leading_component": "g_ind1",
+ "class": "label_1",
+ "repertoires": {
+  "76f892d157f883fad1fcf16440ca3660": [
+   {
+    "size": 10,
+    "edges": 9,
+    "excess": 4.483949783002686,
+    "star": false,
+    "junctions": [
+     "CASDSGNTEAFF",
+     "CASPLGGTEAFF",
+     "CASSEGGHEAFF",
+     "CASSEGGTEAFF",
+     "CASSEGNTEAFF",
+     "CASSLGDTEAFF",
+     "CASSLGGTEAFF",
+     "CASSLYDTEAFF",
+     "CASSSGNTEAFF",
+     "CASSSMNTEAFF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.599178321478926,
+    "star": false,
+    "junctions": [
+     "CASSIRQGADTQYF",
+     "CASSIRQGAETQYF",
+     "CASSIRQGSDTQYF",
+     "CASSVRQGSDTQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.5210155346456444,
+    "star": true,
+    "junctions": [
+     "CASSPQTMNTEAFF",
+     "CASSQNTMNTEAFF",
+     "CASSQQNMNTEAFF",
+     "CASSQQTMNTEAFF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 4,
+    "excess": 3.162879927624603,
+    "star": false,
+    "junctions": [
+     "CASSLDRGELFF",
+     "CASSLPQGELFF",
+     "CASSLPRGELFF",
+     "CASSLQRGELFF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 5,
+    "excess": 2.964033656980262,
+    "star": false,
+    "junctions": [
+     "CASSEGRYNEQFF",
+     "CASSPGGYNEQFF",
+     "CASSPGHYNEQFF",
+     "CASSPGRNNEQFF",
+     "CASSPGRYNEQFF"
+    ]
+   }
+  ],
+  "d3315209674aac00c17b89367a671949": [
+   {
+    "size": 12,
+    "edges": 13,
+    "excess": 4.113008741078716,
+    "star": false,
+    "junctions": [
+     "CASGLGRGYEQYF",
+     "CASSLAKSYEQYF",
+     "CASSLARSYEQYF",
+     "CASSLDKSYEQYF",
+     "CASSLFRSYEQYF",
+     "CASSLGRGHEQYF",
+     "CASSLGRGYEQYF",
+     "CASSLGRPYEQYF",
+     "CASSLGRSYEQYF",
+     "CASSLGTSYEQYF",
+     "CASSLGTTYEQYF",
+     "CASSPGTTYEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.675803717325204,
+    "star": true,
+    "junctions": [
+     "CASSAGPPSSYEQYF",
+     "CASSLGPPSSYEQYF",
+     "CASSLGPPSWYEQYF",
+     "CASSLGRPSSYEQYF"
+    ]
+   },
+   {
+    "size": 8,
+    "edges": 7,
+    "excess": 3.650002749358432,
+    "star": false,
+    "junctions": [
+     "CASSAGGAAYEQYF",
+     "CASSAGGLAYEQYF",
+     "CASSAGGLSYEQYF",
+     "CASSAGGPSYEQYF",
+     "CASSGGGLAYEQYF",
+     "CASSPGGPSYEQYF",
+     "CASSRGGASYEQYF",
+     "CASSRGGLSYEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.5979838824179886,
+    "star": false,
+    "junctions": [
+     "CASSAEAYNSPLHF",
+     "CASSAGARNSPLHF",
+     "CASSAGAYNSPLHF",
+     "CASSSGARNSPLHF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.321744083111813,
+    "star": false,
+    "junctions": [
+     "CASSPTDGITEAFF",
+     "CASSPTGGITEAFF",
+     "CASSPTGGYTEAFF",
+     "CASSPTGRYTEAFF"
+    ]
+   }
+  ],
+  "1c379d4c42fabedc505d187ed9b20537": [
+   {
+    "size": 11,
+    "edges": 10,
+    "excess": 6.138744688748193,
+    "star": false,
+    "junctions": [
+     "CASRPSGGGYEQYF",
+     "CASSLAGGRYEQYF",
+     "CASSLPAGGYEQYF",
+     "CASSLPGGGYEQYF",
+     "CASSLPGGTYEQYF",
+     "CASSLPGVGYEQYF",
+     "CASSLSGGGYEQYF",
+     "CASSLSGGRYEQYF",
+     "CASSPAGGGYEQYF",
+     "CASSPAGGTYEQYF",
+     "CASSPSGGGYEQYF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 4,
+    "excess": 4.207654623825874,
+    "star": false,
+    "junctions": [
+     "CASSAAADTQYF",
+     "CASSAAVDTQYF",
+     "CASSARVDTQYF",
+     "CASSIAADTQYF",
+     "CASSIATDTQYF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 4,
+    "excess": 3.677766044701454,
+    "star": false,
+    "junctions": [
+     "CAASSGTEAFF",
+     "CASSSGMEAFF",
+     "CASSSGTEAFF",
+     "CASSSTTEAFF",
+     "CASSVTTEAFF"
+    ]
+   },
+   {
+    "size": 6,
+    "edges": 5,
+    "excess": 3.573642155832536,
+    "star": false,
+    "junctions": [
+     "CASSEGPNTEAFF",
+     "CASSEGTKTEAFF",
+     "CASSEGTNTEAFF",
+     "CASSIGPNTEAFF",
+     "CASSIGQNTEAFF",
+     "CASSISQNTEAFF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.504900368630336,
+    "star": true,
+    "junctions": [
+     "CASSEGGSLNTEAFF",
+     "CASSPEGSLNTEAFF",
+     "CASSPGGSLNTEAFF",
+     "CASSPGQSLNTEAFF"
+    ]
+   }
+  ],
+  "aeb8b0f1433f10cd6b75a36225e53e70": [
+   {
+    "size": 10,
+    "edges": 11,
+    "excess": 5.242249234689682,
+    "star": false,
+    "junctions": [
+     "CASSETSGVYEQYF",
+     "CASSLAEGPYEQYF",
+     "CASSLASGAYEQYF",
+     "CASSLASGDYEQYF",
+     "CASSLASGPYEQYF",
+     "CASSLTGGAYEQYF",
+     "CASSLTGNAYEQYF",
+     "CASSLTSGAYEQYF",
+     "CASSLTSGVYEQYF",
+     "CASSLVSGAYEQYF"
+    ]
+   },
+   {
+    "size": 10,
+    "edges": 10,
+    "excess": 5.036653237279635,
+    "star": false,
+    "junctions": [
+     "CASNLGGTEAFF",
+     "CASNLRGTEAFF",
+     "CASSLGDTEAFF",
+     "CASSLGGTEAFF",
+     "CASSPGDTEAFF",
+     "CASSSGGTEAFF",
+     "CASSSGRTEAFF",
+     "CASSWGGTEAFF",
+     "CASSWGHQEAFF",
+     "CASSWGHTEAFF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 4,
+    "excess": 3.9529662818519213,
+    "star": false,
+    "junctions": [
+     "CASSGAGYTEAFF",
+     "CASSLAGYTEAFF",
+     "CASSLAGYYEAFF",
+     "CASSLRGYTEAFF",
+     "CASSLRHYTEAFF"
+    ]
+   },
+   {
+    "size": 9,
+    "edges": 10,
+    "excess": 3.5927878150265125,
+    "star": false,
+    "junctions": [
+     "CASSETGGYEQYF",
+     "CASSGRGGYEQYF",
+     "CASSGTGGDEQYF",
+     "CASSGTGGYEQYF",
+     "CASSGTGSYEQYF",
+     "CASSGTGVYEQYF",
+     "CASSPRGGYEQYF",
+     "CASSQTGGYEQYF",
+     "CASSVTGSYEQYF"
+    ]
+   },
+   {
+    "size": 6,
+    "edges": 5,
+    "excess": 3.563963816882871,
+    "star": false,
+    "junctions": [
+     "CASGLGGNTIYF",
+     "CASGYGGNTIYF",
+     "CASSLDGNTIYF",
+     "CASSLGGNTIYF",
+     "CASSLGKNTIYF",
+     "CASSMGGNTIYF"
+    ]
+   }
+  ],
+  "3fab1f10ed1d95e9aa469cccb478daef": [
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.4759019986538555,
+    "star": false,
+    "junctions": [
+     "CASSSDLRTEAFF",
+     "CASSSDSGTEAFF",
+     "CASSSDSRTEAFF",
+     "CASSSRSGTEAFF"
+    ]
+   },
+   {
+    "size": 6,
+    "edges": 6,
+    "excess": 3.071321808305476,
+    "star": false,
+    "junctions": [
+     "CASSLGGDEQFF",
+     "CASSLGGGEQFF",
+     "CASSLGGVEQFF",
+     "CASSLGRGEQFF",
+     "CASSLIQGEQFF",
+     "CASSLIRGEQFF"
+    ]
+   },
+   {
+    "size": 9,
+    "edges": 10,
+    "excess": 2.9925600504018224,
+    "star": false,
+    "junctions": [
+     "CASSLAGRGYEQYF",
+     "CASSLFGGGYEQYF",
+     "CASSLRGGDYEQYF",
+     "CASSLRGGGYEQYF",
+     "CASSLRGGSYEQYF",
+     "CASSLRGRGYEQYF",
+     "CASSLSGGGYEQYF",
+     "CASSLWGDSYEQYF",
+     "CASSLWGGSYEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 2.820051836195365,
+    "star": false,
+    "junctions": [
+     "CASSMGQGEQFF",
+     "CASSSGQGEQFF",
+     "CASSSGWGEQFF",
+     "CASSSMWGEQFF"
+    ]
+   },
+   {
+    "size": 7,
+    "edges": 7,
+    "excess": 2.781502276478676,
+    "star": false,
+    "junctions": [
+     "CASSDRGEQYF",
+     "CASSGANEQYF",
+     "CASSGQTEQYF",
+     "CASSGRGEQYF",
+     "CASSGRNEQYF",
+     "CASSGRTEQYF",
+     "CASSLRTEQYF"
+    ]
+   }
+  ],
+  "4358c9cdee297ceaddbbde84be619f4d": [
+   {
+    "size": 6,
+    "edges": 6,
+    "excess": 4.79364499605409,
+    "star": false,
+    "junctions": [
+     "CASSPGLGNEKLFF",
+     "CASSPGQGNEKLFF",
+     "CASSSGQGHEKLFF",
+     "CASSSGQGNEKLFF",
+     "CASSSLQGNEKLFF",
+     "CASSSQQGNEKLFF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.367258253035286,
+    "star": false,
+    "junctions": [
+     "CASSPRTGLSYEQYF",
+     "CASSPRTGNSYEQYF",
+     "CASSPVTGNSYEQYF",
+     "CASSSRTGLSYEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.2486401776049707,
+    "star": false,
+    "junctions": [
+     "CASSLGGGGGEQYF",
+     "CASSLGGQGGEQYF",
+     "CASSLTGGGGEQYF",
+     "CASSLTGGLGEQYF"
+    ]
+   },
+   {
+    "size": 9,
+    "edges": 9,
+    "excess": 3.210547843684296,
+    "star": false,
+    "junctions": [
+     "CASSDRGGSYEQYF",
+     "CASSLLGGSYEQYF",
+     "CASSLLGLSYEQYF",
+     "CASSLRGGDYEQYF",
+     "CASSLRGGGYEQYF",
+     "CASSLRGGSYEQYF",
+     "CASSLSGGGYEQYF",
+     "CASSLSSGGYEQYF",
+     "CASSLSSGIYEQYF"
+    ]
+   },
+   {
+    "size": 7,
+    "edges": 7,
+    "excess": 3.170803771335144,
+    "star": false,
+    "junctions": [
+     "CASNRGGSTDTQYF",
+     "CASSFGGRTDTQYF",
+     "CASSFGGSTDTQYF",
+     "CASSREGSTDTQYF",
+     "CASSREGTTDTQYF",
+     "CASSRGGSTDTQYF",
+     "CASSRRGSTDTQYF"
+    ]
+   }
+  ],
+  "a7ad7708ceb383d51c848659661b2da0": [
+   {
+    "size": 4,
+    "edges": 6,
+    "excess": 3.852038465334868,
+    "star": false,
+    "junctions": [
+     "CATGLAGATDTQYF",
+     "CATGLAGDTDTQYF",
+     "CATGLAGITDTQYF",
+     "CATGLAGSTDTQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.80485460656244,
+    "star": false,
+    "junctions": [
+     "CASSLGGAADEQYF",
+     "CASSLQGAADEQYF",
+     "CASSLQGAAHEQYF",
+     "CASSYGGAADEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.600418415880373,
+    "star": false,
+    "junctions": [
+     "CASSSGQDGSYEQYF",
+     "CASSSGQGGIYEQYF",
+     "CASSSGQGGSYEQYF",
+     "CASSSGRDGSYEQYF"
+    ]
+   },
+   {
+    "size": 8,
+    "edges": 10,
+    "excess": 3.556756962257097,
+    "star": false,
+    "junctions": [
+     "CASSLFGGNTEAFF",
+     "CASSLGGGNTEAFF",
+     "CASSLGGKNTEAFF",
+     "CASSLGVGNTEAFF",
+     "CASSLTGGNTEAFF",
+     "CASSLTGMNTEAFF",
+     "CASSLVGGLTEAFF",
+     "CASSLVGGNTEAFF"
+    ]
+   },
+   {
+    "size": 8,
+    "edges": 7,
+    "excess": 3.5112397089579845,
+    "star": false,
+    "junctions": [
+     "CASSLAGVDEQYF",
+     "CASSLAGVYEQYF",
+     "CASSLEGQYEQYF",
+     "CASSLEGVYEQYF",
+     "CASSSEGLYEQYF",
+     "CASSSEGVYEQYF",
+     "CASSSGGLYEQYF",
+     "CASTLAGVYEQYF"
+    ]
+   }
+  ],
+  "b0eb0e2608abc7c36995db192dc9db1c": [
+   {
+    "size": 8,
+    "edges": 9,
+    "excess": 3.472476422836248,
+    "star": false,
+    "junctions": [
+     "CASSAGGTQYF",
+     "CASSAGKTQYF",
+     "CASSHGETQYF",
+     "CASSLEETQYF",
+     "CASSLGETQYF",
+     "CASSLGKTQYF",
+     "CASSLYETQYF",
+     "CASSMGETQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 3,
+    "excess": 3.3928986676150577,
+    "star": true,
+    "junctions": [
+     "CASSERAGNEQYF",
+     "CASSLRAGNEQYF",
+     "CASSLRAGWEQYF",
+     "CASSLRDGNEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 6,
+    "excess": 3.3751150164121255,
+    "star": false,
+    "junctions": [
+     "CASRADGNYGYTF",
+     "CASRPDGNYGYTF",
+     "CASRSDGNYGYTF",
+     "CASRWDGNYGYTF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 5,
+    "excess": 3.2840439118530487,
+    "star": false,
+    "junctions": [
+     "CASSPGGGSGNTIYF",
+     "CASSPGGPSGNTIYF",
+     "CASSPGGSSGNTIYF",
+     "CASSPGSSSGNTIYF",
+     "CASSPQGGSGNTIYF"
+    ]
+   },
+   {
+    "size": 6,
+    "edges": 5,
+    "excess": 3.1098152224432747,
+    "star": false,
+    "junctions": [
+     "CASSARNEQFF",
+     "CASSAVNEQFF",
+     "CASSDRDEQFF",
+     "CASSLRDEQFF",
+     "CASSLRNEQFF",
+     "CASSLSDEQFF"
+    ]
+   }
+  ],
+  "b541ea56638c7705c3b22ab0ec6d76f6": [
+   {
+    "size": 6,
+    "edges": 6,
+    "excess": 4.100661185752763,
+    "star": false,
+    "junctions": [
+     "CASSGGGFGNTIYF",
+     "CASSLEGFGNTIYF",
+     "CASSLGGFGNTIYF",
+     "CASSLSGFGNTIYF",
+     "CASSLSGSGNTIYF",
+     "CASSYSGSGNTIYF"
+    ]
+   },
+   {
+    "size": 10,
+    "edges": 10,
+    "excess": 3.8581598866471127,
+    "star": false,
+    "junctions": [
+     "CASSGGAAYEQYF",
+     "CASSLFRSYEQYF",
+     "CASSLGAAYEQYF",
+     "CASSLGAIYEQYF",
+     "CASSLGANYEQYF",
+     "CASSLGGSYEQYF",
+     "CASSLGRAYEQYF",
+     "CASSLGRSYEQYF",
+     "CASSLGWIYEQYF",
+     "CASSVGRSYEQYF"
+    ]
+   },
+   {
+    "size": 7,
+    "edges": 6,
+    "excess": 3.8124218840866844,
+    "star": false,
+    "junctions": [
+     "CASSQGQGDQPQHF",
+     "CASSQGQHNQPQHF",
+     "CASSQGQSDQPQHF",
+     "CASSQGQSNQPQHF",
+     "CASSQGYSNQPQHF",
+     "CASSSGYSNQPQHF",
+     "CASSSVYSNQPQHF"
+    ]
+   },
+   {
+    "size": 9,
+    "edges": 10,
+    "excess": 3.5806164438540264,
+    "star": false,
+    "junctions": [
+     "CASSPGGGYGYTF",
+     "CASSPGGNYGFTF",
+     "CASSPGGNYGYTF",
+     "CASSPGGPYGYTF",
+     "CASSPKGGYGYTF",
+     "CASSPMGGYGYTF",
+     "CASSTGGGYGYTF",
+     "CASSVGGNYGYTF",
+     "CATSPGGNYGYTF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 4,
+    "excess": 3.237530050005942,
+    "star": false,
+    "junctions": [
+     "CASSLAATNEKLFF",
+     "CASSLDATNEKLFF",
+     "CASSLRATNEKLFF",
+     "CASSNRATNEKLFF"
+    ]
+   }
+  ],
+  "079345f519c73836595374e2033ad926": [
+   {
+    "size": 9,
+    "edges": 8,
+    "excess": 6.7979151889254705,
+    "star": false,
+    "junctions": [
+     "CASRYGLANEQFF",
+     "CASSEGLANEQFF",
+     "CASSPGAHNEQFF",
+     "CASSPGPHNEQFF",
+     "CASSRGLHNEQFF",
+     "CASSRGLTNEQFF",
+     "CASSYGAHNEQFF",
+     "CASSYGLANEQFF",
+     "CASSYGLHNEQFF"
+    ]
+   },
+   {
+    "size": 15,
+    "edges": 15,
+    "excess": 5.051028922133568,
+    "star": false,
+    "junctions": [
+     "CASGLARSYEQYF",
+     "CASSDGQSYEQYF",
+     "CASSDGTSYEQYF",
+     "CASSLARSYEQYF",
+     "CASSLASSYEQYF",
+     "CASSLERAYEQYF",
+     "CASSLFRSYEQYF",
+     "CASSLGRAYEQYF",
+     "CASSLGRSYEQYF",
+     "CASSLGTSYEQYF",
+     "CASSLGTTYEQYF",
+     "CASSLRSSYEQYF",
+     "CASSLSTSYEQYF",
+     "CASSPGTTYEQYF",
+     "CASSTGRAYEQYF"
+    ]
+   },
+   {
+    "size": 4,
+    "edges": 4,
+    "excess": 3.5786372557784993,
+    "star": false,
+    "junctions": [
+     "CASSPGRGHTGELFF",
+     "CASSPGRGVTGELFF",
+     "CASSPGRGYTGELFF",
+     "CASSPGTGYTGELFF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 4,
+    "excess": 3.57405790559135,
+    "star": false,
+    "junctions": [
+     "CASSLGQGGYGYTF",
+     "CASSLGTGAYGYTF",
+     "CASSLGTGGYGYTF",
+     "CASSLGTVAYGYTF",
+     "CASSLGVVAYGYTF"
+    ]
+   },
+   {
+    "size": 5,
+    "edges": 5,
+    "excess": 3.5398968295890323,
+    "star": false,
+    "junctions": [
+     "CASRLSGNEQFF",
+     "CASSLDGNEQFF",
+     "CASSLDGQEQFF",
+     "CASSLDGVEQFF",
+     "CASSLSGNEQFF"
+    ]
+   }
+  ]
+ }
+}

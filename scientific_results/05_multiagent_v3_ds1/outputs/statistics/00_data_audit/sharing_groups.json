@@ -1,0 +1,121 @@
+{
+  "labels_used": false,
+  "strong_sharing_graph_O_over_E_gt2": {
+    "density": 0.16343434343434343,
+    "transitivity": 0.1487761958086706,
+    "transitivity_over_density": 0.9103117048861799,
+    "strong_partners_per_repertoire": {
+      "min": 11,
+      "q25": 15.0,
+      "median": 16.0,
+      "q75": 18.0,
+      "max": 21
+    },
+    "n_isolated_repertoires": 0
+  },
+  "n_residual_eigenvalues_above_null_max": 38,
+  "null_max_top_eigenvalue": 20.3364033226671,
+  "residual_eigenvalues_desc_top12": [
+    105.51028008697374,
+    100.20971571410753,
+    93.91615622971047,
+    87.90163925198362,
+    86.49424620073238,
+    85.70520755153156,
+    84.54210734607055,
+    81.8396149796747,
+    77.54814632558677,
+    74.36938942100143,
+    72.58887622335524,
+    68.45776075685197
+  ],
+  "hierarchical_average_linkage_neglog_OE": {
+    "2": {
+      "cluster_sizes": [
+        68,
+        32
+      ],
+      "mean_O_over_E_within": 1.095419129824381,
+      "mean_O_over_E_between": 0.8780413143944513,
+      "frac_pairs_within": 0.5604040404040403
+    },
+    "3": {
+      "cluster_sizes": [
+        68,
+        17,
+        15
+      ],
+      "mean_O_over_E_within": 1.1144683651444918,
+      "mean_O_over_E_between": 0.8811043827462705,
+      "frac_pairs_within": 0.5088888888888888
+    },
+    "4": {
+      "cluster_sizes": [
+        34,
+        34,
+        17,
+        15
+      ],
+      "mean_O_over_E_within": 1.3007828478323151,
+      "mean_O_over_E_between": 0.8855153455979127,
+      "frac_pairs_within": 0.27535353535353535
+    },
+    "5": {
+      "cluster_sizes": [
+        34,
+        25,
+        17,
+        15,
+        9
+      ],
+      "mean_O_over_E_within": 1.3818525599197173,
+      "mean_O_over_E_between": 0.8858243318642496,
+      "frac_pairs_within": 0.2298989898989899
+    },
+    "6": {
+      "cluster_sizes": [
+        25,
+        24,
+        17,
+        15,
+        10,
+        9
+      ],
+      "mean_O_over_E_within": 1.4983716857980125,
+      "mean_O_over_E_between": 0.8893812419566987,
+      "frac_pairs_within": 0.18141414141414142
+    },
+    "8": {
+      "cluster_sizes": [
+        17,
+        17,
+        15,
+        15,
+        10,
+        10,
+        9,
+        7
+      ],
+      "mean_O_over_E_within": 1.702349474316649,
+      "mean_O_over_E_between": 0.8976007282828016,
+      "frac_pairs_within": 0.12707070707070708
+    },
+    "10": {
+      "cluster_sizes": [
+        17,
+        17,
+        15,
+        10,
+        10,
+        9,
+        7,
+        6,
+        5,
+        4
+      ],
+      "mean_O_over_E_within": 1.7769787180430925,
+      "mean_O_over_E_between": 0.9017263658114315,
+      "frac_pairs_within": 0.11212121212121212
+    }
+  }
+}

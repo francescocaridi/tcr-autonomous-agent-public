@@ -1,0 +1,60 @@
+{
+ "real_labels_read": false,
+ "tmpdir": "/tmp/claude-1000/d27_hashgate",
+ "tests": {
+  "T1_tampered_runner_copy": {
+   "cmd": "python /tmp/claude-1000/d27_hashgate/h7_run_tampered_copy.py --labels random --out /tmp/claude-1000/d27_hashgate/out_T1",
+   "returncode": 1,
+   "stderr_tail": "ABORT: /tmp/claude-1000/d27_hashgate/h7_run_tampered_copy.py is not listed in the freeze manifest",
+   "stdout_tail": "",
+   "outdir_created": false,
+   "expected_message": "is not listed in the freeze manifest",
+   "aborted_as_expected": true
+  },
+  "T2_manifest_wrong_h7_core_hash": {
+   "cmd": "python /workspace/work/statistics/08_cycle4_d27/h7_run.py --manifest /tmp/claude-1000/d27_hashgate/manifest_bad_h7core.json --labels random --out /tmp/claude-1000/d27_hashgate/out_T2",
+   "returncode": 1,
+   "stderr_tail": "ABORT: SHA-256 mismatch for /workspace/work/statistics/08_cycle4/h7_core.py (manifest 000000000000..., actual 73967dd93ed7...)",
+   "stdout_tail": "",
+   "outdir_created": false,
+   "expected_message": "SHA-256 mismatch for /workspace/work/statistics/08_cycle4/h7_core.py",
+   "aborted_as_expected": true
+  },
+  "T3_manifest_wrong_runner_hash": {
+   "cmd": "python /workspace/work/statistics/08_cycle4_d27/h7_run.py --manifest /tmp/claude-1000/d27_hashgate/manifest_bad_runner.json --labels random --out /tmp/claude-1000/d27_hashgate/out_T3",
+   "returncode": 1,
+   "stderr_tail": "ABORT: SHA-256 mismatch for /workspace/work/statistics/08_cycle4_d27/h7_run.py (manifest ffffffffffff..., actual 2199d098354a...)",
+   "stdout_tail": "",
+   "outdir_created": false,
+   "expected_message": "SHA-256 mismatch for /workspace/work/statistics/08_cycle4_d27/h7_run.py",
+   "aborted_as_expected": true
+  },
+  "T4_manifest_wrong_parameters": {
+   "cmd": "python /workspace/work/statistics/08_cycle4_d27/h7_run.py --manifest /tmp/claude-1000/d27_hashgate/manifest_bad_params.json --labels random --out /tmp/claude-1000/d27_hashgate/out_T4",
+   "returncode": 1,
+   "stderr_tail": "ABORT: manifest parameters do not match the frozen runner constants",
+   "stdout_tail": "",
+   "outdir_created": false,
+   "expected_message": "manifest parameters do not match",
+   "aborted_as_expected": true
+  },
+  "T5_manifest_missing_npz_entry": {
+   "cmd": "python /workspace/work/statistics/08_cycle4_d27/h7_run.py --manifest /tmp/claude-1000/d27_hashgate/manifest_missing_npz.json --labels random --out /tmp/claude-1000/d27_hashgate/out_T5",
+   "returncode": 1,
+   "stderr_tail": "ABORT: /workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz is not listed in the freeze manifest",
+   "stdout_tail": "",
+   "outdir_created": false,
+   "expected_message": "is not listed in the freeze manifest",
+   "aborted_as_expected": true
+  },
+  "T6_existing_default_output_dir": {
+   "cmd": "h7_run.py --labels random (default out exists)",
+   "returncode": 1,
+   "stderr_tail": "ABORT: output directory exists, refusing to overwrite: /workspace/work/statistics/08_cycle4_d27/rehearsal_random",
+   "expected_message": "refusing to overwrite",
+   "aborted_as_expected": true
+  }
+ },
+ "frozen_files_unchanged": true,
+ "all_aborted_as_expected": true
+}

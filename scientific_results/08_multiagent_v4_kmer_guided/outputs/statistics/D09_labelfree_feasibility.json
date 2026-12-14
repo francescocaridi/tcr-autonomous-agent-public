@@ -1,0 +1,55 @@
+{
+ "n": 908,
+ "p_all": 160000,
+ "seconds_load_central": 2.3,
+ "central_total_per_rep": {
+  "min": 168326.0,
+  "q05": 212914.75,
+  "q25": 299230.5,
+  "median": 372295.5,
+  "q75": 444456.75,
+  "q95": 540249.95,
+  "max": 656026.0
+ },
+ "central4_per_canonical_junction_median": 3.6354680268806723,
+ "spearman_T_vs_nrows": 0.9951639166267411,
+ "n_kmers_never_observed": 4485,
+ "witness_band_counts": {
+  "[0,0.005)": 17774,
+  "[0.005,0.02)": 18349,
+  "[0.02,0.05)": 16117,
+  "[0.05,0.1)": 15589,
+  "[0.1,0.25)": 25234,
+  "[0.25,0.5)": 21907,
+  "[0.5,0.75)": 15015,
+  "[0.75,0.95)": 13170,
+  "[0.95,1.0001)": 16845
+ },
+ "occurrence_share_by_band": {
+  "[0,0.005)": 8.976238065034535e-05,
+  "[0.005,0.02)": 0.0005665462248179155,
+  "[0.02,0.05)": 0.0014927856841679263,
+  "[0.05,0.1)": 0.003183462589311044,
+  "[0.1,0.25)": 0.012483591103740485,
+  "[0.25,0.5)": 0.02762465242360908,
+  "[0.5,0.75)": 0.04185031994431809,
+  "[0.75,0.95)": 0.08072168871364281,
+  "[0.95,1.0001)": 0.8319871909357422
+ },
+ "candidate_band_[0.02,0.5]_n": 78927,
+ "n_present_band_per_rep": {
+  "min": 5988.0,
+  "median": 13790.5,
+  "max": 23770.0
+ },
+ "spearman_npresent_band_vs_T": 0.9531390772947974,
+ "band_mean_count_given_present_median_over_kmers": 1.0888888888888888,
+ "band_max_count_q99_over_kmers": 6.0,
+ "X_bytes_MB": 286.7,
+ "sec_XtY_ncol1201": 2.09,
+ "sec_argpartition_2dirs": 6.03,
+ "sec_burden_sparse_1dir_3m": 0.7,
+ "peak_rss_MB": 3794.0,
+ "seconds_total": 13.5,
+ "note": "label-free; synthetic Gaussian columns used only for timing"
+}

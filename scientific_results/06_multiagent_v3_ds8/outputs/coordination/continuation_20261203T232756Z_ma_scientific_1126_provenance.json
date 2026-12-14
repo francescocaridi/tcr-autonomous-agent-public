@@ -1,0 +1,11 @@
+{
+  "kind": "ds8_scientific_continuation",
+  "investigation_id": "20261203T170926Z_ma_scientific_2265",
+  "parent_run_id": "20261203T222045Z_ma_scientific_4968",
+  "new_run_id": "20261203T232756Z_ma_scientific_1126",
+  "checkpoint_sha256": "26038bf0c488a8e3f1a4233ca5fea81c2f5c5c14bfe5d64629d2f5f37379d8c2",
+  "dataset_manifest_sha256": "1f8538fd65bd43e661d2cb00dfba67261479b259446d989d7e9910b0b34e58c9",
+  "git_commit": "b8d8b78854d2a90215080232844aa73bb8f3cdc9",
+  "inherited_files": 975,
+  "independent_replication": false
+}

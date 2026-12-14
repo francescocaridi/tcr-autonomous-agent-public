@@ -1,0 +1,80 @@
+{
+ "real_labels_read": false,
+ "base_build_s": 31.007385746997898,
+ "n_unique": 2116819,
+ "npz": "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz",
+ "sha256": "57ab733acea9efa900c33759847d3a10cfb01a3c073ca696f6d49f59c31ae4d6",
+ "F_ball1": 69188,
+ "F_red8": 54870,
+ "matches_D26_feasibility_F": true,
+ "rowsum": {
+  "ball1": {
+   "mean": 12487.9,
+   "sd": 202.86575647830549,
+   "min": 11979,
+   "max": 12970
+  },
+  "red8": {
+   "mean": 5756.55,
+   "sd": 104.68831806555086,
+   "min": 5514,
+   "max": 6092
+  }
+ },
+ "frac_occupancy_private_only": {
+  "ball1": 0.3026970107063638,
+  "red8": 0.4494549686878425
+ },
+ "ball1_centroid_inc_strata_counts": {
+  "rare_2_4": 59262,
+  "intermediate_5_29": 7452,
+  "high_ge_30": 2474
+ },
+ "red8_maxinc_strata_counts": {
+  "rare_1_4": 45174,
+  "intermediate_5_29": 7135,
+  "high_ge_30": 2561
+ },
+ "params": {
+  "NLO": 5,
+  "NHI": 95,
+  "CTHR": 2.0,
+  "VF": 0.25252525252525254,
+  "RED8_GROUPS": [
+   "LVIMC",
+   "AG",
+   "ST",
+   "P",
+   "FYW",
+   "EDNQ",
+   "KR",
+   "H"
+  ],
+  "ball1": "Hamming-1 ball (equal length, any position) around strings with incidence >= 2; members any incidence",
+  "red8": "identity after 8-letter reduced alphabet; members any incidence",
+  "occupancy": "O[r,f] = 1 if repertoire r contains >= 1 member of family f",
+  "Osh": "Osh[r,f] = 1 if repertoire r contains >= 1 member of f with global incidence >= 2",
+  "strata_seed_incidence": {
+   "ball1": "centroid incidence: rare 2-4, intermediate 5-29, high >= 30",
+   "red8": "max member incidence: rare 1-4, intermediate 5-29, high >= 30"
+  },
+  "strata_length": "family length: <= 12, 13-14, 15-16, >= 17",
+  "built_with": {
+   "h7_core.py": "73967dd93ed7b168f3969742abad7608587a99cdb76e777f0b9dee01cf52ab67",
+   "c3_core.py": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+   "d27_d_structure.py": "a751db7fbc9248f64eb7d9d41ae62f7eb331acce6de5332d017d08677f4f3086"
+  }
+ },
+ "null_T_odd_ball1": {
+  "mean": 0.5167284785652815,
+  "sd": 25.554746344911493,
+  "q95_abs": 53.26535780646425
+ },
+ "null_T_odd_red8": {
+  "mean": 0.3940257134794213,
+  "sd": 17.229569560730223,
+  "q95_abs": 33.42012271810448
+ },
+ "total_s": 41.17439385999751,
+ "peak_rss_mb": 3032.41015625
+}

@@ -1,0 +1,153 @@
+{
+ "script": "/workspace/work/statistics/04_cycle2_exec/04d_output_file_evidence.py",
+ "recorded_utc": "2026-11-28T17:03:29Z",
+ "purpose": "file evidence only; no label computation",
+ "files": {
+  "primary/cycle2_results.json": {
+   "path": "/workspace/results/statistics/04_cycle2_primary/cycle2_results.json",
+   "sha256": "311420c269d37d744779c76428204f4912a4cf727011dfafdf339edae99b3f76",
+   "size_bytes": 7408,
+   "mtime_utc": "2026-11-28T16:57:34.268841Z",
+   "mtime_epoch": 1795885054.268841
+  },
+  "primary/candidates_top25_per_representation.tsv": {
+   "path": "/workspace/results/statistics/04_cycle2_primary/candidates_top25_per_representation.tsv",
+   "sha256": "321a7cc562f3d24999902b7cc15b4824e97fe82782378d12b8611daa6496ea98",
+   "size_bytes": 14769,
+   "mtime_utc": "2026-11-28T16:57:34.267075Z",
+   "mtime_epoch": 1795885054.2670746
+  },
+  "primary/label_vector.json": {
+   "path": "/workspace/results/statistics/04_cycle2_primary/label_vector.json",
+   "sha256": "88fd82de22b330c88f6fcf37ecb7af091d27a06617de7a39bf630cee5f692f8e",
+   "size_bytes": 3963,
+   "mtime_utc": "2026-11-28T16:57:20.466054Z",
+   "mtime_epoch": 1795885040.4660542
+  },
+  "primary/permutation_statistics.npz": {
+   "path": "/workspace/results/statistics/04_cycle2_primary/permutation_statistics.npz",
+   "sha256": "8d28245eabf73f5e4549b850bc99c35bdc03006134e8d14bc88dda54a9c103b4",
+   "size_bytes": 1786434,
+   "mtime_utc": "2026-11-28T16:57:34.587880Z",
+   "mtime_epoch": 1795885054.5878801
+  },
+  "postprocessing_real.json": {
+   "path": "/workspace/results/statistics/04b_cycle2_postprocessing/postprocessing_real.json",
+   "sha256": "b89c064412c894829ea8f51f0db7ed6324e33c116b10084b33a8a1900568e42f",
+   "size_bytes": 175328,
+   "mtime_utc": "2026-11-28T16:58:02.005330Z",
+   "mtime_epoch": 1795885082.0053303
+  },
+  "real_run_console_log.txt": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/real_run_console_log.txt",
+   "sha256": "11736bd348a431e42a0f745a342a82bcd96110d0a3086fe8abcd1ea2e1fa11e0",
+   "size_bytes": 361,
+   "mtime_utc": "2026-11-28T16:57:42.999662Z",
+   "mtime_epoch": 1795885062.9996617
+  },
+  "dev_tries/pp_try1.json": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/dev_tries/pp_try1.json",
+   "sha256": "59158fb938fa27daa3269bc7ecc8057599f1c99c4b983902a9673acf85e9eec2",
+   "size_bytes": 165772,
+   "mtime_utc": "2026-11-28T16:54:15.526063Z",
+   "mtime_epoch": 1795884855.526063
+  },
+  "dev_tries/pp_try2.json": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/dev_tries/pp_try2.json",
+   "sha256": "b8d35ed7bcea8f2f18669e99c375d8a15cde4c1c8c10fe0c906b8e4d90510102",
+   "size_bytes": 174545,
+   "mtime_utc": "2026-11-28T16:56:08.182851Z",
+   "mtime_epoch": 1795884968.182851
+  }
+ },
+ "extra_cross_check_files": {
+  "04b_postprocess.py": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/04b_postprocess.py",
+   "sha256": "1e20fbad831cb83d5a6df4d786c06898a20153f43056b4464aa84518fffc5674",
+   "size_bytes": 53278,
+   "mtime_utc": "2026-11-28T16:55:45.716301Z",
+   "mtime_epoch": 1795884945.7163007
+  },
+  "prerun_provenance.json": {
+   "path": "/workspace/work/statistics/04_cycle2_exec/prerun_provenance.json",
+   "sha256": "26f21e52da152b85c63518fd4a55903c55708c154d7d940ad6489d6af2f984bb",
+   "size_bytes": 5000,
+   "mtime_utc": "2026-11-28T16:56:55.829685Z",
+   "mtime_epoch": 1795885015.8296847
+  },
+  "c2_run.py": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_run.py",
+   "sha256": "5b27e15292bd0b9979005e0a19904f97a66aa8dce77e6469faaf5098a7ec1409",
+   "size_bytes": 13489,
+   "mtime_utc": "2026-11-28T11:53:21.379199Z",
+   "mtime_epoch": 1795866801.3791986
+  },
+  "c2_core.py": {
+   "path": "/workspace/work/statistics/03_cycle2/c2_core.py",
+   "sha256": "53fcf49771ece5343dc19ffd9abc6f7a172f13a7d18dda33ff2cac64c3049e29",
+   "size_bytes": 14671,
+   "mtime_utc": "2026-11-28T11:45:07.222234Z",
+   "mtime_epoch": 1795866307.2222335
+  }
+ },
+ "dev_tries_label_fields": {
+  "dev_tries/pp_try1.json": {
+   "label_mode": "random",
+   "label_vector_mode": "random",
+   "in_dir": "/workspace/work/statistics/03_cycle2/dress_rehearsal_random",
+   "started_utc": "2026-11-28T16:54:01Z",
+   "script_sha256": "d1a0d312bb6eda6697f030191a7219896f9846a3f17b41413fbedcfe04504ff1",
+   "status": "ok"
+  },
+  "dev_tries/pp_try2.json": {
+   "label_mode": "random",
+   "label_vector_mode": "random",
+   "in_dir": "/workspace/work/statistics/03_cycle2/dress_rehearsal_random",
+   "started_utc": "2026-11-28T16:55:56Z",
+   "script_sha256": "1e20fbad831cb83d5a6df4d786c06898a20153f43056b4464aa84518fffc5674",
+   "status": "ok"
+  }
+ },
+ "dev_tries_all_random": true,
+ "primary_hashes_match_postprocessing_input_sha256": {
+  "cycle2_results.json": true,
+  "candidates_top25_per_representation.tsv": true,
+  "label_vector.json": true,
+  "permutation_statistics.npz": true
+ },
+ "postprocessing_script_sha256_equals_gate_recorded": true,
+ "c2_run_sha256_equals_manifest": true,
+ "c2_core_sha256_equals_manifest": true,
+ "postprocessing_label_fields": {
+  "label_mode": "real",
+  "label_vector_mode": "real",
+  "in_dir": "/workspace/results/statistics/04_cycle2_primary",
+  "started_utc": "2026-11-28T16:57:49Z"
+ },
+ "gate_recorded_utc": "2026-11-28T16:56:55Z",
+ "gate_result": "PASSED",
+ "gate_real_results_dir_existed": false,
+ "gate_real_results_file_existed": false,
+ "primary_outputs_postdate_gate": {
+  "primary/cycle2_results.json": true,
+  "primary/candidates_top25_per_representation.tsv": true,
+  "primary/label_vector.json": true,
+  "primary/permutation_statistics.npz": true
+ },
+ "postprocessing_postdates_primary": true,
+ "dev_tries_predate_gate": {
+  "dev_tries/pp_try1.json": true,
+  "dev_tries/pp_try2.json": true
+ },
+ "primary_outputs_mtime_span_s": 14.121825933456421,
+ "primary_outputs_seconds_after_gate": {
+  "min": 25.4660542011261,
+  "max": 39.58788013458252
+ },
+ "single_invocation_basis": [
+  "gate record shows results dir and cycle2_results.json absent at gate time",
+  "c2_run.py lines 161-162 raise SystemExit if cycle2_results.json exists for --labels real",
+  "all four primary outputs have mtimes within one short window after the gate",
+  "console log records one invocation"
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "rows_all_label_negative": true,
+ "rows_groups": {
+  "CTRL": 131,
+  "FDR": 433
+ },
+ "y_matches_group_FDR": true,
+ "no_T1D_or_SDR_rows": true,
+ "recomputed": {
+  "P1_dAUC": 0.015275990339016055,
+  "P1_json": 0.01527599033901591,
+  "P1_p": 0.002997002997002997,
+  "P1_p_json": 0.002997002997002997,
+  "P2_dAUC": -0.0018722564039279632,
+  "P2_json": -0.0018722564039278633,
+  "P2_p": 0.5324675324675324,
+  "P2_p_json": 0.5314685314685315,
+  "A_H_point": 1.122562031159844,
+  "null_P1_mean_sd_q95_max": [
+   -0.0009141811963401084,
+   0.0021184486251669306,
+   0.0016298503252649872,
+   0.020251044549829733
+  ],
+  "null_P2_mean_sd_q95_max": [
+   -0.002033483772014883,
+   0.002784809742264961,
+   0.0016061386033883612,
+   0.016210355587680247
+  ],
+  "boot_P1_frac_le_0": 0.026
+ },
+ "max_abs_diff_P1_P2": 1.43982048506075e-16,
+ "lambda_bounds_primary": {
+  "M1_B0+Kc": {
+   "lam_median": 5.623413251903491,
+   "n_at_lower_bound": 0,
+   "n_at_upper_bound": 0,
+   "n_folds": 50
+  },
+  "M3_B0+H+Kc": {
+   "lam_median": 31.622776601683793,
+   "n_at_lower_bound": 0,
+   "n_at_upper_bound": 5,
+   "n_folds": 50
+  },
+  "M5_B0+Hx+Kc": {
+   "lam_median": 100.0,
+   "n_at_lower_bound": 0,
+   "n_at_upper_bound": 10,
+   "n_folds": 50
+  },
+  "M7_B0+I+Kc": {
+   "lam_median": 56.23413251903491,
+   "n_at_lower_bound": 0,
+   "n_at_upper_bound": 8,
+   "n_folds": 50
+  },
+  "Kc_only": {
+   "lam_median": 3.1622776601683795,
+   "n_at_lower_bound": 0,
+   "n_at_upper_bound": 0,
+   "n_folds": 50
+  }
+ },
+ "single_auc_real_mean_min_max": {
+  "M0_B0": [
+   0.7637237099589231,
+   0.7563245949614795,
+   0.7721735451227897
+  ],
+  "M1_B0+Kc": [
+   0.7789997002979391,
+   0.7675898665444353,
+   0.78715864816741
+  ],
+  "M2_B0+H": [
+   0.8048093366006736,
+   0.7916894381467835,
+   0.8146078310385558
+  ],
+  "M3_B0+H+Kc": [
+   0.8029370801967456,
+   0.7902261869083088,
+   0.814061315515752
+  ],
+  "M4_B0+Hx": [
+   0.7789926484847416,
+   0.753239426687587,
+   0.7986883627452709
+  ],
+  "M5_B0+Hx+Kc": [
+   0.7790896109162068,
+   0.7532041676215997,
+   0.7988999171411949
+  ],
+  "M6_B0+I": [
+   0.7937468046471449,
+   0.7834740757717328,
+   0.8008215362375051
+  ],
+  "M7_B0+I+Kc": [
+   0.7920702360594467,
+   0.7817463815383531,
+   0.8002573911817076
+  ],
+  "Kc_only": [
+   0.6454683285439768,
+   0.6216702219558204,
+   0.6571232128060928
+  ]
+ },
+ "timestamps_utc": {
+  "plan_mtime": "2026-12-11T21:29:13+00:00",
+  "primary_start": "2026-12-11T21:31:42+00:00",
+  "primary_end": "2026-12-11T21:34:26+00:00",
+  "timing_unit_mtime": "2026-12-11T21:31:32+00:00",
+  "robustness_sections_end": {
+   "R1_adults_age_ge20": "2026-12-11T21:35:45+00:00",
+   "R2_richer_base": "2026-12-11T21:36:04+00:00",
+   "R3_grouped_HLA_identical": "2026-12-11T21:36:27+00:00",
+   "R3b_grouped_HLA_q999_POSTHOC": "2026-12-11T21:36:48+00:00",
+   "SP_pooled_relatives": "2026-12-11T21:37:12+00:00",
+   "S5_technical_QC_block": "2026-12-11T21:37:13+00:00"
+  }
+ },
+ "POSTHOC_descriptive_cross_contrast": {
+  "note": "added after viewing D29 results; ratios of point estimates from saved artifacts; T1D = D14 H9 (T1D vs all negatives, R=5); not inferential",
+  "H12_Kc_over_B0__div__H_over_B0": 0.37180862475863524,
+  "T1D_Kc_over_B0__div__H_over_B0": 0.7991060171919772,
+  "H12_I_over_B0__div__H_over_B0": 0.7307444754344561,
+  "T1D_I_over_B0__div__H_over_B0": 0.7968137535816621,
+  "H12_values": {
+   "P1_Kc_over_B0__permA": 0.01527599033901591,
+   "S2a_I_over_B0__permA": 0.03002309468822171,
+   "S3a_H_over_B0__permA": 0.041085626641750264
+  },
+  "T1D_values": {
+   "Kc_over_B0": 0.0383551545824623,
+   "I_over_B0": 0.038245131477610286,
+   "H_over_B0": 0.04799757949169323
+  }
+ },
+ "frozen_modifiers": {
+  "AGE_R1_ratio": 1.453561252507743,
+  "AGE_R1_ci": [
+   0.002079789782595598,
+   0.041045472240522136
+  ],
+  "AGE_flag": "not explained by FDR age bimodality",
+  "DEP_R3_ratio": 1.0251586843623786,
+  "DEP_flag": "not dependence-sensitive (weak proxy: 13 grouped rows)"
+ },
+ "decision_category_primary": "G2 Detected and HLA-attenuated (corroborates genetic-background reading)"
+}

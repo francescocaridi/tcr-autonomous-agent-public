@@ -1,0 +1,46 @@
+{
+  "exact": {
+    "within_pos": 0.04859313858250108,
+    "within_neg": 0.049387650154788104,
+    "diff": -0.0007945115722870211,
+    "stat_perm_p": 0.20155968806238753,
+    "loo_auc": 0.0716,
+    "auc_perm_p": 0.235752849430114,
+    "null_stat_q": [
+      -0.001175026004493479,
+      0.001247755467223902
+    ],
+    "null_auc_q": [
+      0.008,
+      0.994
+    ]
+  },
+  "3mer": {
+    "within_pos": 0.9997119699205671,
+    "within_neg": 0.9997251907173468,
+    "diff": -1.3220796779678246e-05,
+    "stat_perm_p": 0.07118576284743051,
+    "loo_auc": 0.052,
+    "auc_perm_p": 0.1731653669266147,
+    "null_stat_q": [
+      -1.464468970595878e-05,
+      1.4359382950474006e-05
+    ],
+    "null_auc_q": [
+      0.0064,
+      0.9924
+    ]
+  },
+  "descriptive": {
+    "exact_within_pos_mean": 0.04859313858250109,
+    "exact_within_pos_median": 0.048430026703784476,
+    "exact_within_neg_mean": 0.049387650154788104,
+    "exact_within_neg_median": 0.04922756743776515,
+    "exact_between_mean": 0.04888948075974416,
+    "exact_between_median": 0.04870435222484114,
+    "n_within_pos_pairs": 1225,
+    "n_within_neg_pairs": 1225,
+    "n_between_pairs": 2500,
+    "raw_shared_mean": 1222.7872727272727
+  }
+}

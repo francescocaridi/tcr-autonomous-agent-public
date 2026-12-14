@@ -1,0 +1,25 @@
+{
+  "kind": "scientific_continuation_2",
+  "source_run": "20261127T214702Z_ma_scientific_1085",
+  "ancestor_run": "20261127T152217Z_ma_scientific_4509",
+  "checkpoint_manifest_sha256": "36e172bcd4198695336709a755e7e2cd9e8363cd04523bd030b4740c87df0880",
+  "checkpoint_files": 50,
+  "completed_delegations": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9
+  ],
+  "interrupted_delegations": [
+    4,
+    5,
+    10
+  ],
+  "real_label_results_observed": true,
+  "independent_replication": false,
+  "cycle_1": "executed and reviewed; wording corrections pending",
+  "cycle_2": "biology hypothesis available; statistical execution pending"
+}

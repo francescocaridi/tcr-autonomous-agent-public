@@ -1,0 +1,7 @@
+group	label_positive	n	F	M	empty	frac_F_among_known
+T1D	[np.str_('True')]	298	151	147	0	0.507
+CTRL	[np.str_('False')]	131	84	47	0	0.641
+FDR	[np.str_('False')]	433	258	174	1	0.597
+SDR	[np.str_('False')]	46	34	12	0	0.739
+ALL_NEG	[np.str_('False')]	610	376	233	1	0.617
+ALL	[np.str_('False'), np.str_('True')]	908	527	380	1	0.581

@@ -1,0 +1,40 @@
+Experiment 0.2D2 - Cycle 3 results
+==================================
+4-mer vocabulary: 129182 (expected 129182 from characterization)
+per-repertoire distinct 4-mers: min 39794, median 40096, max 40418
+kernel diagonal range: 0.999999924715 to 1.000000075560
+
+Primary test (cosine spectrum kernel on binary 4-mer presence)
+  MMD2 observed          = 0.000010
+  permutation mean (SD)  = 0.000001 (0.000076)
+  permutation 95th pct   = 0.000125
+  permutation p (1-sided)= 0.45531   [B = 5000]
+  checks: identity MMD = 0.000010, label-swap MMD = 0.000010
+
+Descriptive mean off-diagonal cosine similarity
+  pos-pos = 0.669204; neg-neg = 0.669311; pos-neg = 0.669253
+  PP - PN = -0.000049; NN - PN = 0.000058
+
+Predictive check (nested-CV kernel ridge; lambda chosen in inner CV)
+  repeat AUCs: 0.5480, 0.5372, 0.5232, 0.5216, 0.5076, 0.5256, 0.4964, 0.5204, 0.5496, 0.5324
+  mean AUC = 0.5262 (SD 0.0166)
+  lambda selection counts: {'0.01': 0, '0.1': 0, '1.0': 0, '10.0': 0, '100.0': 50}
+  supplementary null AUC (n=100): mean 0.5064, 95th pct 0.6249
+
+Per-4-mer conditional statistics (exploratory)
+  max |z| observed = 3.8437
+  permutation max|z| 95th pct = 4.6632; max = 5.6324
+  FWER p for max |z| = 0.97540
+  number of 4-mers with |z| > 3.5 = 19 (permutation mean 1.0)
+
+Top 10 4-mers by |z| (descriptive; conditional on prevalence):
+  YSPQ  prevalence= 59  pos= 39 neg= 20  z=+3.844  p=0.000211  q=1
+  QQAY  prevalence= 27  pos= 22 neg=  5  z=+3.810  p=0.000225  q=1
+  KETY  prevalence= 19  pos=  2 neg= 17  z=-3.804  p=0.000196  q=1
+  NSEL  prevalence= 19  pos= 17 neg=  2  z=+3.804  p=0.000196  q=1
+  PDGF  prevalence= 55  pos= 37 neg= 18  z=+3.800  p=0.000254  q=1
+  ANNR  prevalence= 47  pos= 14 neg= 33  z=-3.788  p=0.000268  q=1
+  SYRW  prevalence= 66  pos= 42 neg= 24  z=+3.781  p=0.000267  q=1
+  RMQY  prevalence= 24  pos=  4 neg= 20  z=-3.728  p=0.000308  q=1
+  QPSM  prevalence= 12  pos= 12 neg=  0  z=+3.674  p=0.000231  q=1
+  SNHW  prevalence= 12  pos= 12 neg=  0  z=+3.674  p=0.000231  q=1

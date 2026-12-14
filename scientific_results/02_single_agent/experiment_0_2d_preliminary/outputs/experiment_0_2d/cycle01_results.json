@@ -1,0 +1,137 @@
+{
+  "cycle": "C1",
+  "code": "cycle01_v1.py",
+  "seed": 42,
+  "n_repertoires": 100,
+  "n_pos": 50,
+  "n_neg": 50,
+  "n_features": 420,
+  "model": "L2 logistic regression, C=0.1 fixed",
+  "cv": "repeated stratified 5-fold x5 repeats",
+  "n_permutations": 500,
+  "observed_auc_mean": 0.49256,
+  "observed_auc_sd": 0.038941597296464354,
+  "observed_auc_repeats": [
+    0.5396,
+    0.52,
+    0.464,
+    0.4448,
+    0.4944
+  ],
+  "permutation_p": 0.6027944111776448,
+  "null_mean": 0.50095472,
+  "null_sd": 0.03649516681591687,
+  "null_q95": 0.5619599999999999,
+  "n_kmers_bh_q05": 0,
+  "top_kmers": [
+    {
+      "feature": "km_FF",
+      "mean_neg": 0.02675625519493457,
+      "mean_pos": 0.026610386296690863,
+      "diff": -0.00014586889824370897,
+      "q": 0.42461194763460935
+    },
+    {
+      "feature": "km_VL",
+      "mean_neg": 0.0020292056107806254,
+      "mean_pos": 0.0020761909879047752,
+      "diff": 4.698537712414987e-05,
+      "q": 0.46656108464948054
+    },
+    {
+      "feature": "km_TE",
+      "mean_neg": 0.007113238818825997,
+      "mean_pos": 0.007039509759193383,
+      "diff": -7.372905963261376e-05,
+      "q": 0.6179678399008661
+    },
+    {
+      "feature": "km_TP",
+      "mean_neg": 0.001701797032990818,
+      "mean_pos": 0.001667264296506242,
+      "diff": -3.453273648457611e-05,
+      "q": 0.8464531962878548
+    },
+    {
+      "feature": "km_NV",
+      "mean_neg": 0.001234498857284745,
+      "mean_pos": 0.0012632126944449285,
+      "diff": 2.8713837160183496e-05,
+      "q": 0.8464531962878548
+    },
+    {
+      "feature": "km_AF",
+      "mean_neg": 0.009048324682813101,
+      "mean_pos": 0.008969840502292058,
+      "diff": -7.848418052104275e-05,
+      "q": 0.961645240471206
+    },
+    {
+      "feature": "km_NS",
+      "mean_neg": 0.002807184560533909,
+      "mean_pos": 0.00284781304559505,
+      "diff": 4.062848506114101e-05,
+      "q": 0.961645240471206
+    },
+    {
+      "feature": "km_LY",
+      "mean_neg": 0.0012029632737226216,
+      "mean_pos": 0.0011786228193928947,
+      "diff": -2.4340454329726917e-05,
+      "q": 0.961645240471206
+    },
+    {
+      "feature": "km_HH",
+      "mean_neg": 7.845249867579155e-05,
+      "mean_pos": 7.233013312934606e-05,
+      "diff": -6.122365546445496e-06,
+      "q": 0.961645240471206
+    },
+    {
+      "feature": "aa_E",
+      "mean_neg": 0.05133954601488162,
+      "mean_pos": 0.05121920301388387,
+      "diff": -0.00012034300099774548,
+      "q": 0.961645240471206
+    }
+  ],
+  "length_pos_mean": 14.880673039727057,
+  "length_neg_mean": 14.881274314651789,
+  "length_test_p": 0.7941032360912176,
+  "length_alone_auc": 0.4764,
+  "qc_checks": [
+    {
+      "feature": "n_unique",
+      "pos_mean": 24985.28,
+      "neg_mean": 24986.16,
+      "welch_p": 0.19764819994945698
+    },
+    {
+      "feature": "uniq_frac",
+      "pos_mean": 0.9994111999999999,
+      "neg_mean": 0.9994464000000001,
+      "welch_p": 0.19764819994841065
+    },
+    {
+      "feature": "len_med",
+      "pos_mean": 15.0,
+      "neg_mean": 15.0,
+      "welch_p": NaN
+    },
+    {
+      "feature": "len_max",
+      "pos_mean": 25.66,
+      "neg_mean": 25.36,
+      "welch_p": 0.13829839929706786
+    }
+  ],
+  "sensitivity_duplicate_weighted_auc_mean": 0.48704000000000003,
+  "sensitivity_no_C_filter_auc_mean": 0.50096,
+  "sensitivity_no_C_filter_auc_repeats": [
+    0.5548,
+    0.534,
+    0.46,
+    0.4552,
+    0.5008
+  ]
+}

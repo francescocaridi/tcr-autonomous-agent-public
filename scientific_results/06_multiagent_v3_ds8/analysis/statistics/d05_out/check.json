@@ -1,0 +1,66 @@
+{
+ "setup_s": 10.6,
+ "depth_cut_rows": [
+  89870.39734406552,
+  115663.99853876176
+ ],
+ "pseudo_family": {
+  "n_hla_identical_links": 14,
+  "n_rare_sharing_links": 4,
+  "n_groups": 891,
+  "n_multi_member_groups": 15
+ },
+ "n_batch_flag": 128,
+ "n_S4_keep": 891,
+ "n_index_rows": 2115252,
+ "n_pos": 298,
+ "n_neg": 610,
+ "age_knots": [
+  8.352665,
+  17.503495,
+  33.52405,
+  53.55923
+ ],
+ "Xadj_shape": [
+  908,
+  22
+ ],
+ "mixed_cells": 73,
+ "within_cell_pairs": 1618,
+ "pos_in_mixed": 273,
+ "neg_in_mixed": 483,
+ "pairs_noR0": 1448.0,
+ "pairs_S4": 1563.0,
+ "pairs_S5": 1180.0,
+ "grp_label_crosstab": {
+  "T1D": [
+   298,
+   0
+  ],
+  "CTRL": [
+   0,
+   131
+  ],
+  "FDR": [
+   0,
+   433
+  ],
+  "SDR": [
+   0,
+   46
+  ]
+ },
+ "leakage_check_test_scores_identical": {
+  "M": true,
+  "C": true
+ },
+ "within_perm_preserves_cell_counts": true,
+ "within_perm_n_flipped_example": 272,
+ "c2_null_model": {
+  "ll0": -418.9893581088004,
+  "finite": true,
+  "insample_auc_covariates_only": 0.8385465947849048,
+  "max_abs_coef": 15.827613584496442
+ },
+ "total_s": 16.9
+}

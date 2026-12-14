@@ -1,0 +1,14 @@
+{
+ "mode": "full",
+ "n_files": 908,
+ "seconds": 146.9,
+ "per_file_mean_s": 0.16177323001071744,
+ "per_file_max_s": 0.3602712154388428,
+ "n_mismatch_unique_vs_D02": 0,
+ "n_mismatch_weighted_vs_D02": 0,
+ "mismatch_rows_unique": [],
+ "mismatch_rows_weighted": [],
+ "n_rows_total": 93636523,
+ "n_tmpl_le0_total": 0,
+ "end": "2026-12-11T02:30:13"
+}

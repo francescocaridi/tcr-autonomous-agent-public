@@ -1,0 +1,120 @@
+{
+ "start": "2026-12-10T22:01:59",
+ "n": 908,
+ "n_pos": 298,
+ "families": {
+  "central_trim4": {
+   "n_features_tested": 5118,
+   "marginal": {
+    "n_BH_q05": 1906,
+    "n_FWER_05": 456,
+    "null_max_absAUCdev_q95": 0.08940560017603699,
+    "max_absAUCdev_obs": 0.17484871823082848,
+    "n_auc_gt_0.5": 3783
+   },
+   "conditional_B0": {
+    "n_BH_q05": 62,
+    "n_FWER_05": 6,
+    "null_max_abs_t_q95": 4.369799139578229,
+    "max_abs_t_obs": 4.6277692790266665,
+    "n_t_pos": 3093
+   },
+   "conditional_B0+meanlen_BH_q05": 64,
+   "conditional_B0+HLA_BH_q05": 0,
+   "conditional_B0+HLA_max_abs_t": 3.9916037031033804,
+   "overlap": {
+    "marg_BH_and_cond_BH": 58,
+    "marg_BH_only": 1848,
+    "cond_BH_only": 4,
+    "cond_BH_and_condHLA_BH": 0
+   },
+   "spearman_margAUCdev_vs_condt": 0.7302423141718135,
+   "spearman_condt_B0_vs_B0HLA": 0.8482581976903458,
+   "median_ratio_abs_t_B0HLA_over_B0_among_condBH": 0.6686722406113308,
+   "spearman_corr_across_kmers_margAUCdev_vs_age_rho_negatives": 0.6840850023044995,
+   "spearman_corr_across_kmers_condt_vs_age_rho_negatives": 0.12699179282807974,
+   "HLA_marker_assoc_negatives": {
+    "DR3_any(DRB1*03)": {
+     "n": 524,
+     "n_BH_q05": 797,
+     "max_abs_t": 9.260406900320525,
+     "spearman_disease_condt_vs_marker_t": 0.2859282949298744
+    },
+    "DR4_any(DRB1*04)": {
+     "n": 527,
+     "n_BH_q05": 825,
+     "max_abs_t": 11.239552879994894,
+     "spearman_disease_condt_vs_marker_t": 0.3597030678860708
+    },
+    "DQB1*06:02(protective)": {
+     "n": 557,
+     "n_BH_q05": 862,
+     "max_abs_t": 11.887319898856926,
+     "spearman_disease_condt_vs_marker_t": -0.530490380959365
+    }
+   },
+   "split_half": {
+    "obs_mean_spearman_t": 0.31981581967496614,
+    "obs_min": 0.24469346607263565,
+    "obs_max": 0.3689078383233074,
+    "null_stratperm_mean": 0.010941193984382655,
+    "null_q95": 0.12267888713907645,
+    "null_max": 0.1532836111766674,
+    "n_null": 40
+   }
+  },
+  "flank_m_lt4": {
+   "n_features_tested": 2812,
+   "marginal": {
+    "n_BH_q05": 385,
+    "n_FWER_05": 114,
+    "null_max_absAUCdev_q95": 0.08553416217405657,
+    "max_absAUCdev_obs": 0.16609638023985035,
+    "n_auc_gt_0.5": 1315
+   },
+   "conditional_B0": {
+    "n_BH_q05": 15,
+    "n_FWER_05": 7,
+    "null_max_abs_t_q95": 4.233424020329246,
+    "max_abs_t_obs": 5.199747734339324,
+    "n_t_pos": 1286
+   },
+   "conditional_B0+meanlen_BH_q05": 18,
+   "conditional_B0+HLA_BH_q05": 0,
+   "conditional_B0+HLA_max_abs_t": 3.7487972315448297,
+   "overlap": {
+    "marg_BH_and_cond_BH": 14,
+    "marg_BH_only": 371,
+    "cond_BH_only": 1,
+    "cond_BH_and_condHLA_BH": 0
+   },
+   "spearman_margAUCdev_vs_condt": 0.6850202671275495,
+   "spearman_condt_B0_vs_B0HLA": 0.8666992767936664,
+   "median_ratio_abs_t_B0HLA_over_B0_among_condBH": 0.558778570487649,
+   "spearman_corr_across_kmers_margAUCdev_vs_age_rho_negatives": 0.6160879621664996,
+   "spearman_corr_across_kmers_condt_vs_age_rho_negatives": 0.03999215753890126,
+   "HLA_marker_assoc_negatives": {
+    "DR3_any(DRB1*03)": {
+     "n": 524,
+     "n_BH_q05": 362,
+     "max_abs_t": 14.990003132095422,
+     "spearman_disease_condt_vs_marker_t": 0.17710023205362363
+    },
+    "DR4_any(DRB1*04)": {
+     "n": 527,
+     "n_BH_q05": 296,
+     "max_abs_t": 13.210624071584263,
+     "spearman_disease_condt_vs_marker_t": 0.26448198693938146
+    },
+    "DQB1*06:02(protective)": {
+     "n": 557,
+     "n_BH_q05": 243,
+     "max_abs_t": 9.807879939275454,
+     "spearman_disease_condt_vs_marker_t": -0.3655499026318809
+    }
+   }
+  }
+ },
+ "end": "2026-12-10T22:02:28",
+ "seconds": 29.1
+}

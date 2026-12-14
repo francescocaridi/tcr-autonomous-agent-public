@@ -1,0 +1,129 @@
+{
+ "pairwise": {
+  "n_pairs": 51040,
+  "shared_count_mean": 1216.8492431640625,
+  "shared_count_median": 1214.0,
+  "shared_frac_mean": 0.04870590195059776,
+  "shared_frac_median": 0.04859304428100586,
+  "shared_frac_max": 0.06635184586048126,
+  "jaccard_mean": 0.024960819631814957,
+  "jaccard_median": 0.024899499490857124,
+  "jaccard_max": 0.03431007266044617,
+  "implied_shared_frac_from_median_jaccard": 0.048589155077934265
+ },
+ "public": {
+  "total_rep_unique_entries": 7995376,
+  "entries_in_seqs_ge2_reps": 2798143,
+  "frac_entries_public_ge2": 0.3499701577511802,
+  "mean_per_rep_public_frac": 0.3499702998428734,
+  "min": 0.29379050972233334,
+  "max": 0.4089381451548372,
+  "sd": 0.018825667674772718
+ },
+ "hist_repertoire_count_per_seq": [
+  {
+   "range": "1-1",
+   "n_sequences": 5197233,
+   "n_entries": 5197233,
+   "frac_of_entries": 0.6500298422488198
+  },
+  {
+   "range": "2-2",
+   "n_sequences": 583186,
+   "n_entries": 1166372,
+   "frac_of_entries": 0.14588081911344758
+  },
+  {
+   "range": "3-3",
+   "n_sequences": 145445,
+   "n_entries": 436335,
+   "frac_of_entries": 0.054573418435855926
+  },
+  {
+   "range": "4-4",
+   "n_sequences": 41565,
+   "n_entries": 166260,
+   "frac_of_entries": 0.020794519232116164
+  },
+  {
+   "range": "5-9",
+   "n_sequences": 41723,
+   "n_entries": 253215,
+   "frac_of_entries": 0.03167018036425054
+  },
+  {
+   "range": "10-19",
+   "n_sequences": 13601,
+   "n_entries": 180445,
+   "frac_of_entries": 0.022568669691081445
+  },
+  {
+   "range": "20-49",
+   "n_sequences": 1023,
+   "n_entries": 26883,
+   "frac_of_entries": 0.003362318420046787
+  },
+  {
+   "range": "50-99",
+   "n_sequences": 635,
+   "n_entries": 47639,
+   "frac_of_entries": 0.005958318908329014
+  },
+  {
+   "range": "100-319",
+   "n_sequences": 2582,
+   "n_entries": 520994,
+   "frac_of_entries": 0.06516191358605274
+  },
+  {
+   "range": "320-320",
+   "n_sequences": 0,
+   "n_entries": 0,
+   "frac_of_entries": 0.0
+  }
+ ],
+ "max_repertoire_count": 308,
+ "n_distinct_seqs": 6026993,
+ "ubiquitous_ge20": {
+  "n_seqs": 4240,
+  "mean_carried_per_rep": 1860.987548828125,
+  "frac_total_pairwise_sharing": 0.9501615166664124,
+  "mean_pairwise_shared_without_set": 60.6458854675293,
+  "mean_pairwise_shared_with_set": 1216.8492431640625,
+  "jaccard_median_without_set": 0.0010017028544098139,
+  "frac_pos_among_carriers_mean": 0.5001435875892639,
+  "pos_frac_sd_obs": 0.056633856147527695,
+  "pos_frac_sd_expected_binomial_approx": 0.061898987740278244,
+  "chi2_sum_z2": 4148.3447265625,
+  "chi2_df": 4240,
+  "dispersion_ratio": 0.9783831834793091,
+  "max_abs_z": 3.831766128540039,
+  "carriage_auc_pos_gt_neg": 0.48826171875,
+  "carriage_mwu_p": 0.7169492244720459,
+  "carriage_mean_pos": 1858.8499755859375,
+  "carriage_mean_neg": 1863.125
+ },
+ "ubiquitous_ge50": {
+  "n_seqs": 3217,
+  "mean_carried_per_rep": 1776.9781494140625,
+  "frac_total_pairwise_sharing": 0.9441027641296387,
+  "mean_pairwise_shared_without_set": 68.0185546875,
+  "mean_pairwise_shared_with_set": 1216.8492431640625,
+  "jaccard_median_without_set": 0.0011619986034929752,
+  "frac_pos_among_carriers_mean": 0.4992819130420685,
+  "pos_frac_sd_obs": 0.030558736994862556,
+  "pos_frac_sd_expected_binomial_approx": 0.04219052940607071,
+  "chi2_sum_z2": 3055.64013671875,
+  "chi2_df": 3217,
+  "dispersion_ratio": 0.9498414993286133,
+  "max_abs_z": 3.217665433883667,
+  "carriage_auc_pos_gt_neg": 0.48429687499999996,
+  "carriage_mwu_p": 0.6275382041931152,
+  "carriage_mean_pos": 1774.706298828125,
+  "carriage_mean_neg": 1779.25
+ },
+ "public_ge2_carriage": {
+  "auc": 0.48857421875000007,
+  "mwu_p": 0.7241936326026917
+ }
+}

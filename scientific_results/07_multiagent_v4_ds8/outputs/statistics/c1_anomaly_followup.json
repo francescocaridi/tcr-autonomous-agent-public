@@ -1,0 +1,216 @@
+{
+ "extreme_pairs": [
+  {
+   "nA": 73672,
+   "nB": 109304,
+   "shared": 4533,
+   "jaccard": 0.025403069887863353,
+   "frac_A_shared": 0.061529482028450426,
+   "frac_B_shared": 0.04147149235160653,
+   "shared_tmplA_frac_eq1": 0.5658504301786896,
+   "shared_tmplB_frac_eq1": 0.6298257224795941,
+   "all_tmplA_frac_eq1": 0.8892523618199587,
+   "all_tmplB_frac_eq1": 0.873618531801215,
+   "shared_templates_share_A": 0.17412474415598406,
+   "shared_templates_share_B": 0.06792625856083377,
+   "spearman_templates_shared": 0.38005382444030045,
+   "pair": "FDR-T1D",
+   "O_over_E": 112.83,
+   "sexes": "F/F",
+   "ages": "9.6/31.6",
+   "n_loci_identical_of_11": 3,
+   "hla_identical_loci": [
+    "B",
+    "DPA1",
+    "DRB3"
+   ]
+  },
+  {
+   "nA": 71761,
+   "nB": 97301,
+   "shared": 3616,
+   "jaccard": 0.021856073885134726,
+   "frac_A_shared": 0.05038948732598487,
+   "frac_B_shared": 0.037163030184684635,
+   "shared_tmplA_frac_eq1": 0.6247234513274337,
+   "shared_tmplB_frac_eq1": 0.6603982300884956,
+   "all_tmplA_frac_eq1": 0.8691489806440824,
+   "all_tmplB_frac_eq1": 0.8538041746744638,
+   "shared_templates_share_A": 0.09504001869486475,
+   "shared_templates_share_B": 0.05017448739646831,
+   "spearman_templates_shared": 0.292822953345434,
+   "pair": "FDR-FDR",
+   "O_over_E": 90.32,
+   "sexes": "M/F",
+   "ages": "38.7/44.9",
+   "n_loci_identical_of_11": 2,
+   "hla_identical_loci": [
+    "DRB3",
+    "DRB5"
+   ]
+  },
+  {
+   "nA": 122106,
+   "nB": 134826,
+   "shared": 7116,
+   "jaccard": 0.028484964934191566,
+   "frac_A_shared": 0.05827723453392954,
+   "frac_B_shared": 0.05277913755507098,
+   "shared_tmplA_frac_eq1": 0.6340640809443507,
+   "shared_tmplB_frac_eq1": 0.6236649803260259,
+   "all_tmplA_frac_eq1": 0.875583509409857,
+   "all_tmplB_frac_eq1": 0.8891163425452064,
+   "shared_templates_share_A": 0.10568946811593226,
+   "shared_templates_share_B": 0.09781227767049497,
+   "spearman_templates_shared": 0.32555135956967024,
+   "pair": "T1D-T1D",
+   "O_over_E": 68.79,
+   "sexes": "M/M",
+   "ages": "11.3/16.8",
+   "n_loci_identical_of_11": 11,
+   "hla_identical_loci": [
+    "A",
+    "B",
+    "C",
+    "DPA1",
+    "DPB1",
+    "DQA1",
+    "DQB1",
+    "DRB1",
+    "DRB3",
+    "DRB4",
+    "DRB5"
+   ]
+  },
+  {
+   "nA": 137310,
+   "nB": 72991,
+   "shared": 3031,
+   "jaccard": 0.014623438027693347,
+   "frac_A_shared": 0.02207413880999199,
+   "frac_B_shared": 0.04152566754805387,
+   "shared_tmplA_frac_eq1": 0.6351039260969977,
+   "shared_tmplB_frac_eq1": 0.7314417683932696,
+   "all_tmplA_frac_eq1": 0.8821134658801253,
+   "all_tmplB_frac_eq1": 0.8769026318313217,
+   "shared_templates_share_A": 0.13208610204318358,
+   "shared_templates_share_B": 0.04950536684854028,
+   "spearman_templates_shared": 0.21797934202748084,
+   "pair": "SDR-T1D",
+   "O_over_E": 6.53,
+   "sexes": "M/F",
+   "ages": "18.1/17.0",
+   "n_loci_identical_of_11": 1,
+   "hla_identical_loci": [
+    "DRB4"
+   ]
+  },
+  {
+   "nA": 90534,
+   "nB": 107496,
+   "shared": 3501,
+   "jaccard": 0.017997316595469055,
+   "frac_A_shared": 0.03867055470872821,
+   "frac_B_shared": 0.03256865371734762,
+   "shared_tmplA_frac_eq1": 0.7129391602399314,
+   "shared_tmplB_frac_eq1": 0.7015138531848043,
+   "all_tmplA_frac_eq1": 0.8986789493449975,
+   "all_tmplB_frac_eq1": 0.9098571109622684,
+   "shared_templates_share_A": 0.04239000015188105,
+   "shared_templates_share_B": 0.04829887366263,
+   "spearman_templates_shared": 0.2068110531458008,
+   "pair": "FDR-SDR",
+   "O_over_E": 4.25,
+   "sexes": "M/F",
+   "ages": "34.6/7.7",
+   "n_loci_identical_of_11": 1,
+   "hla_identical_loci": [
+    "DPA1"
+   ]
+  },
+  {
+   "nA": 93470,
+   "nB": 52620,
+   "shared": 1835,
+   "jaccard": 0.012720529617690894,
+   "frac_A_shared": 0.01963196747619557,
+   "frac_B_shared": 0.03487267198783733,
+   "shared_tmplA_frac_eq1": 0.6408719346049047,
+   "shared_tmplB_frac_eq1": 0.7689373297002725,
+   "all_tmplA_frac_eq1": 0.8388359901572697,
+   "all_tmplB_frac_eq1": 0.8658494868871152,
+   "shared_templates_share_A": 0.02464506790674756,
+   "shared_templates_share_B": 0.04002012506289082,
+   "spearman_templates_shared": 0.11790913177994468,
+   "pair": "FDR-FDR",
+   "O_over_E": 4.08,
+   "sexes": "F/F",
+   "ages": "44.1/36.2",
+   "n_loci_identical_of_11": 9,
+   "hla_identical_loci": [
+    "A",
+    "B",
+    "C",
+    "DQA1",
+    "DQB1",
+    "DRB1",
+    "DRB3",
+    "DRB4",
+    "DRB5"
+   ]
+  }
+ ],
+ "random_pairs": [
+  {
+   "metric": "shared",
+   "median": 3270.0,
+   "min": 1446.0,
+   "max": 6314.0
+  },
+  {
+   "metric": "jaccard",
+   "median": 0.016668337775266058,
+   "min": 0.012170530440627547,
+   "max": 0.021630674653215637
+  },
+  {
+   "metric": "frac_A_shared",
+   "median": 0.0332253714702823,
+   "min": 0.019572684310772148,
+   "max": 0.04486701201617316
+  },
+  {
+   "metric": "shared_templates_share_A",
+   "median": 0.04285469894364856,
+   "min": 0.028678830883595203,
+   "max": 0.061285311754931
+  },
+  {
+   "metric": "shared_tmplA_frac_eq1",
+   "median": 0.6728000264907719,
+   "min": 0.6109589041095891,
+   "max": 0.7522026431718062
+  },
+  {
+   "metric": "spearman_templates_shared",
+   "median": 0.18546695747402678,
+   "min": 0.10438887058147552,
+   "max": 0.26726397058550866
+  }
+ ],
+ "nonprod_cluster": {
+  "n_high": 128,
+  "by_group": {
+   "T1D": 43,
+   "CTRL": 14,
+   "FDR": 58,
+   "SDR": 13
+  },
+  "t1d_frac_high": 0.3359375,
+  "t1d_frac_low": 0.3269230769230769,
+  "median_notC_high": 0.00151835,
+  "median_notFW_high": 0.02459895,
+  "median_notC_low": 0.001063895,
+  "median_notFW_low": 0.0004497275
+ }
+}

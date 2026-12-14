@@ -1,0 +1,202 @@
+{
+  "labels_used": false,
+  "incidence2": {
+    "stratum": "incidence==2 (count of shared sequences)",
+    "total_weight": 114555.0,
+    "repertoire_degree": {
+      "min": 1719.0,
+      "median": 2287.0,
+      "max": 2911.0,
+      "cv": 0.1185724871491037
+    },
+    "raw_variance_to_mean_ratio": 30.338219116115717,
+    "degree_corrected_pearson_dispersion": 29.260212481738975,
+    "rowsum_fit_max_abs_error": 1.7053025658242404e-10,
+    "observed_over_expected_quantiles": {
+      "min": 0.0,
+      "p05": 0.15808733011042508,
+      "q25": 0.3057026955007882,
+      "median": 0.49706089973656475,
+      "q75": 1.2652653152593434,
+      "p95": 3.505309945813534,
+      "p99": 4.760440719091357,
+      "max": 7.94711666382422
+    },
+    "frac_pairs_O_over_E_gt2": 0.16343434343434343,
+    "frac_pairs_O_over_E_gt4": 0.03090909090909091,
+    "frac_pairs_O_over_E_lt0.5": 0.5024242424242424,
+    "residual_top5_eigenvalues": [
+      105.51028008697374,
+      100.20971571410769,
+      93.91615622971038,
+      87.90163925198351,
+      86.49424620073239
+    ],
+    "residual_bottom2_eigenvalues": [
+      -99.80297400030946,
+      -94.1437423332663
+    ],
+    "semicircle_edge_unit_variance": 20.0,
+    "semicircle_edge_scaled_by_dispersion": 108.18541950140782,
+    "leading_eigvec_sign_group_sizes": [
+      52,
+      48
+    ],
+    "leading_eigvec_abs_loading_quantiles": [
+      0.00017828263312968454,
+      0.029085886897035756,
+      0.0626549946270015,
+      0.11887141124771777,
+      0.23935870613783405
+    ],
+    "top5_pairs_by_residual": [
+      {
+        "rep_a": "c3db399bcaa57a640cfa2197d5889e90",
+        "rep_b": "8c458f7ea2d16143881c7f31a23981d3",
+        "observed": 212.0,
+        "expected_degree_corrected": 28.15707379659469,
+        "pearson_residual": 34.646005059312095
+      },
+      {
+        "rep_a": "13e226e6d6faba04bc8d8bc0fcc11453",
+        "rep_b": "78d6a5684c19f5c642929835192f1997",
+        "observed": 191.0,
+        "expected_degree_corrected": 24.03387392932636,
+        "pearson_residual": 34.057791424573495
+      },
+      {
+        "rep_a": "36a9309ad307debf8d7bbfdb75535356",
+        "rep_b": "c7204061ef48a9c75147f1485986347d",
+        "observed": 182.0,
+        "expected_degree_corrected": 25.862252404848956,
+        "pearson_residual": 30.702570486449513
+      },
+      {
+        "rep_a": "524908fdc4caff34d60c73f6934013df",
+        "rep_b": "f464f971d08eed52a56b82f9b9ff971b",
+        "observed": 202.0,
+        "expected_degree_corrected": 31.579235387630344,
+        "pearson_residual": 30.326459028059787
+      },
+      {
+        "rep_a": "439e39df25fd0dea1e8fef62764d8e8e",
+        "rep_b": "c5d62c7b7712c4d58cb10fa139959fde",
+        "observed": 159.0,
+        "expected_degree_corrected": 21.291586421930464,
+        "pearson_residual": 29.843961039750663
+      }
+    ]
+  },
+  "incidence2to5_weighted": {
+    "stratum": "incidence 2-5 (weight 1/C(k,2) per sequence)",
+    "total_weight": 142225.0,
+    "repertoire_degree": {
+      "min": 2171.5333333333338,
+      "median": 2837.216666666667,
+      "max": 3668.866666666667,
+      "cv": 0.10691454449558818
+    },
+    "raw_variance_to_mean_ratio": 26.816444150088312,
+    "degree_corrected_pearson_dispersion": 25.868109605847746,
+    "rowsum_fit_max_abs_error": 2.3646862246096134e-10,
+    "observed_over_expected_quantiles": {
+      "min": 0.06187408321828561,
+      "p05": 0.24257556532062177,
+      "q25": 0.3969050971874027,
+      "median": 0.5930928106941789,
+      "q75": 1.2961994821387077,
+      "p95": 3.083668106736245,
+      "p99": 4.192957050159819,
+      "max": 7.036068769213596
+    },
+    "frac_pairs_O_over_E_gt2": 0.14282828282828283,
+    "frac_pairs_O_over_E_gt4": 0.013131313131313131,
+    "frac_pairs_O_over_E_lt0.5": 0.39575757575757575,
+    "residual_top5_eigenvalues": [
+      99.47780864350145,
+      94.03012427411126,
+      87.98085421613719,
+      82.21429675110147,
+      81.28114768920413
+    ],
+    "residual_bottom2_eigenvalues": [
+      -93.55868082487325,
+      -89.7223632309247
+    ],
+    "semicircle_edge_unit_variance": 20.0,
+    "semicircle_edge_scaled_by_dispersion": 101.72140306906456,
+    "leading_eigvec_sign_group_sizes": [
+      52,
+      48
+    ],
+    "leading_eigvec_abs_loading_quantiles": [
+      0.00015977100328686236,
+      0.025998271563846837,
+      0.07515231988045551,
+      0.12050800935933867,
+      0.2590792260987147
+    ],
+    "top5_pairs_by_residual": [
+      {
+        "rep_a": "13e226e6d6faba04bc8d8bc0fcc11453",
+        "rep_b": "78d6a5684c19f5c642929835192f1997",
+        "observed": 214.96666666666704,
+        "expected_degree_corrected": 30.55209858198889,
+        "pearson_residual": 33.363738025046594
+      },
+      {
+        "rep_a": "c3db399bcaa57a640cfa2197d5889e90",
+        "rep_b": "8c458f7ea2d16143881c7f31a23981d3",
+        "observed": 222.96666666666658,
+        "expected_degree_corrected": 36.28531425444898,
+        "pearson_residual": 30.990993155366713
+      },
+      {
+        "rep_a": "36a9309ad307debf8d7bbfdb75535356",
+        "rep_b": "c7204061ef48a9c75147f1485986347d",
+        "observed": 187.60000000000005,
+        "expected_degree_corrected": 30.42196284828879,
+        "pearson_residual": 28.49694112652498
+      },
+      {
+        "rep_a": "524908fdc4caff34d60c73f6934013df",
+        "rep_b": "f464f971d08eed52a56b82f9b9ff971b",
+        "observed": 207.26666666666665,
+        "expected_degree_corrected": 37.551837729549064,
+        "pearson_residual": 27.695180052574425
+      },
+      {
+        "rep_a": "439e39df25fd0dea1e8fef62764d8e8e",
+        "rep_b": "c5d62c7b7712c4d58cb10fa139959fde",
+        "observed": 163.69999999999996,
+        "expected_degree_corrected": 26.73793235614461,
+        "pearson_residual": 26.487220903834675
+      }
+    ]
+  },
+  "abs_corr_leading_eigvec_inc2_vs_inc2to5": 0.9702810107538403,
+  "incidence2_degree_preserving_null": {
+    "n_null": 50,
+    "seed": 20261127,
+    "method": "configuration-model stub shuffle of incidence-2 sequences (degree preserving)",
+    "null_dispersion": {
+      "min": 0.9392614950209193,
+      "median": 1.0046434083489404,
+      "max": 1.0358856396818539
+    },
+    "null_top_eigenvalue": {
+      "min": 17.68275761530062,
+      "median": 19.273206119088073,
+      "max": 20.3364033226671
+    },
+    "null_bottom_eigenvalue": {
+      "min": -20.284249261496672,
+      "median": -19.0310265706861,
+      "max": -18.013096660251342
+    },
+    "observed_dispersion": 29.260212481738975,
+    "observed_top_eigenvalue": 105.51028008697374,
+    "empirical_p_dispersion": 0.0196078431372549
+  },
+  "runtime_s": 4.1939409739998155
+}
