@@ -1,0 +1,18 @@
+{
+  "source": "/home/francesco/tcr_opencode_audit/20261205T090541Z_ma_scientific_25442/agent_events.jsonl",
+  "source_sha256": "68bf52190a441f6473e1ad297201196f0056810053bf25e77bc9733dd92c0247",
+  "source_line": 897,
+  "event_uuid": "dd1228dc-d72f-4950-9a0a-12d551576736",
+  "task_id": "a41cdf09391d6118d",
+  "delegation": "D7",
+  "status": "completed",
+  "report_sha256": "7f8e5a6800dd2a49ebe702fe8334326d33e2e8da7aac99464b0888736cf19535",
+  "recovery_only": true,
+  "source_scientific_run": "20261205T090541Z_ma_scientific_25442",
+  "recovery_snapshot": "20261205T102313Z_ma_scientific_27784",
+  "source_checkpoint_sha256": "4d49ea8341b860c030b3f280085b09d2598b996048205cb6accbbab7f82a6cd1",
+  "new_scientific_delegations": 0,
+  "model_calls": 0,
+  "corrections_implemented": false,
+  "wrapped_report_sha256": "eee548e14e45df87057f8405faf59922747f3852d27d7c21ec2ed0d01fc93bfd"
+}

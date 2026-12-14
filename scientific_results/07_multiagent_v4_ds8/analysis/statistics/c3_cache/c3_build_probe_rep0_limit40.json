@@ -1,0 +1,428 @@
+{
+ "mode": "probe",
+ "rep": 0,
+ "thin_seed": 20261505,
+ "z_seed": 20261506,
+ "nmin": 49106,
+ "nrep": 40,
+ "nt": 1964240,
+ "nonstd": 0,
+ "dup_exact_same_rep": 0,
+ "n_families_all": 13458249,
+ "n_masked_keys": 16939784,
+ "exact_inc_ge": {
+  "1": 1719509,
+  "2": 126259,
+  "5": 14536,
+  "10": 2454,
+  "50": 0
+ },
+ "fam_occ_ge": {
+  "1": 13458249,
+  "2": 1274464,
+  "5": 207827,
+  "10": 55483,
+  "20": 10955,
+  "50": 0,
+  "100": 0,
+  "450": 0
+ },
+ "within_rep_nb_frac": {
+  "min": 0.18458029568688145,
+  "median": 0.21426098643750255,
+  "max": 0.23968557813709118
+ },
+ "filter": {
+  "kocc": 10,
+  "gmin": 3,
+  "jmax": 0.8
+ },
+ "grid": [
+  {
+   "kocc": 5,
+   "gmin": 1,
+   "jmax": 1.0,
+   "n_fam": 175730,
+   "nnz": 1591111,
+   "n_novel_maxinc_lt5": 127487
+  },
+  {
+   "kocc": 5,
+   "gmin": 1,
+   "jmax": 0.9,
+   "n_fam": 174461,
+   "nnz": 1573752,
+   "n_novel_maxinc_lt5": 127487
+  },
+  {
+   "kocc": 5,
+   "gmin": 1,
+   "jmax": 0.8,
+   "n_fam": 165536,
+   "nnz": 1500056,
+   "n_novel_maxinc_lt5": 127487
+  },
+  {
+   "kocc": 5,
+   "gmin": 1,
+   "jmax": 0.5,
+   "n_fam": 123185,
+   "nnz": 1159392,
+   "n_novel_maxinc_lt5": 101888
+  },
+  {
+   "kocc": 5,
+   "gmin": 3,
+   "jmax": 1.0,
+   "n_fam": 139361,
+   "nnz": 1357041,
+   "n_novel_maxinc_lt5": 105186
+  },
+  {
+   "kocc": 5,
+   "gmin": 3,
+   "jmax": 0.9,
+   "n_fam": 139361,
+   "nnz": 1357041,
+   "n_novel_maxinc_lt5": 105186
+  },
+  {
+   "kocc": 5,
+   "gmin": 3,
+   "jmax": 0.8,
+   "n_fam": 139057,
+   "nnz": 1351149,
+   "n_novel_maxinc_lt5": 105186
+  },
+  {
+   "kocc": 5,
+   "gmin": 3,
+   "jmax": 0.5,
+   "n_fam": 123185,
+   "nnz": 1159392,
+   "n_novel_maxinc_lt5": 101888
+  },
+  {
+   "kocc": 5,
+   "gmin": 5,
+   "jmax": 1.0,
+   "n_fam": 70262,
+   "nnz": 922178,
+   "n_novel_maxinc_lt5": 43797
+  },
+  {
+   "kocc": 5,
+   "gmin": 5,
+   "jmax": 0.9,
+   "n_fam": 70262,
+   "nnz": 922178,
+   "n_novel_maxinc_lt5": 43797
+  },
+  {
+   "kocc": 5,
+   "gmin": 5,
+   "jmax": 0.8,
+   "n_fam": 70254,
+   "nnz": 921967,
+   "n_novel_maxinc_lt5": 43797
+  },
+  {
+   "kocc": 5,
+   "gmin": 5,
+   "jmax": 0.5,
+   "n_fam": 65094,
+   "nnz": 828478,
+   "n_novel_maxinc_lt5": 43797
+  },
+  {
+   "kocc": 5,
+   "gmin": 10,
+   "jmax": 1.0,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 5,
+   "gmin": 10,
+   "jmax": 0.9,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 5,
+   "gmin": 10,
+   "jmax": 0.8,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 5,
+   "gmin": 10,
+   "jmax": 0.5,
+   "n_fam": 18234,
+   "nnz": 382212,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 10,
+   "gmin": 1,
+   "jmax": 1.0,
+   "n_fam": 51207,
+   "nnz": 805975,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 1,
+   "jmax": 0.9,
+   "n_fam": 49938,
+   "nnz": 788616,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 1,
+   "jmax": 0.8,
+   "n_fam": 48061,
+   "nnz": 763538,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 1,
+   "jmax": 0.5,
+   "n_fam": 38846,
+   "nnz": 623057,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 3,
+   "jmax": 1.0,
+   "n_fam": 47928,
+   "nnz": 765060,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 3,
+   "jmax": 0.9,
+   "n_fam": 47928,
+   "nnz": 765060,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 3,
+   "jmax": 0.8,
+   "n_fam": 47624,
+   "nnz": 759168,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 3,
+   "jmax": 0.5,
+   "n_fam": 38846,
+   "nnz": 623057,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 5,
+   "jmax": 1.0,
+   "n_fam": 44014,
+   "nnz": 716757,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 5,
+   "jmax": 0.9,
+   "n_fam": 44014,
+   "nnz": 716757,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 5,
+   "jmax": 0.8,
+   "n_fam": 44006,
+   "nnz": 716546,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 5,
+   "jmax": 0.5,
+   "n_fam": 38846,
+   "nnz": 623057,
+   "n_novel_maxinc_lt5": 17549
+  },
+  {
+   "kocc": 10,
+   "gmin": 10,
+   "jmax": 1.0,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 10,
+   "gmin": 10,
+   "jmax": 0.9,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 10,
+   "gmin": 10,
+   "jmax": 0.8,
+   "n_fam": 19176,
+   "nnz": 409956,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 10,
+   "gmin": 10,
+   "jmax": 0.5,
+   "n_fam": 18234,
+   "nnz": 382212,
+   "n_novel_maxinc_lt5": 5025
+  },
+  {
+   "kocc": 20,
+   "gmin": 1,
+   "jmax": 1.0,
+   "n_fam": 10839,
+   "nnz": 282363,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 1,
+   "jmax": 0.9,
+   "n_fam": 10750,
+   "nnz": 280425,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 1,
+   "jmax": 0.8,
+   "n_fam": 10614,
+   "nnz": 277367,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 1,
+   "jmax": 0.5,
+   "n_fam": 8974,
+   "nnz": 234161,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 3,
+   "jmax": 1.0,
+   "n_fam": 10737,
+   "nnz": 280165,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 3,
+   "jmax": 0.9,
+   "n_fam": 10737,
+   "nnz": 280165,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 3,
+   "jmax": 0.8,
+   "n_fam": 10614,
+   "nnz": 277367,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 3,
+   "jmax": 0.5,
+   "n_fam": 8974,
+   "nnz": 234161,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 5,
+   "jmax": 1.0,
+   "n_fam": 10593,
+   "nnz": 276998,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 5,
+   "jmax": 0.9,
+   "n_fam": 10593,
+   "nnz": 276998,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 5,
+   "jmax": 0.8,
+   "n_fam": 10585,
+   "nnz": 276787,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 5,
+   "jmax": 0.5,
+   "n_fam": 8974,
+   "nnz": 234161,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 10,
+   "jmax": 1.0,
+   "n_fam": 9916,
+   "nnz": 261905,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 10,
+   "jmax": 0.9,
+   "n_fam": 9916,
+   "nnz": 261905,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 10,
+   "jmax": 0.8,
+   "n_fam": 9916,
+   "nnz": 261905,
+   "n_novel_maxinc_lt5": 244
+  },
+  {
+   "kocc": 20,
+   "gmin": 10,
+   "jmax": 0.5,
+   "n_fam": 8974,
+   "nnz": 234161,
+   "n_novel_maxinc_lt5": 244
+  }
+ ],
+ "runtime_s": 12.884728846009239,
+ "peak_rss_mb": 185.1953125
+}

@@ -1,0 +1,8 @@
+{
+  "n_permutations": 200,
+  "seed": 20261116,
+  "cv_seed": 0,
+  "seconds_total": 1199.4266855716705,
+  "seconds_per_perm": 5.997133427858353,
+  "mc_resolution": 0.004975124378109453
+}

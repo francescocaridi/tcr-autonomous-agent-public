@@ -1,0 +1,235 @@
+{
+ "start": "2026-12-11T12:18:25",
+ "note": "label-free: disease label and study group removed before any computation",
+ "stratum_counts_all908": {
+  "S1_DR3+DR4-": 218,
+  "S2_DR3-DR4+": 231,
+  "S3_DR3+DR4+": 98,
+  "S4_DR3-DR4-": 214,
+  "S5_DR3orDR4_unknown": 147
+ },
+ "stratum5_all_hla_empty": 44,
+ "Hxs_extra_names": [
+  "S1_DR3+DR4-xDRB1*101",
+  "S1_DR3+DR4-xDRB1*1301",
+  "S1_DR3+DR4-xDRB1*1302",
+  "S1_DR3+DR4-xDRB1*1501",
+  "S1_DR3+DR4-xDRB1*301",
+  "S1_DR3+DR4-xDRB1*701",
+  "S2_DR3-DR4+xDRB1*101",
+  "S2_DR3-DR4+xDRB1*102",
+  "S2_DR3-DR4+xDRB1*1302",
+  "S2_DR3-DR4+xDRB1*1501",
+  "S2_DR3-DR4+xDRB1*401",
+  "S2_DR3-DR4+xDRB1*402",
+  "S2_DR3-DR4+xDRB1*404",
+  "S2_DR3-DR4+xDRB1*405",
+  "S2_DR3-DR4+xDRB1*701"
+ ],
+ "Hxs_extra_n": 15,
+ "marker_all908": {
+  "DR3_any(DRB1*03)": {
+   "carrier": 333,
+   "noncarrier": 445,
+   "unknown": 130
+  },
+  "DR4_any(DRB1*04)": {
+   "carrier": 348,
+   "noncarrier": 432,
+   "unknown": 128
+  },
+  "DQ8(DQB1*03:02)": {
+   "carrier": 328,
+   "noncarrier": 490,
+   "unknown": 90
+  },
+  "DQB1*06:02(protective)": {
+   "carrier": 119,
+   "noncarrier": 698,
+   "unknown": 91
+  },
+  "A*02:01(A_201)": {
+   "carrier": 354,
+   "noncarrier": 497,
+   "unknown": 57
+  },
+  "DPB1*04:01(DPB1_401)": {
+   "carrier": 491,
+   "noncarrier": 318,
+   "unknown": 99
+  }
+ },
+ "marker_by_stratum_all908": {
+  "DR3_any(DRB1*03)": {
+   "S1_DR3+DR4-": [
+    218,
+    0
+   ],
+   "S2_DR3-DR4+": [
+    0,
+    231
+   ],
+   "S3_DR3+DR4+": [
+    98,
+    0
+   ],
+   "S4_DR3-DR4-": [
+    0,
+    214
+   ],
+   "S5_DR3orDR4_unknown": [
+    17,
+    0
+   ]
+  },
+  "DR4_any(DRB1*04)": {
+   "S1_DR3+DR4-": [
+    0,
+    218
+   ],
+   "S2_DR3-DR4+": [
+    231,
+    0
+   ],
+   "S3_DR3+DR4+": [
+    98,
+    0
+   ],
+   "S4_DR3-DR4-": [
+    0,
+    214
+   ],
+   "S5_DR3orDR4_unknown": [
+    19,
+    0
+   ]
+  },
+  "DQ8(DQB1*03:02)": {
+   "S1_DR3+DR4-": [
+    2,
+    210
+   ],
+   "S2_DR3-DR4+": [
+    193,
+    37
+   ],
+   "S3_DR3+DR4+": [
+    83,
+    13
+   ],
+   "S4_DR3-DR4-": [
+    0,
+    191
+   ],
+   "S5_DR3orDR4_unknown": [
+    50,
+    39
+   ]
+  },
+  "DQB1*06:02(protective)": {
+   "S1_DR3+DR4-": [
+    35,
+    177
+   ],
+   "S2_DR3-DR4+": [
+    26,
+    199
+   ],
+   "S3_DR3+DR4+": [
+    0,
+    96
+   ],
+   "S4_DR3-DR4-": [
+    48,
+    148
+   ],
+   "S5_DR3orDR4_unknown": [
+    10,
+    78
+   ]
+  },
+  "A*02:01(A_201)": {
+   "S1_DR3+DR4-": [
+    79,
+    138
+   ],
+   "S2_DR3-DR4+": [
+    119,
+    107
+   ],
+   "S3_DR3+DR4+": [
+    42,
+    53
+   ],
+   "S4_DR3-DR4-": [
+    83,
+    129
+   ],
+   "S5_DR3orDR4_unknown": [
+    31,
+    70
+   ]
+  },
+  "DPB1*04:01(DPB1_401)": {
+   "S1_DR3+DR4-": [
+    132,
+    74
+   ],
+   "S2_DR3-DR4+": [
+    144,
+    72
+   ],
+   "S3_DR3+DR4+": [
+    53,
+    41
+   ],
+   "S4_DR3-DR4-": [
+    104,
+    91
+   ],
+   "S5_DR3orDR4_unknown": [
+    58,
+    40
+   ]
+  }
+ },
+ "kmer_features_median_ge5_all908": {
+  "Kc": 5118,
+  "Kf": 2812,
+  "Kd": 4056
+ },
+ "kmer_total_per_rep_min_median": {
+  "Kc": [
+   218213.0,
+   475095.0
+  ],
+  "Kf": [
+   391101.0,
+   819672.0
+  ],
+  "Kd": [
+   120179.0,
+   272436.0
+  ]
+ },
+ "G_dim": 77,
+ "S_dim": 117,
+ "engine_verification": {
+  "engine2_vs_dc_onblock_max_abs_auc_diff": 0.0,
+  "engine2_vs_dc_twoblock_max_abs_auc_diff": 0.0,
+  "mask_all_one_equals_unmasked_max_abs_oof_diff": 0.0,
+  "masked_kernel_vs_primal_expanded_max_abs_pred_diff": 6.916689443414725e-14,
+  "ALL_PASS": true
+ },
+ "timing_H8_one_repeat_s": 17.1,
+ "timing_H8_per_fold_s": [
+  2.9,
+  2.5,
+  2.4,
+  3.8,
+  2.7
+ ],
+ "timing_H9_one_target_one_repeat_s": 16.0,
+ "end": "2026-12-11T12:29:38",
+ "seconds_total": 673.0
+}

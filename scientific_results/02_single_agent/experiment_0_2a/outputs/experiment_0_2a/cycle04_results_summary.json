@@ -1,0 +1,307 @@
+{
+  "partA": {
+    "L_length": {
+      "auc": 0.37066666666666676,
+      "fold_sd": 0.12842266525960652,
+      "p": 0.948,
+      "null_mean": 0.5010501002004007,
+      "null_sd": 0.0766854638027755,
+      "n_perm": 499
+    },
+    "A_aa": {
+      "auc": 0.5479999999999999,
+      "fold_sd": 0.08520563361656318,
+      "p": 0.286,
+      "null_mean": 0.5029539078156312,
+      "null_sd": 0.07464737490264961,
+      "n_perm": 499
+    },
+    "S_sharing": {
+      "auc": 0.5700000000000001,
+      "fold_sd": 0.1509493765661663,
+      "p": 0.196,
+      "null_mean": 0.5003674014696059,
+      "null_sd": 0.07807914523117011,
+      "n_perm": 499
+    },
+    "G_combined": {
+      "auc": 0.5773333333333334,
+      "fold_sd": 0.13925652929891993,
+      "p": 0.173,
+      "null_mean": 0.4982222222222223,
+      "null_sd": 0.07953971908173287,
+      "n_perm": 999
+    }
+  },
+  "partB": {
+    "n_candidates": 30,
+    "freq_quantiles": [
+      0.0,
+      0.0,
+      0.0,
+      0.355
+    ],
+    "top25": [
+      {
+        "sequence": "CAITRSTGNGEQYF",
+        "m_prevalence": 29,
+        "p_pos": 5,
+        "n_neg": 24,
+        "diff": -19,
+        "selection_freq": 0.99,
+        "sign_consistency": -1.0,
+        "w_full": -0.0011654886687316197
+      },
+      {
+        "sequence": "CASSGGLAGGTDTQYF",
+        "m_prevalence": 14,
+        "p_pos": 1,
+        "n_neg": 13,
+        "diff": -12,
+        "selection_freq": 0.89,
+        "sign_consistency": -1.0,
+        "w_full": -0.0010817251073947987
+      },
+      {
+        "sequence": "CASSLSAPDSEDYGYTF",
+        "m_prevalence": 13,
+        "p_pos": 1,
+        "n_neg": 12,
+        "diff": -11,
+        "selection_freq": 0.825,
+        "sign_consistency": -1.0,
+        "w_full": -0.001014834439307227
+      },
+      {
+        "sequence": "CASSVADRGYEQYF",
+        "m_prevalence": 8,
+        "p_pos": 8,
+        "n_neg": 0,
+        "diff": 8,
+        "selection_freq": 0.74,
+        "sign_consistency": 1.0,
+        "w_full": 0.0010041737173703933
+      },
+      {
+        "sequence": "CASSTGEDYEQYF",
+        "m_prevalence": 8,
+        "p_pos": 8,
+        "n_neg": 0,
+        "diff": 8,
+        "selection_freq": 0.65,
+        "sign_consistency": 1.0,
+        "w_full": 0.0009700024189738483
+      },
+      {
+        "sequence": "CASSHEPGQPLYGYTF",
+        "m_prevalence": 8,
+        "p_pos": 0,
+        "n_neg": 8,
+        "diff": -8,
+        "selection_freq": 0.625,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009433348589608592
+      },
+      {
+        "sequence": "CASSSDTGGESQPQHF",
+        "m_prevalence": 17,
+        "p_pos": 3,
+        "n_neg": 14,
+        "diff": -11,
+        "selection_freq": 0.615,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009016993830434157
+      },
+      {
+        "sequence": "CSARSGRDTQYF",
+        "m_prevalence": 7,
+        "p_pos": 7,
+        "n_neg": 0,
+        "diff": 7,
+        "selection_freq": 0.595,
+        "sign_consistency": 1.0,
+        "w_full": 0.0009374452084022698
+      },
+      {
+        "sequence": "CASSWVGYGYTF",
+        "m_prevalence": 9,
+        "p_pos": 1,
+        "n_neg": 8,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0008991650086041993
+      },
+      {
+        "sequence": "CASGQGQGFNNEQFF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASSVMVGDNTEAFF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASSQDKGSGLASETQYF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASIPYGGTSGYTF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASSPGQGVNQPQHF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASSLSGGAGELFF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASKVIGQGAYNEQFF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CSALRTGHLGDTQYF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.595,
+        "sign_consistency": -1.0,
+        "w_full": -0.0009400577489559972
+      },
+      {
+        "sequence": "CASSATSGPDTQYF",
+        "m_prevalence": 8,
+        "p_pos": 0,
+        "n_neg": 8,
+        "diff": -8,
+        "selection_freq": 0.58,
+        "sign_consistency": -1.0000000000000002,
+        "w_full": -0.0009333985211051137
+      },
+      {
+        "sequence": "CASSETASGSGTQYF",
+        "m_prevalence": 7,
+        "p_pos": 0,
+        "n_neg": 7,
+        "diff": -7,
+        "selection_freq": 0.57,
+        "sign_consistency": -1.0000000000000002,
+        "w_full": -0.0008539047999415396
+      },
+      {
+        "sequence": "CASSLGPTRGETQYF",
+        "m_prevalence": 7,
+        "p_pos": 7,
+        "n_neg": 0,
+        "diff": 7,
+        "selection_freq": 0.555,
+        "sign_consistency": 0.9999999999999999,
+        "w_full": 0.0009424923768152577
+      },
+      {
+        "sequence": "CASSPGRGGELFF",
+        "m_prevalence": 23,
+        "p_pos": 5,
+        "n_neg": 18,
+        "diff": -13,
+        "selection_freq": 0.555,
+        "sign_consistency": -0.9999999999999999,
+        "w_full": -0.0008886732788878408
+      },
+      {
+        "sequence": "CASSFRATDTQYF",
+        "m_prevalence": 7,
+        "p_pos": 7,
+        "n_neg": 0,
+        "diff": 7,
+        "selection_freq": 0.54,
+        "sign_consistency": 1.0,
+        "w_full": 0.0009297509886270499
+      },
+      {
+        "sequence": "CASSTGVQPQHF",
+        "m_prevalence": 7,
+        "p_pos": 7,
+        "n_neg": 0,
+        "diff": 7,
+        "selection_freq": 0.54,
+        "sign_consistency": 1.0,
+        "w_full": 0.000890831500085676
+      },
+      {
+        "sequence": "CASSLGALTYEQYF",
+        "m_prevalence": 6,
+        "p_pos": 0,
+        "n_neg": 6,
+        "diff": -6,
+        "selection_freq": 0.535,
+        "sign_consistency": -1.0,
+        "w_full": -0.0008545664741131136
+      },
+      {
+        "sequence": "CASSPKGNYGYTF",
+        "m_prevalence": 7,
+        "p_pos": 7,
+        "n_neg": 0,
+        "diff": 7,
+        "selection_freq": 0.525,
+        "sign_consistency": 1.0,
+        "w_full": 0.0008949938024093583
+      }
+    ],
+    "spearman_w_vs_diff": {
+      "rho": 0.15434227808238235,
+      "p": 0.0
+    },
+    "coherence": {
+      "obs_jaccard": 0.03056628821767924,
+      "null_mean": 0.033304540511362946,
+      "p": 0.6567164179104478
+    }
+  },
+  "runtime_s": 189.3631522655487
+}

@@ -1,0 +1,102 @@
+{
+ "created": "2026-11-29 21:48:09",
+ "delegation": "D27 (Cycle 4 gate and freeze; V3 Continuation 6)",
+ "scratch": true,
+ "real_labels_read": false,
+ "gate_verdict": "GO",
+ "primary_execution_command": "\"$HOME/tcr_science_v2_env/bin/python\" /workspace/work/statistics/08_cycle4_d27/h7_run.py --labels real",
+ "real_output_dir": "/workspace/results/statistics/09_cycle4_primary",
+ "checked_by_h7_run": [
+  "/workspace/work/statistics/08_cycle4_d27/h7_run.py",
+  "/workspace/work/statistics/08_cycle4/h7_core.py",
+  "/workspace/work/statistics/05_cycle3/c3_core.py",
+  "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz",
+  "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz.sha256",
+  "/workspace/results/statistics/08_cycle4_design/design_preregistration_cycle4.md"
+ ],
+ "parameters": {
+  "B_real": 19999,
+  "permseed_real": 20261490,
+  "rehearsal_label_seed": 20261480,
+  "components": [
+   "ball1",
+   "red8"
+  ],
+  "aggregation": "odd (signed tail asymmetry), two-sided via |T|",
+  "tail_threshold_C": 2.0,
+  "universe_nf": [
+   5,
+   95
+  ],
+  "ball1_centroid_min_incidence": 2,
+  "red8_groups": [
+   "LVIMC",
+   "AG",
+   "ST",
+   "P",
+   "FYW",
+   "EDNQ",
+   "KR",
+   "H"
+  ],
+  "minP": "single-step",
+  "alpha_within_cycle": 0.05,
+  "holm_m": 6,
+  "prior_raw_p": {
+   "P1": 0.333,
+   "P2": 0.1375,
+   "P3": 0.045,
+   "P4": 0.2207,
+   "P5": 0.1499
+  },
+  "mc_ci": "Clopper-Pearson on k/B, k = round(P6 (B+1)) - 1",
+  "n_candidates": 20
+ },
+ "seeds": {
+  "real_perm": 20261490,
+  "rehearsal_labels": 20261480,
+  "structure_null_check": 20261470,
+  "D26_feasibility": [
+   20261410,
+   20261411
+  ],
+  "D26_partB_perm": 20261420,
+  "D26_partA_null": 20261430,
+  "D26_sim": 20261440,
+  "D26_N0": 20261450,
+  "D26_CCPOP": [
+   20261460,
+   20261461
+  ],
+  "A1_perm_base": 20261340
+ },
+ "files": {
+  "/workspace/work/statistics/08_cycle4_d27/h7_run.py": "7b8590208a8aa95b815c35a01f763243409249338cb46720d1598982ea1ca622",
+  "/workspace/work/statistics/08_cycle4/h7_core.py": "73967dd93ed7b168f3969742abad7608587a99cdb76e777f0b9dee01cf52ab67",
+  "/workspace/work/statistics/05_cycle3/c3_core.py": "dffc0599ad487187f283330895a653367c59aed0584d737d56471c13c9d123a2",
+  "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz": "57ab733acea9efa900c33759847d3a10cfb01a3c073ca696f6d49f59c31ae4d6",
+  "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4.npz.sha256": "b883f573641a6a2e1c209b2eb5d7e331be20df707e0d51ec4808979d192be43d",
+  "/workspace/results/statistics/08_cycle4_design/design_preregistration_cycle4.md": "e97b807dc37a5788e0091bc7e1dc1ddc6b471cded4256ee63e11b7d1e6431c91",
+  "/workspace/results/statistics/08_cycle4_design/label_free_structure_cycle4_info.json": "726fbf24e9618655f1ca51cc6e31fe94e14e45dd00786e20dae463daee923914",
+  "/workspace/results/statistics/08_cycle4_design/gate_cycle4_d27.json": "b64c65675466798b3d1b5a4612d741b06a8ff48f1e2c86b60a2ced6f91cf034f",
+  "/workspace/results/statistics/08_cycle4_design/power_simulation_cycle4_d27.json": "f926dc95e1c5e4ba2e84e595d195b916630ddbf41f80990edb664ccd993597dc",
+  "/workspace/results/statistics/08_cycle4_design/feasibility_h7.json": "1ee092c9c4bbabdc0aa2bf1087c3c5850b4bc2175afcdbf659bf9f79014e0b90",
+  "/workspace/work/statistics/08_cycle4_d27/d27_a_audit.py": "42863710d610ba322e61e08a78c425c1323c613fb1c549d87013cc4de69d4a34",
+  "/workspace/work/statistics/08_cycle4_d27/d27_b_repro.py": "230905a406b001c1251f4f56f1436597330182282984ade4d0d0c04e262e6ed2",
+  "/workspace/work/statistics/08_cycle4_d27/d27_b2_repro_a1.py": "b82c5213bcd2162558de503f88ec27cac4dbaa73df19a53f3455860fc6a01f3f",
+  "/workspace/work/statistics/08_cycle4_d27/d27_c_gate.py": "3fba4b6de68e6eeeabe26cc0c78d1ac79f86ff471f3aebded3483fe4834cdf3f",
+  "/workspace/work/statistics/08_cycle4_d27/d27_print_gate.py": "14ef4d94ecbc143e0671fb574dd62931baf0f73f447e416ad0f4a567373d7237",
+  "/workspace/work/statistics/08_cycle4_d27/d27_d_structure.py": "a751db7fbc9248f64eb7d9d41ae62f7eb331acce6de5332d017d08677f4f3086",
+  "/workspace/work/statistics/08_cycle4_d27/d27_e_manifest.py": "f777ce532cd620656bcdcc80d27fbf9ff6236a2b85c01d1d6c1070ebc7151057",
+  "/workspace/work/statistics/08_cycle4_d27/d27_audit.json": "cdfe7d735add86a997cbf524cad6d15c00c304b6b692f00343dfbfeca6c4de4e",
+  "/workspace/work/statistics/08_cycle4_d27/d27_repro_check.json": "70f0de4f54f04b548a15007de0f2f72598b92d3b23628ea6f06c9aed49a5aec5",
+  "/workspace/work/statistics/08_cycle4_d27/d27_repro_check_a1.json": "91456c159c8b6a79a608df5adb7ae04e79830763d33805420793912a7c72854e",
+  "/workspace/work/statistics/08_cycle4/h7_simulate.py": "265be37dc80c4b7a57f5e7118207826d6f826f40d1b267a2cf3a9660a9506d85",
+  "/workspace/work/statistics/08_cycle4/h7_feasibility.py": "f1d5280beca9fb4bb1b00352dc0681b4fbdf7836c4c934a4e45fc032fd7303bf",
+  "/workspace/work/statistics/08_cycle4/h7_freeze.py": "0a1f52db85aab341b41763143efd0e783ef66ef831cff4c7d23db10b5243b479",
+  "/workspace/work/statistics/08_cycle4/a1_frozen_p5.py": "548cc503f2c9eab158fa2f27f9072b4eda715e307f77dd5d84e9aad01add137b",
+  "/workspace/work/statistics/08_cycle4/sim_partA.json": "678f70daefbc5ef17820e7c39445fde87732698f1b158e556272748f0fde0184",
+  "/workspace/work/statistics/08_cycle4/sim_partB.json": "cc4a1bdc8f819d8b645df2ebf5dda77097baf728527f029ff3541ca2996f5208",
+  "/workspace/work/statistics/08_cycle4/a1_results.json": "fc1489e7c1cdbd900298c19de576a1bd4ac7aeb55a08afaf208730991c4064ea"
+ }
+}

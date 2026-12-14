@@ -1,0 +1,45 @@
+{
+ "real_labels_read": false,
+ "setup_s": 47.40760743300052,
+ "checks": {
+  "SMF1_p50_w10/rep0": {
+   "P5": [
+    0.546,
+    0.546
+   ],
+   "n_added": [
+    250,
+    250
+   ],
+   "comp_adj_p_maxdiff": 0.0,
+   "exact": true
+  },
+  "SMF2_5x10_w100/rep0": {
+   "P5": [
+    0.003,
+    0.003
+   ],
+   "n_added": [
+    4996,
+    4996
+   ],
+   "comp_adj_p_maxdiff": 0.0,
+   "exact": true
+  },
+  "CC3_len/rep0": {
+   "P5": [
+    0.062,
+    0.062
+   ],
+   "n_added": [
+    14400,
+    14400
+   ],
+   "comp_adj_p_maxdiff": 0.0,
+   "exact": true
+  }
+ },
+ "all_exact": true,
+ "total_s": 55.81402742100181,
+ "peak_rss_mb": 3344.7109375
+}

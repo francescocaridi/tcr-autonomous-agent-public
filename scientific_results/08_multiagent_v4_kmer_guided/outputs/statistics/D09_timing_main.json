@@ -1,0 +1,12 @@
+{
+ "start": "2026-12-11T02:33:24",
+ "mode": "timing (synthetic labels; no real-label outcome computed)",
+ "ncol": 1001,
+ "seconds_one_fold_all_pipelines": 8.3,
+ "projected_engine_seconds": 415.0,
+ "projection_note": "x5 folds x R=10",
+ "peak_rss_MB": 2075,
+ "superset_size": 90026,
+ "band_size_fold0": 79264,
+ "verify": "score and OLS asserts passed"
+}

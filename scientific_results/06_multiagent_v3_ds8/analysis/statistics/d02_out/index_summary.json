@@ -1,0 +1,155 @@
+{
+ "n_rows_total": 93636523,
+ "n_canonical_total": 93143246,
+ "n_unique_canonical_junctions": 51505452,
+ "n_public_inc_ge2": 8118451,
+ "nnz_public": 49756245,
+ "n_inc_ge5": 2115252,
+ "n_inc_ge10": 880120,
+ "n_inc_ge20": 369360,
+ "n_inc_ge50": 110305,
+ "n_inc_ge100": 40009,
+ "n_inc_ge454": 1827,
+ "max_incidence": 904,
+ "nnz_inc_ge5": 34882541,
+ "nnz_inc_ge10": 27012363,
+ "incidence_hist_1to30": [
+  43387001,
+  3863557,
+  1411978,
+  727664,
+  443110,
+  296392,
+  212489,
+  159416,
+  123725,
+  98517,
+  80386,
+  66494,
+  55960,
+  47774,
+  41174,
+  35922,
+  31570,
+  27961,
+  25002,
+  22086,
+  20174,
+  18192,
+  16564,
+  14871,
+  13521,
+  12722,
+  11702,
+  10569,
+  9909,
+  9216
+ ],
+ "rare_pairs": {
+  "OE_median": 0.9954466018787291,
+  "OE_q99": 1.4456541340423708,
+  "OE_q999": 1.6621504840586103,
+  "n_pairs_robust_z_gt6": 4,
+  "flagged_composition": {
+   "T1D+T1D": 1,
+   "FDR+FDR": 1,
+   "FDR+T1D": 1,
+   "SDR+T1D": 1
+  },
+  "top10": [
+   {
+    "i": 219,
+    "j": 348,
+    "shared_rare": 1198,
+    "OE": 40.36,
+    "robust_z_logOE": 22.3,
+    "groups": "T1D+FDR"
+   },
+   {
+    "i": 100,
+    "j": 233,
+    "shared_rare": 873,
+    "OE": 30.92,
+    "robust_z_logOE": 20.7,
+    "groups": "FDR+FDR"
+   },
+   {
+    "i": 5,
+    "j": 420,
+    "shared_rare": 1551,
+    "OE": 23.73,
+    "robust_z_logOE": 19.1,
+    "groups": "T1D+T1D"
+   },
+   {
+    "i": 264,
+    "j": 330,
+    "shared_rare": 102,
+    "OE": 2.73,
+    "robust_z_logOE": 6.1,
+    "groups": "T1D+SDR"
+   },
+   {
+    "i": 507,
+    "j": 541,
+    "shared_rare": 36,
+    "OE": 2.33,
+    "robust_z_logOE": 5.1,
+    "groups": "FDR+FDR"
+   },
+   {
+    "i": 507,
+    "j": 725,
+    "shared_rare": 26,
+    "OE": 2.2,
+    "robust_z_logOE": 4.8,
+    "groups": "FDR+CTRL"
+   },
+   {
+    "i": 530,
+    "j": 881,
+    "shared_rare": 37,
+    "OE": 2.18,
+    "robust_z_logOE": 4.7,
+    "groups": "SDR+CTRL"
+   },
+   {
+    "i": 477,
+    "j": 613,
+    "shared_rare": 22,
+    "OE": 2.16,
+    "robust_z_logOE": 4.7,
+    "groups": "FDR+FDR"
+   },
+   {
+    "i": 466,
+    "j": 507,
+    "shared_rare": 28,
+    "OE": 2.13,
+    "robust_z_logOE": 4.6,
+    "groups": "FDR+FDR"
+   },
+   {
+    "i": 210,
+    "j": 275,
+    "shared_rare": 32,
+    "OE": 2.09,
+    "robust_z_logOE": 4.5,
+    "groups": "T1D+FDR"
+   }
+  ]
+ },
+ "timing_s": {
+  "load": 5.008106708526611,
+  "sort": 10.622997045516968,
+  "build_csr": 2.100071907043457,
+  "pairs": 0.5921337604522705,
+  "total": 19.854962825775146
+ },
+ "maxrss_MB": 3094.36328125,
+ "disk_bytes": {
+  "pub_hash.npy": 64947736,
+  "pub_indptr.npy": 64947744,
+  "pub_indices.npy": 99512618
+ }
+}

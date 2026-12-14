@@ -1,0 +1,21 @@
+{
+  "n_repertoires": 100,
+  "n_positive": 50,
+  "n_negative": 50,
+  "n_rows_total": 2500000,
+  "sum_unique_within_repertoire": 2498572,
+  "n_duplicate_rows_total": 1428,
+  "n_global_distinct": 2116819,
+  "n_shared_ge2": 149170,
+  "max_prevalence": 98,
+  "row_len_mean": 14.876938,
+  "row_len_sd": 1.8336292275582873,
+  "unique_len_mean": 14.877871039938013,
+  "unique_len_sd": 1.833389271448714,
+  "invalid_aa_sequences": 0,
+  "na_cells": 0,
+  "empty_cells": 0,
+  "pairwise_overlap_mean": 1222.7872727272727,
+  "pairwise_overlap_median": 1219.0,
+  "pairwise_overlap_max": 1658
+}

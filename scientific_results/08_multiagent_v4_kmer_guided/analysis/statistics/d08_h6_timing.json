@@ -1,0 +1,15 @@
+{
+ "start": "2026-12-11T02:39:25",
+ "mode": "timing",
+ "seconds_engine_one_repeat": 27.2,
+ "seconds_per_fold": [
+  5.1,
+  4.8,
+  4.8,
+  4.7,
+  6.3
+ ],
+ "projected_full_seconds_R10": 272.0,
+ "Yall_cols": 3001,
+ "note": "timing only; no AUCs inspected or saved"
+}

@@ -1,0 +1,42 @@
+=== DATA CONTRACT VERIFICATION ===
+metadata rows: 100
+metadata columns: ['repertoire_id', 'filename', 'label_positive']
+label counts: {False: 50, True: 50}
+expected repertoire files: 100; missing: 0; extra .tsv.gz: 0
+  processed 20/100 repertoires
+  processed 40/100 repertoires
+  processed 60/100 repertoires
+  processed 80/100 repertoires
+  processed 100/100 repertoires
+schema_ok (only junction_aa): True
+total rows: 2500000
+sum of within-repertoire unique sequences: 2498572
+sum of duplicate rows within repertoires: 1428
+NA cells: 0; empty strings: 0; invalid-AA sequences: 0
+row-level length: mean=14.877 sd=1.834 min=1 max=29 median=15.0
+unique-sequence length: mean=14.878 sd=1.833 min=1 max=29 median=15.0
+global distinct sequences (by exact string): 2116819
+prevalence distribution (n_repertoires: n_sequences):
+  1: 1967649
+  2: 114555
+  3: 17836
+  4: 6608
+  5: 3226
+  6: 1697
+  7: 918
+  8: 492
+  9: 263
+  10: 134
+  20: 26
+  30: 47
+  40: 28
+  50: 41
+  60: 51
+  70: 40
+  80: 40
+  90: 41
+sequences present in >=2 repertoires: 149170 (7.047% of distinct)
+max prevalence: 98
+shared-sequence set size: 149170
+presence entries for shared sequences: 530923
+pairwise repertoire exact-sequence overlap (shared seqs): mean=1222.79 median=1219 min=1019 max=1658 frac_zero=0.000

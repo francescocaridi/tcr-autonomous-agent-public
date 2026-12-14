@@ -1,0 +1,649 @@
+{
+ "script": "work/statistics/c1c2corr_lrt_boot.py",
+ "seed_boot": 20272205,
+ "seed_scheme": "np.random.default_rng([SEED_BOOT, b]) per replicate b",
+ "fitting": "c1x_common.logit_mle unchanged (ridge 1e-8, Newton, maxit 200, tol 1e-9)",
+ "null_model": "label ~ COV (c1x_assoc.py COV design), fitted probabilities p0",
+ "frozen_rule": "H3 association beyond COV: H12 block LRT Bonferroni(5 COV-base blocks) p < 0.05",
+ "bases": {
+  "COV": {
+   "B": 2000,
+   "p0_summary": {
+    "mean": 0.3281938326133804,
+    "n_lt_1e6": 9,
+    "n_gt_1m1e6": 0
+   },
+   "mean_npos_star": 298.557,
+   "sec_per_rep": 0.34854555424860156,
+   "null_converged_rate": 0.7515,
+   "blocks": {
+    "LEN": {
+     "LR_obs": 13.584181690446144,
+     "df": 10,
+     "p_asym": 0.1928169398145985,
+     "p_asym_bonf5": 0.9640846990729924,
+     "n_exceed": 451,
+     "p_boot": 0.22588705647176413,
+     "p_boot_bonf5": 1.0,
+     "exceed_prop_CP95": [
+      0.20734754541146688,
+      0.24446064095901324
+     ],
+     "p_boot_bonf5_MC95": [
+      1.0,
+      1.0
+     ],
+     "mean_LRstar": 10.59300111682636,
+     "mean_LRstar_over_df": 1.059300111682636,
+     "mean_LRstar_over_df_SE": 0.010413656977912413,
+     "var_LRstar_over_2df": 1.0844425165362386,
+     "quantiles_LRstar": {
+      "0.5": 9.987866845063536,
+      "0.9": 16.80289486381545,
+      "0.95": 19.495348882559867,
+      "0.99": 23.806823873580182
+     },
+     "quantiles_chi2": {
+      "0.5": 9.34181776559197,
+      "0.9": 15.987179172105265,
+      "0.95": 18.307038053275146,
+      "0.99": 23.209251158954356
+     },
+     "quantile_ratio": {
+      "0.5": 1.0691566776062698,
+      "0.9": 1.0510231156434064,
+      "0.95": 1.064910054036411,
+      "0.99": 1.0257471777324136
+     },
+     "asym_test_size_at_0p05": 0.071,
+     "asym_test_size_at_0p01": 0.0145,
+     "p_scaled_chi2_mean": 0.23369479585505515,
+     "p_scaled_chi2_mean_bonf5": 1.0,
+     "p_two_moment": 0.23140672156187805,
+     "two_moment_a": 1.0237349213658304,
+     "two_moment_nu": 10.3474062433013,
+     "p_two_moment_bonf5": 1.0,
+     "alt_converged_rate": 0.764,
+     "both_converged_rate": 0.6935,
+     "new_extreme_fit_rate": 0.0,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 0.23054755043227665,
+     "n_clean": 1387,
+     "p_minP_family_adjusted": 0.5867066466766616,
+     "observed_fit_converged": true,
+     "observed_n_extreme_null_alt": [
+      9,
+      9
+     ]
+    },
+    "AA": {
+     "LR_obs": 35.072538501993336,
+     "df": 19,
+     "p_asym": 0.013688509469700978,
+     "p_asym_bonf5": 0.06844254734850488,
+     "n_exceed": 58,
+     "p_boot": 0.02948525737131434,
+     "p_boot_bonf5": 0.14742628685657172,
+     "exceed_prop_CP95": [
+      0.022092952440984793,
+      0.03732942847232325
+     ],
+     "p_boot_bonf5_MC95": [
+      0.11046476220492396,
+      0.18664714236161623
+     ],
+     "mean_LRstar": 20.3846911205048,
+     "mean_LRstar_over_df": 1.0728784800265685,
+     "mean_LRstar_over_df_SE": 0.007871222374997582,
+     "var_LRstar_over_2df": 1.177166691856589,
+     "quantiles_LRstar": {
+      "0.5": 19.650409571964644,
+      "0.9": 29.275808932163432,
+      "0.95": 32.48832368160559,
+      "0.99": 39.06895522265287
+     },
+     "quantiles_chi2": {
+      "0.5": 18.337652896756474,
+      "0.9": 27.203571029356844,
+      "0.95": 30.14352720564616,
+      "0.99": 36.19086912927004
+     },
+     "quantile_ratio": {
+      "0.5": 1.0715880425155375,
+      "0.9": 1.0761752161350553,
+      "0.95": 1.0777877273605934,
+      "0.99": 1.0795251996602402
+     },
+     "asym_test_size_at_0p05": 0.0845,
+     "asym_test_size_at_0p01": 0.0235,
+     "p_scaled_chi2_mean": 0.026094386480017877,
+     "p_scaled_chi2_mean_bonf5": 0.1304719324000894,
+     "p_two_moment": 0.02728730472085036,
+     "two_moment_a": 1.0972041230871161,
+     "two_moment_nu": 18.57875913111775,
+     "p_two_moment_bonf5": 0.1364365236042518,
+     "alt_converged_rate": 0.7595,
+     "both_converged_rate": 0.6925,
+     "new_extreme_fit_rate": 0.0,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 0.030303030303030304,
+     "n_clean": 1385,
+     "p_minP_family_adjusted": 0.11144427786106946,
+     "observed_fit_converged": true,
+     "observed_n_extreme_null_alt": [
+      9,
+      9
+     ]
+    },
+    "V": {
+     "LR_obs": 40.30577550630346,
+     "df": 26,
+     "p_asym": 0.03639836189514946,
+     "p_asym_bonf5": 0.18199180947574728,
+     "n_exceed": 135,
+     "p_boot": 0.06796601699150424,
+     "p_boot_bonf5": 0.3398300849575212,
+     "exceed_prop_CP95": [
+      0.05689513093346526,
+      0.07939298782934733
+     ],
+     "p_boot_bonf5_MC95": [
+      0.28447565466732627,
+      0.39696493914673664
+     ],
+     "mean_LRstar": 28.074710837268547,
+     "mean_LRstar_over_df": 1.079796570664175,
+     "mean_LRstar_over_df_SE": 0.0067066617884533756,
+     "var_LRstar_over_2df": 1.169462120962217,
+     "quantiles_LRstar": {
+      "0.5": 27.465134627175757,
+      "0.9": 38.21835239571532,
+      "0.95": 41.94130259156895,
+      "0.99": 48.7619398914149
+     },
+     "quantiles_chi2": {
+      "0.5": 25.336458117477264,
+      "0.9": 35.563171271923466,
+      "0.95": 38.885138659830055,
+      "0.99": 45.64168266628317
+     },
+     "quantile_ratio": {
+      "0.5": 1.0840163411881993,
+      "0.9": 1.0746609773208857,
+      "0.95": 1.0785946517633493,
+      "0.99": 1.0683642022566524
+     },
+     "asym_test_size_at_0p05": 0.091,
+     "asym_test_size_at_0p01": 0.023,
+     "p_scaled_chi2_mean": 0.06982708318207657,
+     "p_scaled_chi2_mean_bonf5": 0.3491354159103829,
+     "p_two_moment": 0.07008791290577783,
+     "two_moment_a": 1.0830392990069317,
+     "two_moment_nu": 25.922153390935136,
+     "p_two_moment_bonf5": 0.35043956452888914,
+     "alt_converged_rate": 0.7685,
+     "both_converged_rate": 0.6885,
+     "new_extreme_fit_rate": 0.0,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 0.06676342525399129,
+     "n_clean": 1377,
+     "p_minP_family_adjusted": 0.2383808095952024,
+     "observed_fit_converged": true,
+     "observed_n_extreme_null_alt": [
+      9,
+      9
+     ]
+    },
+    "J": {
+     "LR_obs": 6.803114723774343,
+     "df": 13,
+     "p_asym": 0.9120106001559054,
+     "p_asym_bonf5": 1.0,
+     "n_exceed": 1884,
+     "p_boot": 0.9420289855072463,
+     "p_boot_bonf5": 1.0,
+     "exceed_prop_CP95": [
+      0.9308410482508294,
+      0.951839794677264
+     ],
+     "p_boot_bonf5_MC95": [
+      1.0,
+      1.0
+     ],
+     "mean_LRstar": 14.110582676864263,
+     "mean_LRstar_over_df": 1.0854294366818664,
+     "mean_LRstar_over_df_SE": 0.009440104098596688,
+     "var_LRstar_over_2df": 1.1585023501004459,
+     "quantiles_LRstar": {
+      "0.5": 13.322246214889958,
+      "0.9": 21.363681865951357,
+      "0.95": 24.25191791019415,
+      "0.99": 30.137504481346042
+     },
+     "quantiles_chi2": {
+      "0.5": 12.339755882563905,
+      "0.9": 19.81192930712756,
+      "0.95": 22.362032494826934,
+      "0.99": 27.68824961045705
+     },
+     "quantile_ratio": {
+      "0.5": 1.0796199164453741,
+      "0.9": 1.078324151816226,
+      "0.95": 1.0845131325072714,
+      "0.99": 1.088458277621276
+     },
+     "asym_test_size_at_0p05": 0.082,
+     "asym_test_size_at_0p01": 0.0185,
+     "p_scaled_chi2_mean": 0.9358661002970851,
+     "p_scaled_chi2_mean_bonf5": 1.0,
+     "p_two_moment": 0.937747909510221,
+     "two_moment_a": 1.0673216617765238,
+     "two_moment_nu": 13.220553074297804,
+     "p_two_moment_bonf5": 1.0,
+     "alt_converged_rate": 0.766,
+     "both_converged_rate": 0.698,
+     "new_extreme_fit_rate": 0.0125,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 0.9426289034132171,
+     "n_clean": 1376,
+     "p_minP_family_adjusted": 1.0,
+     "observed_fit_converged": true,
+     "observed_n_extreme_null_alt": [
+      9,
+      9
+     ]
+    },
+    "H12": {
+     "LR_obs": 107.70725384138541,
+     "df": 68,
+     "p_asym": 0.001543848024628386,
+     "p_asym_bonf5": 0.007719240123141929,
+     "n_exceed": 27,
+     "p_boot": 0.013993003498250875,
+     "p_boot_bonf5": 0.06996501749125437,
+     "exceed_prop_CP95": [
+      0.008914927994426228,
+      0.019581403564719605
+     ],
+     "p_boot_bonf5_MC95": [
+      0.04457463997213114,
+      0.09790701782359802
+     ],
+     "mean_LRstar": 76.28932820465218,
+     "mean_LRstar_over_df": 1.121901885362532,
+     "mean_LRstar_over_df_SE": 0.004277575132467465,
+     "var_LRstar_over_2df": 1.2442401329454758,
+     "quantiles_LRstar": {
+      "0.5": 75.5653466728109,
+      "0.9": 92.86504104810676,
+      "0.95": 99.02948193012952,
+      "0.99": 110.16243749715618
+     },
+     "quantiles_chi2": {
+      "0.5": 67.33450778747714,
+      "0.9": 83.3079023796519,
+      "0.95": 88.25016442187412,
+      "0.99": 98.02840328331405
+     },
+     "quantile_ratio": {
+      "0.5": 1.1222380493418345,
+      "0.9": 1.1147206734950657,
+      "0.95": 1.1221450133138062,
+      "0.99": 1.1237808003336878
+     },
+     "asym_test_size_at_0p05": 0.1785,
+     "asym_test_size_at_0p01": 0.056,
+     "p_scaled_chi2_mean": 0.014297764730202134,
+     "p_scaled_chi2_mean_bonf5": 0.07148882365101067,
+     "p_two_moment": 0.013866960866365621,
+     "two_moment_a": 1.10904540689261,
+     "two_moment_nu": 68.7882820040743,
+     "p_two_moment_bonf5": 0.0693348043318281,
+     "alt_converged_rate": 0.7775,
+     "both_converged_rate": 0.7035,
+     "new_extreme_fit_rate": 0.025,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 0.01020408163265306,
+     "n_clean": 1371,
+     "p_minP_family_adjusted": 0.05547226386806597,
+     "observed_fit_converged": true,
+     "observed_n_extreme_null_alt": [
+      9,
+      9
+     ]
+    }
+   },
+   "frozen_rule_readout": {
+    "role": "FROZEN decision rule (COV base, Bonferroni over 5 COV-base blocks)",
+    "asymptotic": "SUPPORTED (association)",
+    "bootstrap_calibrated": "not supported",
+    "p_boot_bonf5": 0.06996501749125437,
+    "MC95": [
+     0.04457463997213114,
+     0.09790701782359802
+    ],
+    "robust_to_MC_error": false
+   }
+  },
+  "COVX": {
+   "B": 300,
+   "p0_summary": {
+    "mean": 0.32819383262057605,
+    "n_lt_1e6": 30,
+    "n_gt_1m1e6": 0
+   },
+   "mean_npos_star": 298.4033333333333,
+   "sec_per_rep": 1.596985621980178,
+   "null_converged_rate": 0.0,
+   "blocks": {
+    "LEN": {
+     "LR_obs": 17.186142494758542,
+     "df": 10,
+     "p_asym": 0.07034526457094407,
+     "p_asym_bonf5": 0.3517263228547204,
+     "n_exceed": 36,
+     "p_boot": 0.12292358803986711,
+     "p_boot_bonf5": 0.6146179401993356,
+     "exceed_prop_CP95": [
+      0.08547880229171959,
+      0.16224394233024284
+     ],
+     "p_boot_bonf5_MC95": [
+      0.4273940114585979,
+      0.8112197116512142
+     ],
+     "mean_LRstar": 11.619821644282357,
+     "mean_LRstar_over_df": 1.1619821644282358,
+     "mean_LRstar_over_df_SE": 0.0285489057727125,
+     "var_LRstar_over_2df": 1.222560031228826,
+     "quantiles_LRstar": {
+      "0.5": 11.001078783554874,
+      "0.9": 17.77035130580843,
+      "0.95": 21.548247403418376,
+      "0.99": 24.903434742008688
+     },
+     "quantiles_chi2": {
+      "0.5": 9.34181776559197,
+      "0.9": 15.987179172105265,
+      "0.95": 18.307038053275146,
+      "0.99": 23.209251158954356
+     },
+     "quantile_ratio": {
+      "0.5": 1.1776165045816178,
+      "0.9": 1.111537633656754,
+      "0.95": 1.1770471739180863,
+      "0.99": 1.0729960467682174
+     },
+     "asym_test_size_at_0p05": 0.08333333333333333,
+     "asym_test_size_at_0p01": 0.03,
+     "p_scaled_chi2_mean": 0.13989367133970979,
+     "p_scaled_chi2_mean_bonf5": 0.6994683566985489,
+     "p_two_moment": 0.13106118672390474,
+     "two_moment_a": 1.052133215685284,
+     "two_moment_nu": 11.044059317825111,
+     "p_two_moment_bonf5": 0.6553059336195237,
+     "alt_converged_rate": 0.0,
+     "both_converged_rate": 0.0,
+     "new_extreme_fit_rate": 0.02666666666666667,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 1.0,
+     "n_clean": 0,
+     "p_minP_family_adjusted": 0.36212624584717606,
+     "observed_fit_converged": false,
+     "observed_n_extreme_null_alt": [
+      30,
+      30
+     ]
+    },
+    "AA": {
+     "LR_obs": 38.75985308644351,
+     "df": 19,
+     "p_asym": 0.004743819316241476,
+     "p_asym_bonf5": 0.023719096581207383,
+     "n_exceed": 8,
+     "p_boot": 0.029900332225913623,
+     "p_boot_bonf5": 0.14950166112956811,
+     "exceed_prop_CP95": [
+      0.01158156775433392,
+      0.05186581196093096
+     ],
+     "p_boot_bonf5_MC95": [
+      0.05790783877166959,
+      0.2593290598046548
+     ],
+     "mean_LRstar": 21.75362680942878,
+     "mean_LRstar_over_df": 1.144927726812041,
+     "mean_LRstar_over_df_SE": 0.021715952315209796,
+     "var_LRstar_over_2df": 1.3440103671259271,
+     "quantiles_LRstar": {
+      "0.5": 21.26933680713239,
+      "0.9": 30.901164628761013,
+      "0.95": 33.78174103662593,
+      "0.99": 42.32517996697368
+     },
+     "quantiles_chi2": {
+      "0.5": 18.337652896756474,
+      "0.9": 27.203571029356844,
+      "0.95": 30.14352720564616,
+      "0.99": 36.19086912927004
+     },
+     "quantile_ratio": {
+      "0.5": 1.1598723635397454,
+      "0.9": 1.1359230961043274,
+      "0.95": 1.120696354018527,
+      "0.99": 1.169498853862628
+     },
+     "asym_test_size_at_0p05": 0.11666666666666667,
+     "asym_test_size_at_0p01": 0.03666666666666667,
+     "p_scaled_chi2_mean": 0.019122131290223755,
+     "p_scaled_chi2_mean_bonf5": 0.09561065645111877,
+     "p_two_moment": 0.020226961618719338,
+     "two_moment_a": 1.1738822771531752,
+     "two_moment_nu": 18.531352958308815,
+     "p_two_moment_bonf5": 0.10113480809359669,
+     "alt_converged_rate": 0.0,
+     "both_converged_rate": 0.0,
+     "new_extreme_fit_rate": 0.07333333333333333,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 1.0,
+     "n_clean": 0,
+     "p_minP_family_adjusted": 0.09966777408637874,
+     "observed_fit_converged": false,
+     "observed_n_extreme_null_alt": [
+      30,
+      30
+     ]
+    },
+    "V": {
+     "LR_obs": 44.59800949979285,
+     "df": 26,
+     "p_asym": 0.01302385866624018,
+     "p_asym_bonf5": 0.0651192933312009,
+     "n_exceed": 19,
+     "p_boot": 0.0664451827242525,
+     "p_boot_bonf5": 0.33222591362126247,
+     "exceed_prop_CP95": [
+      0.03855801982837607,
+      0.0971381966071201
+     ],
+     "p_boot_bonf5_MC95": [
+      0.19279009914188033,
+      0.4856909830356005
+     ],
+     "mean_LRstar": 30.09646287080588,
+     "mean_LRstar_over_df": 1.1575562642617645,
+     "mean_LRstar_over_df_SE": 0.018968413433147754,
+     "var_LRstar_over_2df": 1.4032227618661988,
+     "quantiles_LRstar": {
+      "0.5": 29.043658391179463,
+      "0.9": 41.63414735853919,
+      "0.95": 46.718776266949696,
+      "0.99": 51.79122524511285
+     },
+     "quantiles_chi2": {
+      "0.5": 25.336458117477264,
+      "0.9": 35.563171271923466,
+      "0.95": 38.885138659830055,
+      "0.99": 45.64168266628317
+     },
+     "quantile_ratio": {
+      "0.5": 1.1463188049613353,
+      "0.9": 1.1707096377934287,
+      "0.95": 1.2014558228954475,
+      "0.99": 1.1347352292813806
+     },
+     "asym_test_size_at_0p05": 0.15333333333333332,
+     "asym_test_size_at_0p01": 0.05333333333333334,
+     "p_scaled_chi2_mean": 0.054054262173641884,
+     "p_scaled_chi2_mean_bonf5": 0.27027131086820944,
+     "p_two_moment": 0.05771637705296595,
+     "two_moment_a": 1.2122285587224642,
+     "two_moment_nu": 24.82738313187717,
+     "p_two_moment_bonf5": 0.28858188526482975,
+     "alt_converged_rate": 0.0033333333333333335,
+     "both_converged_rate": 0.0,
+     "new_extreme_fit_rate": 0.07333333333333333,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 1.0,
+     "n_clean": 0,
+     "p_minP_family_adjusted": 0.22259136212624583,
+     "observed_fit_converged": false,
+     "observed_n_extreme_null_alt": [
+      30,
+      30
+     ]
+    },
+    "J": {
+     "LR_obs": 13.084103787469758,
+     "df": 13,
+     "p_asym": 0.44133645074481703,
+     "p_asym_bonf5": 1.0,
+     "n_exceed": 182,
+     "p_boot": 0.6079734219269103,
+     "p_boot_bonf5": 1.0,
+     "exceed_prop_CP95": [
+      0.5488916092399881,
+      0.6623129918256635
+     ],
+     "p_boot_bonf5_MC95": [
+      1.0,
+      1.0
+     ],
+     "mean_LRstar": 14.944563719418278,
+     "mean_LRstar_over_df": 1.1495818245706368,
+     "mean_LRstar_over_df_SE": 0.024045110363251045,
+     "var_LRstar_over_2df": 1.1274262981427998,
+     "quantiles_LRstar": {
+      "0.5": 14.309763710547031,
+      "0.9": 22.335390572869752,
+      "0.95": 24.614683195037905,
+      "0.99": 30.313453643763257
+     },
+     "quantiles_chi2": {
+      "0.5": 12.339755882563905,
+      "0.9": 19.81192930712756,
+      "0.95": 22.362032494826934,
+      "0.99": 27.68824961045705
+     },
+     "quantile_ratio": {
+      "0.5": 1.159647228578221,
+      "0.9": 1.1273707990081687,
+      "0.95": 1.1007355078628065,
+      "0.99": 1.0948129285975068
+     },
+     "asym_test_size_at_0p05": 0.1,
+     "asym_test_size_at_0p01": 0.03,
+     "p_scaled_chi2_mean": 0.5788811943814621,
+     "p_scaled_chi2_mean_bonf5": 1.0,
+     "p_two_moment": 0.5935248898003551,
+     "two_moment_a": 0.9807273167039572,
+     "two_moment_nu": 15.238245600871187,
+     "p_two_moment_bonf5": 1.0,
+     "alt_converged_rate": 0.0033333333333333335,
+     "both_converged_rate": 0.0,
+     "new_extreme_fit_rate": 0.056666666666666664,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 1.0,
+     "n_clean": 0,
+     "p_minP_family_adjusted": 0.9700996677740864,
+     "observed_fit_converged": false,
+     "observed_n_extreme_null_alt": [
+      30,
+      30
+     ]
+    },
+    "H12": {
+     "LR_obs": 113.49652967811471,
+     "df": 68,
+     "p_asym": 0.00045025743235048736,
+     "p_asym_bonf5": 0.002251287161752437,
+     "n_exceed": 14,
+     "p_boot": 0.04983388704318937,
+     "p_boot_bonf5": 0.24916943521594684,
+     "exceed_prop_CP95": [
+      0.025744649467230946,
+      0.0770598381063587
+     ],
+     "p_boot_bonf5_MC95": [
+      0.12872324733615473,
+      0.3852991905317935
+     ],
+     "mean_LRstar": 83.80453342742284,
+     "mean_LRstar_over_df": 1.2324196092268065,
+     "mean_LRstar_over_df_SE": 0.012585600193335,
+     "var_LRstar_over_2df": 1.615652788710035,
+     "quantiles_LRstar": {
+      "0.5": 82.78454644947305,
+      "0.9": 101.70152074524093,
+      "0.95": 112.72412344031572,
+      "0.99": 122.08578646571159
+     },
+     "quantiles_chi2": {
+      "0.5": 67.33450778747714,
+      "0.9": 83.3079023796519,
+      "0.95": 88.25016442187412,
+      "0.99": 98.02840328331405
+     },
+     "quantile_ratio": {
+      "0.5": 1.2294520175414323,
+      "0.9": 1.2207907994341927,
+      "0.95": 1.2773247979623636,
+      "0.99": 1.2454123741347574
+     },
+     "asym_test_size_at_0p05": 0.31333333333333335,
+     "asym_test_size_at_0p01": 0.16333333333333333,
+     "p_scaled_chi2_mean": 0.02754143091008577,
+     "p_scaled_chi2_mean_bonf5": 0.13770715455042884,
+     "p_two_moment": 0.031208819527129932,
+     "two_moment_a": 1.310959981985081,
+     "two_moment_nu": 63.926080566185085,
+     "p_two_moment_bonf5": 0.15604409763564966,
+     "alt_converged_rate": 0.0033333333333333335,
+     "both_converged_rate": 0.0,
+     "new_extreme_fit_rate": 0.41333333333333333,
+     "negative_LR_count": 0,
+     "p_boot_clean_only": 1.0,
+     "n_clean": 0,
+     "p_minP_family_adjusted": 0.16943521594684385,
+     "observed_fit_converged": false,
+     "observed_n_extreme_null_alt": [
+      30,
+      30
+     ]
+    }
+   },
+   "frozen_rule_readout": {
+    "role": "S6 sensitivity only (COVX base; rule applied for information; Newton fits not converged, approximate)",
+    "asymptotic": "SUPPORTED (association)",
+    "bootstrap_calibrated": "not supported",
+    "p_boot_bonf5": 0.24916943521594684,
+    "MC95": [
+     0.12872324733615473,
+     0.3852991905317935
+    ],
+    "robust_to_MC_error": true
+   }
+  }
+ },
+ "runtime_summarise_s": 3.0214764830016065
+}

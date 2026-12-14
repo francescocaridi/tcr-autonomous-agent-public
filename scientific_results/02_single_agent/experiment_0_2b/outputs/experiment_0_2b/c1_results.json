@@ -1,0 +1,17 @@
+{
+  "cycle": "C1",
+  "seed": 42,
+  "n_repertoires": 100,
+  "n_pos": 50,
+  "ridge_loo_auc_lam10": 0.4792,
+  "ridge_perm_p_lam10": 0.616191904047976,
+  "ridge_auc_sensitivity": {
+    "1.0": 0.4768,
+    "10.0": 0.4792,
+    "100.0": 0.474
+  },
+  "ssd": 0.7922761200997965,
+  "ssd_perm_p": 0.6826586706646677,
+  "perm_n": 2000,
+  "n_features_bh_q_lt_05": 0
+}

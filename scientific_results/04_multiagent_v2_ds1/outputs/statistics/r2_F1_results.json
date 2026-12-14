@@ -1,0 +1,189 @@
+{
+ "family": "F1",
+ "n_hypotheses": 24339,
+ "k_min": 8,
+ "k_median": 12.0,
+ "k_max": 308,
+ "B": 2000,
+ "alpha_family": 0.016666666666666666,
+ "observed": {
+  "T_count_p_lt_0p01": 113,
+  "S_sum_neglogp": 16610.022315745664,
+  "HC": -1.3023158560135188,
+  "min_p": 0.00013976868893820438,
+  "n_pos_enriched_p_lt_0p01": 59,
+  "n_neg_enriched_p_lt_0p01": 54,
+  "n_p_lt_0p05": 587
+ },
+ "unrestricted": {
+  "T_null_mean": 106.3105,
+  "T_null_sd": 21.81103137749336,
+  "T_null_q025": 70.0,
+  "T_null_median": 104.0,
+  "T_null_q975": 154.0,
+  "T_null_min": 51.0,
+  "T_null_max": 210.0,
+  "n_null_ge_obs": 717,
+  "p_perm_T_PRIMARY": 0.3588205897051474,
+  "S_null_mean": 16436.505098233243,
+  "S_null_sd": 372.9949867366967,
+  "p_perm_S_descriptive": 0.3183408295852074,
+  "HC_null_mean": -1.3188580378364962,
+  "HC_null_sd": 1.9684098259599676,
+  "p_perm_HC_descriptive": 0.44227886056971516
+ },
+ "nunique_tertile_stratified": {
+  "T_null_mean": 106.4445,
+  "T_null_sd": 22.54533033135687,
+  "T_null_q025": 69.0,
+  "T_null_median": 104.0,
+  "T_null_q975": 155.02499999999986,
+  "T_null_min": 52.0,
+  "T_null_max": 196.0,
+  "n_null_ge_obs": 724,
+  "p_perm_T_PRIMARY": 0.36231884057971014,
+  "S_null_mean": 16453.029700054347,
+  "S_null_sd": 373.0770928898092,
+  "p_perm_S_descriptive": 0.32533733133433285,
+  "HC_null_mean": -1.2973403475411205,
+  "HC_null_sd": 1.9102674585105814,
+  "p_perm_HC_descriptive": 0.46026986506746626
+ },
+ "label_vs_nunique": {
+  "auc_pos_gt_neg": 0.45804687499999996,
+  "mwu_p": 0.1926269889068456,
+  "mean_nunique_pos": 24985.3375,
+  "mean_nunique_neg": 24985.7625
+ },
+ "carried_hypotheses_per_repertoire_vs_nunique_spearman": [
+  -0.0018782799594002876,
+  0.9733011944523734
+ ],
+ "decision": {
+  "unrestricted_p": 0.3588205897051474,
+  "stratified_p": 0.36231884057971014,
+  "supported": false
+ },
+ "top15_by_p_descriptive": [
+  {
+   "label": "CASNSYEQYF",
+   "k": 21,
+   "pos": 19,
+   "neg": 2,
+   "p": 0.00013976868893820438,
+   "fwer_maxstat_p": 0.3448275862068966
+  },
+  {
+   "label": "CSVGGREEGYTF",
+   "k": 25,
+   "pos": 4,
+   "neg": 21,
+   "p": 0.0005688628701686322,
+   "fwer_maxstat_p": 0.8990504747626187
+  },
+  {
+   "label": "CASSLAGFETQYF",
+   "k": 11,
+   "pos": 0,
+   "neg": 11,
+   "p": 0.0008175394941741972,
+   "fwer_maxstat_p": 0.9805097451274363
+  },
+  {
+   "label": "CASTQGQPSMNTEAFF",
+   "k": 18,
+   "pos": 16,
+   "neg": 2,
+   "p": 0.0009666298287311886,
+   "fwer_maxstat_p": 0.9870064967516242
+  },
+  {
+   "label": "CASSQDGVLGMETQYF",
+   "k": 35,
+   "pos": 8,
+   "neg": 27,
+   "p": 0.0010109074136364056,
+   "fwer_maxstat_p": 0.9880059970014993
+  },
+  {
+   "label": "CASIGGSSYNSPLHF",
+   "k": 21,
+   "pos": 18,
+   "neg": 3,
+   "p": 0.0010414219139690728,
+   "fwer_maxstat_p": 0.9910044977511244
+  },
+  {
+   "label": "CASSLNFLSTGELFF",
+   "k": 47,
+   "pos": 13,
+   "neg": 34,
+   "p": 0.0013848414048300082,
+   "fwer_maxstat_p": 0.9950024987506247
+  },
+  {
+   "label": "CASSSAEGIKTQYF",
+   "k": 29,
+   "pos": 6,
+   "neg": 23,
+   "p": 0.0014307219377238077,
+   "fwer_maxstat_p": 0.9955022488755623
+  },
+  {
+   "label": "CSASLLSQPQHF",
+   "k": 10,
+   "pos": 10,
+   "neg": 0,
+   "p": 0.0016895816212933413,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSGDSYEQYF",
+   "k": 10,
+   "pos": 10,
+   "neg": 0,
+   "p": 0.0016895816212933413,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSALGGNEQFF",
+   "k": 23,
+   "pos": 4,
+   "neg": 19,
+   "p": 0.001808781408787548,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSSRVTEAFF",
+   "k": 198,
+   "pos": 113,
+   "neg": 85,
+   "p": 0.0018306781458414048,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSFLGLAGVEANTGELFF",
+   "k": 20,
+   "pos": 17,
+   "neg": 3,
+   "p": 0.001889930743119001,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSPGLAGPYEQYF",
+   "k": 104,
+   "pos": 65,
+   "neg": 39,
+   "p": 0.002757518982398384,
+   "fwer_maxstat_p": 1.0
+  },
+  {
+   "label": "CASSDPGQGAWGETQYF",
+   "k": 195,
+   "pos": 84,
+   "neg": 111,
+   "p": 0.0028222795551791713,
+   "fwer_maxstat_p": 1.0
+  }
+ ]
+}

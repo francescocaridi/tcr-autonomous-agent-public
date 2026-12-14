@@ -1,0 +1,29 @@
+{
+  "kind": "scientific_continuation_3",
+  "source_run": "20261128T113345Z_ma_scientific_2354",
+  "original_parent": "20261127T152217Z_ma_scientific_4509",
+  "checkpoint_manifest_sha256": "b3dcddf0b00115954fee229a8096154608f03b2971aa912c4ee8dd6c91b15be9",
+  "checkpoint_files": 67,
+  "completed_delegations": [
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12
+  ],
+  "interrupted_delegations": [
+    4,
+    5,
+    10,
+    13
+  ],
+  "cycle_1": "executed and reviewed; erratum available",
+  "cycle_2_design": "frozen; simulations completed",
+  "cycle_2_reviewer": "D13 incomplete",
+  "cycle_2_real_labels": "not executed",
+  "independent_replication": false
+}

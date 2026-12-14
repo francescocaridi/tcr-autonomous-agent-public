@@ -1,0 +1,959 @@
+{
+ "TSTAR": 55901,
+ "n_batch": 128,
+ "rarefied_S4": {
+  "n_member_rows": 29,
+  "n_carriers": 28,
+  "v_calls": {
+   "family_level": 16,
+   "gene_level_V20-01": 13
+  },
+  "member_rows_by_status_batch": {
+   "family_level|batch": 2,
+   "family_level|nonbatch": 14,
+   "gene_level_V20-01|batch": 2,
+   "gene_level_V20-01|nonbatch": 11
+  },
+  "carriers_by_status_batch_label": {
+   "family_only|batch|NEG": 1,
+   "family_only|batch|T1D": 1,
+   "family_only|nonbatch|NEG": 6,
+   "family_only|nonbatch|T1D": 7,
+   "gene_only|batch|NEG": 1,
+   "gene_only|batch|T1D": 1,
+   "gene_only|nonbatch|NEG": 1,
+   "gene_only|nonbatch|T1D": 10
+  },
+  "carriers_in_batch": 4,
+  "carriage_vs_batch_table": [
+   [
+    4,
+    124
+   ],
+   [
+    24,
+    756
+   ]
+  ],
+  "fisher_OR": 1.0161290322580645,
+  "fisher_p": 1.0,
+  "observed_family_level_rows": 16,
+  "expected_family_level_rows_from_rep_baseline": 25.540982157630662,
+  "label_display_by_batch": {
+   "batch": {
+    "T1D": "2/43",
+    "NEG": "2/85"
+   },
+   "nonbatch": {
+    "T1D": "17/255",
+    "NEG": "7/525"
+   }
+  },
+  "group_display": {
+   "CTRL": "2/131",
+   "SDR": "0/46",
+   "FDR": "7/433",
+   "T1D": "19/298"
+  },
+  "carriers": [
+   {
+    "i": 56,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8628232169361768
+   },
+   {
+    "i": 129,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8805102040816326
+   },
+   {
+    "i": 135,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8873976647429875
+   },
+   {
+    "i": 200,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8888023537556248
+   },
+   {
+    "i": 205,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8862044462491118
+   },
+   {
+    "i": 221,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8830758426966292
+   },
+   {
+    "i": 254,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8872437357630979
+   },
+   {
+    "i": 265,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.87630128597673
+   },
+   {
+    "i": 342,
+    "status": "family_only",
+    "batch": true,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8807684690037632
+   },
+   {
+    "i": 348,
+    "status": "gene_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8876964769647696
+   },
+   {
+    "i": 361,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.876328184905247
+   },
+   {
+    "i": 372,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8885149347917544
+   },
+   {
+    "i": 387,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8903700941549362
+   },
+   {
+    "i": 407,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8777343184122846
+   },
+   {
+    "i": 418,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8802409834730929
+   },
+   {
+    "i": 464,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8610790536641661
+   },
+   {
+    "i": 498,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.891880695940348
+   },
+   {
+    "i": 522,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8752830799094145
+   },
+   {
+    "i": 580,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8819124078844887
+   },
+   {
+    "i": 589,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8773098791755508
+   },
+   {
+    "i": 614,
+    "status": "family_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8797437950360288
+   },
+   {
+    "i": 636,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8892039487502625
+   },
+   {
+    "i": 723,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8804967129291453
+   },
+   {
+    "i": 789,
+    "status": "gene_only",
+    "batch": true,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.879021879021879
+   },
+   {
+    "i": 833,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8904356370782837
+   },
+   {
+    "i": 869,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8703816607730764
+   },
+   {
+    "i": 878,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 2,
+    "rep_V20_family_frac": 0.8762749813417364
+   },
+   {
+    "i": 887,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8776712328767123
+   }
+  ]
+ },
+ "unrarefied": {
+  "n_member_rows": 65,
+  "n_carriers": 62,
+  "v_calls": {
+   "other:TCRBV29-01": 1,
+   "gene_level_V20-01": 25,
+   "family_level": 39
+  },
+  "member_rows_by_status_batch": {
+   "family_level|batch": 5,
+   "family_level|nonbatch": 34,
+   "gene_level_V20-01|batch": 4,
+   "gene_level_V20-01|nonbatch": 21,
+   "other:TCRBV29-01|nonbatch": 1
+  },
+  "carriers_by_status_batch_label": {
+   "family_only|batch|NEG": 3,
+   "family_only|batch|T1D": 2,
+   "family_only|nonbatch|NEG": 24,
+   "family_only|nonbatch|T1D": 8,
+   "gene_only|batch|NEG": 3,
+   "gene_only|batch|T1D": 1,
+   "gene_only|nonbatch|NEG": 7,
+   "gene_only|nonbatch|T1D": 12,
+   "mixed:family_level+gene_level_V20-01|nonbatch|T1D": 1,
+   "mixed:other:TCRBV29-01|nonbatch|NEG": 1
+  },
+  "carriers_in_batch": 9,
+  "carriage_vs_batch_table": [
+   [
+    9,
+    119
+   ],
+   [
+    53,
+    727
+   ]
+  ],
+  "fisher_OR": 1.0374187410813382,
+  "fisher_p": 0.851549798066298,
+  "observed_family_level_rows": 39,
+  "expected_family_level_rows_from_rep_baseline": 56.30306775300592,
+  "label_display_by_batch": {
+   "batch": {
+    "T1D": "3/43",
+    "NEG": "6/85"
+   },
+   "nonbatch": {
+    "T1D": "21/255",
+    "NEG": "32/525"
+   }
+  },
+  "group_display": {
+   "CTRL": "10/131",
+   "SDR": "2/46",
+   "FDR": "26/433",
+   "T1D": "24/298"
+  },
+  "carriers": [
+   {
+    "i": 11,
+    "status": "mixed:other:TCRBV29-01",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8831518257527227
+   },
+   {
+    "i": 31,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8955276030747729
+   },
+   {
+    "i": 38,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8888519963476385
+   },
+   {
+    "i": 52,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8769399124552328
+   },
+   {
+    "i": 56,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8628232169361768
+   },
+   {
+    "i": 66,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.878721859114016
+   },
+   {
+    "i": 83,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8697853028451736
+   },
+   {
+    "i": 99,
+    "status": "gene_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8725878932064499
+   },
+   {
+    "i": 102,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8823354480570975
+   },
+   {
+    "i": 129,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8805102040816326
+   },
+   {
+    "i": 135,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 2,
+    "rep_V20_family_frac": 0.8873976647429875
+   },
+   {
+    "i": 200,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8888023537556248
+   },
+   {
+    "i": 205,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8862044462491118
+   },
+   {
+    "i": 221,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8830758426966292
+   },
+   {
+    "i": 250,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8860161245482346
+   },
+   {
+    "i": 254,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8872437357630979
+   },
+   {
+    "i": 265,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.87630128597673
+   },
+   {
+    "i": 297,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8757969303423849
+   },
+   {
+    "i": 323,
+    "status": "family_only",
+    "batch": true,
+    "y": 0,
+    "grp": "SDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8774188958451906
+   },
+   {
+    "i": 342,
+    "status": "family_only",
+    "batch": true,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8807684690037632
+   },
+   {
+    "i": 343,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8905956112852664
+   },
+   {
+    "i": 348,
+    "status": "gene_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8876964769647696
+   },
+   {
+    "i": 361,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.876328184905247
+   },
+   {
+    "i": 372,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8885149347917544
+   },
+   {
+    "i": 382,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8774411485273936
+   },
+   {
+    "i": 387,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8903700941549362
+   },
+   {
+    "i": 388,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8840448077505298
+   },
+   {
+    "i": 403,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "SDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8728126333760137
+   },
+   {
+    "i": 407,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8777343184122846
+   },
+   {
+    "i": 411,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8608347153123272
+   },
+   {
+    "i": 413,
+    "status": "gene_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8649097636487201
+   },
+   {
+    "i": 418,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8802409834730929
+   },
+   {
+    "i": 428,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8942955778398817
+   },
+   {
+    "i": 449,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8867422899680965
+   },
+   {
+    "i": 459,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8808969132207338
+   },
+   {
+    "i": 464,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8610790536641661
+   },
+   {
+    "i": 498,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.891880695940348
+   },
+   {
+    "i": 502,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8661671098219321
+   },
+   {
+    "i": 504,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8821190978419601
+   },
+   {
+    "i": 512,
+    "status": "family_only",
+    "batch": true,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8747917360879707
+   },
+   {
+    "i": 513,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8829449152542372
+   },
+   {
+    "i": 519,
+    "status": "family_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8782252989301448
+   },
+   {
+    "i": 522,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8752830799094145
+   },
+   {
+    "i": 580,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8819124078844887
+   },
+   {
+    "i": 585,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8797474798900315
+   },
+   {
+    "i": 589,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8773098791755508
+   },
+   {
+    "i": 614,
+    "status": "family_only",
+    "batch": true,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8797437950360288
+   },
+   {
+    "i": 633,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8825807670508219
+   },
+   {
+    "i": 636,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8892039487502625
+   },
+   {
+    "i": 641,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8764697745192973
+   },
+   {
+    "i": 648,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8768243934182393
+   },
+   {
+    "i": 651,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8655474669439905
+   },
+   {
+    "i": 694,
+    "status": "family_only",
+    "batch": false,
+    "y": 0,
+    "grp": "FDR",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8767323833691196
+   },
+   {
+    "i": 723,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8804967129291453
+   },
+   {
+    "i": 789,
+    "status": "gene_only",
+    "batch": true,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.879021879021879
+   },
+   {
+    "i": 796,
+    "status": "gene_only",
+    "batch": false,
+    "y": 0,
+    "grp": "CTRL",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8748843968820188
+   },
+   {
+    "i": 825,
+    "status": "mixed:family_level+gene_level_V20-01",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 2,
+    "rep_V20_family_frac": 0.895893421233347
+   },
+   {
+    "i": 832,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8493108413906604
+   },
+   {
+    "i": 833,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8904356370782837
+   },
+   {
+    "i": 869,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8703816607730764
+   },
+   {
+    "i": 878,
+    "status": "family_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 2,
+    "rep_V20_family_frac": 0.8762749813417364
+   },
+   {
+    "i": 887,
+    "status": "gene_only",
+    "batch": false,
+    "y": 1,
+    "grp": "T1D",
+    "n_rows": 1,
+    "rep_V20_family_frac": 0.8776712328767123
+   }
+  ]
+ },
+ "baseline_labelfree": {
+  "V20_family_frac_batch": {
+   "mean": 0.8778650685412455,
+   "median": 0.8786359087239405,
+   "q10_q90": [
+    0.8682195051710538,
+    0.886839657195962
+   ]
+  },
+  "V20_family_frac_nonbatch": {
+   "mean": 0.8799308729785923,
+   "median": 0.8805818233428422,
+   "q10_q90": [
+    0.869854636638978,
+    0.8887970407000217
+   ]
+  },
+  "mannwhitney_p": 0.0035031810182429694,
+  "n_zero_family_level_batch": 0,
+  "n_zero_family_level_nonbatch": 0,
+  "frac_v_family_only_all_V_batch": 0.1557373046875,
+  "frac_v_family_only_all_V_nonbatch": 0.15617840512820513,
+  "V20_family_frac_by_label_DISPLAY": {
+   "T1D": 0.8790333066471112,
+   "NEG": 0.8799358759274464
+  }
+ }
+}

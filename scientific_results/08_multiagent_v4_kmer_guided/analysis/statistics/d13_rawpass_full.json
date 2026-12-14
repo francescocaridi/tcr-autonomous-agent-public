@@ -1,0 +1,12 @@
+{
+ "mode": "full",
+ "n_files": 908,
+ "n_targets": 37997,
+ "n_extra_targets": 27,
+ "seconds": 195.7,
+ "n_hits": 2151619,
+ "n_junctions": 1764364,
+ "n_files_count_mismatch_vs_D02": 0,
+ "mismatch_rows": [],
+ "end_utc": "2026-12-11T11:23:10Z"
+}

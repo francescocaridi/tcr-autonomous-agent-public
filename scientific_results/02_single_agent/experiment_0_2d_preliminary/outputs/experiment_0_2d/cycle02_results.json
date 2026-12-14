@@ -1,0 +1,77 @@
+{
+  "cycle": "C2",
+  "code": "cycle02_v1.py",
+  "seed": 42,
+  "n_repertoires": 100,
+  "n_unique_shared_sequences": 148967,
+  "n_shared_pair_events": 6044769,
+  "pair_overlap_observed": {
+    "mean_within": 1222.4420408163264,
+    "mean_between": 1219.9144,
+    "mean_pos_pos": 1212.5322448979591,
+    "mean_neg_neg": 1232.351836734694,
+    "mean_pos_neg": 1219.9144,
+    "frac_pairs_shared": 1.0,
+    "within_minus_between": 2.5276408163265387
+  },
+  "pair_permutation": {
+    "n_perm": 20000,
+    "null_within_mean": 1221.167806612245,
+    "p_within_two_sided": 0.04934753262336883,
+    "p_pos_pos_upper": 0.8620068996550172,
+    "p_neg_neg_upper": 0.07964601769911504,
+    "p_pos_vs_neg_diff_two_sided": 0.2070396480175991
+  },
+  "publicness_features": [
+    {
+      "feature": "total_overlap",
+      "pos_mean": 120409.8,
+      "neg_mean": 121380.96,
+      "diff": -971.1600000000035,
+      "welch_p": 0.2059354694507679,
+      "perm_p": 0.20887911208879112,
+      "bh_q": 0.3432257824179465
+    },
+    {
+      "feature": "n_partners",
+      "pos_mean": 99.0,
+      "neg_mean": 99.0,
+      "diff": 0.0,
+      "welch_p": NaN,
+      "perm_p": 1.0,
+      "bh_q": 1.0
+    },
+    {
+      "feature": "own_shared_frac",
+      "pos_mean": 0.20937554457218244,
+      "neg_mean": 0.21583795239364964,
+      "diff": -0.006462407821467203,
+      "welch_p": 0.026893072259651613,
+      "perm_p": 0.025097490250974904,
+      "bh_q": 0.13446536129825806
+    },
+    {
+      "feature": "n_ge5",
+      "pos_mean": 2203.66,
+      "neg_mean": 2228.82,
+      "diff": -25.16000000000031,
+      "welch_p": 0.1941090935391795,
+      "perm_p": 0.19688031196880312,
+      "bh_q": 0.3432257824179465
+    },
+    {
+      "feature": "n_ge10",
+      "pos_mean": 1820.24,
+      "neg_mean": 1831.74,
+      "diff": -11.5,
+      "welch_p": 0.4004095238761173,
+      "perm_p": 0.40655934406559346,
+      "bh_q": 0.5005119048451466
+    }
+  ],
+  "loo_label_conditional": {
+    "loo_diff_mean": -9.909795918367356,
+    "loo_diff_sd": 10.025152004104276,
+    "loo_one_sample_t_p": 1.9500140077503295e-16
+  }
+}

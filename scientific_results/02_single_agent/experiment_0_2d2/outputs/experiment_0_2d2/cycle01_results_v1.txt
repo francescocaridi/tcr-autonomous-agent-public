@@ -1,0 +1,29 @@
+Cycle 1 results — global composition and CDR3 length
+============================================================
+n repertoires: 100 (positive 50, negative 50)
+features: 22 (20 CLR amino-acid frequencies + mean/SD length, z-scored)
+
+PRIMARY: energy distance
+  observed E = -0.033132
+  components: between=6.547582, within_pos=6.558971, within_neg=6.569326
+  permutation null (B=10000): mean=-0.000887, sd=0.048858
+  one-sided p = 0.730027; z vs null = -0.660
+
+SECONDARY: repeated stratified 5-fold ridge AUC
+  mean AUC = 0.5062, SD = 0.0447, 2.5-97.5% across repeats = [0.4219, 0.5658]
+
+Top per-feature standardized differences (descriptive):
+      feature  mean_positive  mean_negative  cohens_d  welch_p     bh_q
+         aa_E      -0.198063       0.198063 -0.400070 0.048233 0.936956
+         aa_I       0.152956      -0.152956  0.306443 0.128765 0.936956
+         aa_Y       0.149849      -0.149849  0.300073 0.136736 0.936956
+         aa_W      -0.134009       0.134009 -0.267740 0.183787 0.936956
+         aa_F      -0.123399       0.123399 -0.246199 0.221305 0.936956
+         aa_L       0.110708      -0.110708  0.220546 0.272927 0.936956
+len_sd_unique       0.076040      -0.076040  0.150988 0.452100 0.936956
+         aa_A      -0.074964       0.074964 -0.148841 0.458547 0.936956
+         aa_K       0.074066      -0.074066  0.147047 0.463959 0.936956
+         aa_S       0.069577      -0.069577  0.138090 0.491547 0.936956
+
+Checks passed: 1D hand example E=6; identity permutation reproduces E;
+label swap yields identical E; CLR rows sum to ~0; feature matrix finite.

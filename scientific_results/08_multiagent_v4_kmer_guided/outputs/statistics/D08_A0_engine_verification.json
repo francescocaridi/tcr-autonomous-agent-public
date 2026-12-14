@@ -1,0 +1,20 @@
+{
+ "max_abs_diff_engine_vs_explicit_primal": {
+  "Mhx": 3.5610403514851896e-13,
+  "Mi": 3.885780586188048e-16,
+  "M2": 1.2501111257279263e-13,
+  "Mz": 0.0
+ },
+ "auc_engine": 0.3952182284980745,
+ "auc_sklearn": 0.3952182284980745,
+ "auc_boot_unit_weights": 0.3952182284980745,
+ "sex_EMPTY_coded_as_missing_indicator": true,
+ "n_sex_EMPTY_synthetic": 7,
+ "lambda_grid": [
+  0.001,
+  10000000.0,
+  41
+ ],
+ "Z_B0e+Hx_ncols": 39,
+ "result": "ALL CHECKS PASSED"
+}

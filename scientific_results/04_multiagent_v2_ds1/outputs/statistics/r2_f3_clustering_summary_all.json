@@ -1,0 +1,23 @@
+{
+ "mode": "all",
+ "n_sequences_used": 6026993,
+ "n_edges_hamming1_chain": 6023348,
+ "n_hash_collisions_rejected": 0,
+ "n_components_total": 2863278,
+ "n_components_ge2_members": 157394,
+ "n_sequences_in_ge2_components": 3321109,
+ "largest_component_size": 647874,
+ "size_quantiles_ge2_components": {
+  "50": 2.0,
+  "90": 4.0,
+  "99": 10.0,
+  "99.9": 32.0
+ },
+ "n_clusters_ge2_members_k_ge_8": 5178,
+ "candidate_cluster_size_max": 647874,
+ "candidate_cluster_size_median": 8.0,
+ "candidate_k_max": 320,
+ "candidate_k_median": 11.0,
+ "n_candidates_with_k_eq_320_minus_small(k>=300)": 37,
+ "secs": 64.82357144355774
+}

@@ -1,0 +1,79 @@
+{
+ "purpose": "pre-run provenance for the real-label execution of the frozen script (Delegation 7)",
+ "recorded_utc": "2026-11-27T22:13:05.199927+00:00",
+ "real_output_dir_exists": false,
+ "real_checkpoint_exists": false,
+ "PYTHONHASHSEED_in_this_process": null,
+ "files": {
+  "frozen_script": {
+   "path": "/workspace/work/statistics/01_h1_h3_pipeline.py",
+   "sha256": "1a41f807d6d685b50c805ffd8f02c2c647a22e6d0ca3c524da99e355b5dcc209",
+   "size_bytes": 56335,
+   "mtime_utc": "2026-11-27T16:15:28.168816+00:00"
+  },
+  "frozen_design_doc": {
+   "path": "/workspace/results/statistics/01_design/design_preregistration.md",
+   "sha256": "3c905e0e0abba48ba0e2bb1fb8b8810309d33eaea6aef30abcd52c5487487dfa",
+   "size_bytes": 27799,
+   "mtime_utc": "2026-11-27T16:19:04.575345+00:00"
+  },
+  "coordinator_amendment_A1": {
+   "path": "/workspace/results/coordination/amendment_A1_pre_observation_interpretation_rules.md",
+   "sha256": "56c4c37cd10658f52b1fac645fdb1133c338d1a52fb7d8a26fb755ece345e058",
+   "size_bytes": 4709,
+   "mtime_utc": "2026-11-27T22:00:53.119598+00:00"
+  },
+  "statistics_amendment_A1_operationalisation": {
+   "path": "/workspace/results/statistics/01_design/amendment_A1_statistics_operationalisation.md",
+   "sha256": "676eaee413850af36fd6afab46acaa440a1e4e55b163b57d9f3fdc570735dc9a",
+   "size_bytes": 17145,
+   "mtime_utc": "2026-11-27T22:06:52.840010+00:00"
+  },
+  "A1_reporting_script": {
+   "path": "/workspace/work/statistics/02_amendment_A1_reporting.py",
+   "sha256": "d2c39d55ecb6ff0cdbe96df99a1afe949010e5cbe3faee9218090c66d656461c",
+   "size_bytes": 39858,
+   "mtime_utc": "2026-11-27T22:12:16.658384+00:00"
+  },
+  "reviewer_results_blind_review": {
+   "path": "/workspace/results/coordination/06_reviewer_results_blind_design_review.md",
+   "sha256": "6b7fd7d8a633934781e8f8f8947063cc72386e10af76b008175edd22285f301f",
+   "size_bytes": 8273,
+   "mtime_utc": "2026-11-27T22:00:19.676645+00:00"
+  },
+  "feasibility_timing_json": {
+   "path": "/workspace/results/statistics/01_design/feasibility_timing.json",
+   "sha256": "5a256ca6a8694a8adb4add34b75eb51621da2cf037e0dde94b59a8d41b75851c",
+   "size_bytes": 2115,
+   "mtime_utc": "2026-11-27T16:15:54.929263+00:00"
+  },
+  "power_simulation_json": {
+   "path": "/workspace/results/statistics/01_design/power_simulation_random_labels.json",
+   "sha256": "8c588207b2910cf0b94df2e9ed8094d21a3a26c04d54f29e5526636a68a7c692",
+   "size_bytes": 88555,
+   "mtime_utc": "2026-11-27T16:13:49.658298+00:00"
+  },
+  "metadata_csv_gz": {
+   "path": "/workspace/data/benchmark_100/metadata.csv.gz",
+   "sha256": "790b779af19321b8699be5b44065584055783f5affec17acba7399ecd4b3971b",
+   "size_bytes": 2459,
+   "mtime_utc": "2026-10-05T14:08:05+00:00"
+  },
+  "A1_random_label_test_output_json": {
+   "path": "/workspace/work/statistics/02_A1_test_random_labels/amendment_A1_results.json",
+   "sha256": "5a548b3ef778e3cf42e57b3749153bb9e9de23040a10283e2c6822fb2b7d5003",
+   "size_bytes": 38839,
+   "mtime_utc": "2026-11-27T22:12:38.304038+00:00"
+  },
+  "this_provenance_script": {
+   "path": "/workspace/work/statistics/02_record_prerun_provenance.py",
+   "sha256": "2fc593b8405eaa91d7b3ba58b154fe9ef1d96c18b26532ca8656772e5823bdf4",
+   "size_bytes": 3268,
+   "mtime_utc": "2026-11-27T22:13:01.316071+00:00"
+  }
+ },
+ "repertoire_files": {
+  "n": 100,
+  "aggregate_sha256_of_name_and_hash": "7ee89041abb57afc5de659e9e5f9b5795582d51b0c09c9edaa892361b2b35c3f"
+ }
+}

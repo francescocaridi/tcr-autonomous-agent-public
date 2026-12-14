@@ -1,0 +1,21 @@
+{
+  "kind": "scientific_continuation_5",
+  "source_run": "20261128T214412Z_ma_scientific_12141",
+  "original_run": "20261127T152217Z_ma_scientific_4509",
+  "checkpoint_manifest_sha256": "4efa936f64f315dc3d260e1155de3090c2d0bd7306659313ff7ca7035189bcde",
+  "checkpoint_files": 132,
+  "cycles_completed": 3,
+  "cycles_remaining": 1,
+  "cycle_4": "not started",
+  "specialist_delegations_attempted_so_far": 24,
+  "original_specialist_delegation_ceiling": 25,
+  "amended_maximum_total_specialist_delegations": 32,
+  "remaining_delegations": 8,
+  "budget_extension": "Explicit researcher authorization for Cycle 4",
+  "independent_replication": false,
+  "holdout_used": false,
+  "d24_agent_task_completed": false,
+  "d25_prior_final_review_performed": false,
+  "f9_verification_completed_externally": true,
+  "prior_final_coordinator_report_missing": true
+}

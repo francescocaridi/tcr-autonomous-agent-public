@@ -1,0 +1,266 @@
+{
+  "seed": 42,
+  "n_repertoires": 100,
+  "n_pos": 50,
+  "n_neg": 50,
+  "n_unique_sequences_per_rep": {
+    "min": 24977,
+    "median": 24986.0,
+    "max": 24994,
+    "sum": 2498572
+  },
+  "kmer_vocabulary": 129182,
+  "kmer_vocabulary_expected_from_characterization": 129182,
+  "distinct_4mers_per_rep": {
+    "min": 39794,
+    "median": 40096.5,
+    "max": 40418
+  },
+  "kernel_diag_min": 0.9999999247150277,
+  "kernel_diag_max": 1.0000000755603808,
+  "mmd2_obs": 9.688644030170224e-06,
+  "mmd2_perm_mean": 6.570376133641531e-07,
+  "mmd2_perm_sd": 7.586834591259925e-05,
+  "mmd2_perm_q95": 0.00012521194841199625,
+  "mmd2_perm_max": 0.0002759984708018415,
+  "mmd_p_one_sided": 0.4553089382123575,
+  "mmd_identity_check": 9.688644030170224e-06,
+  "mmd_swap_check": 9.688644030392268e-06,
+  "cosine_sim_pp_mean": 0.6692043226080076,
+  "cosine_sim_nn_mean": 0.6693114540444878,
+  "cosine_sim_pn_mean": 0.6692530440042326,
+  "cosine_pp_minus_pn": -4.872139622502658e-05,
+  "cosine_nn_minus_pn": 5.8410040255196805e-05,
+  "maxabs_z_obs": 3.8437334579040887,
+  "maxabs_z_perm_q95": 4.6632362365722715,
+  "maxabs_z_perm_max": 5.632363319396973,
+  "maxabs_z_fwer_p": 0.9754049190161967,
+  "n_kmers_absz_gt_3.5": 19,
+  "maxabs_z_perm_gt_3.5_mean": 1.0,
+  "cv_auc_repeats": [
+    0.548,
+    0.5372,
+    0.5232,
+    0.5216,
+    0.5076,
+    0.5256,
+    0.4964,
+    0.5204,
+    0.5496,
+    0.5324
+  ],
+  "cv_auc_mean": 0.5262,
+  "cv_auc_sd": 0.016601204775557703,
+  "cv_lambda_selection_counts": {
+    "0.01": 0,
+    "0.1": 0,
+    "1.0": 0,
+    "10.0": 0,
+    "100.0": 50
+  },
+  "cv_supp_null_auc_mean": 0.506446,
+  "cv_supp_null_auc_q95": 0.62486,
+  "cv_supp_null_n_perm": 100,
+  "top_candidates": [
+    {
+      "kmer": "YSPQ",
+      "code": 158253,
+      "prevalence": 59,
+      "n_pos": 39,
+      "n_neg": 20,
+      "z": 3.8437334579040887,
+      "p_hyper_two_sided": 0.0002111545557393377,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "QQAY",
+      "code": 109219,
+      "prevalence": 27,
+      "n_pos": 22,
+      "n_neg": 5,
+      "z": 3.809984479648154,
+      "p_hyper_two_sided": 0.00022475286447825164,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "KETY",
+      "code": 65539,
+      "prevalence": 19,
+      "n_pos": 2,
+      "n_neg": 17,
+      "z": -3.8044295512634108,
+      "p_hyper_two_sided": 0.0001964027153840787,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "NSEL",
+      "code": 94069,
+      "prevalence": 19,
+      "n_pos": 17,
+      "n_neg": 2,
+      "z": 3.8044295512634108,
+      "p_hyper_two_sided": 0.0001964027153840787,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "PDGF",
+      "code": 96904,
+      "prevalence": 55,
+      "n_pos": 37,
+      "n_neg": 18,
+      "z": 3.8,
+      "p_hyper_two_sided": 0.00025424702114097166,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "ANNR",
+      "code": 4634,
+      "prevalence": 47,
+      "n_pos": 14,
+      "n_neg": 33,
+      "z": -3.7877764058034495,
+      "p_hyper_two_sided": 0.0002676064667678176,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "SYRW",
+      "code": 127898,
+      "prevalence": 66,
+      "n_pos": 42,
+      "n_neg": 24,
+      "z": 3.7807562268756265,
+      "p_hyper_two_sided": 0.0002673008657561826,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "RMQY",
+      "code": 116279,
+      "prevalence": 24,
+      "n_pos": 4,
+      "n_neg": 20,
+      "z": -3.7275644651843733,
+      "p_hyper_two_sided": 0.00030805520754130955,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "QPSM",
+      "code": 109110,
+      "prevalence": 12,
+      "n_pos": 12,
+      "n_neg": 0,
+      "z": 3.6742346141747673,
+      "p_hyper_two_sided": 0.00023114474138174595,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "SNHW",
+      "code": 124538,
+      "prevalence": 12,
+      "n_pos": 12,
+      "n_neg": 0,
+      "z": 3.6742346141747673,
+      "p_hyper_two_sided": 0.00023114474138174595,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "LWGW",
+      "code": 79318,
+      "prevalence": 21,
+      "n_pos": 3,
+      "n_neg": 18,
+      "z": -3.66425478239538,
+      "p_hyper_two_sided": 0.0003854562187765289,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "YNGD",
+      "code": 156502,
+      "prevalence": 21,
+      "n_pos": 3,
+      "n_neg": 18,
+      "z": -3.66425478239538,
+      "p_hyper_two_sided": 0.0003854562187765289,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "CLGL",
+      "code": 11709,
+      "prevalence": 18,
+      "n_pos": 16,
+      "n_neg": 2,
+      "z": 3.6257883919796856,
+      "p_hyper_two_sided": 0.0004266784112455593,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "NPRK",
+      "code": 93088,
+      "prevalence": 15,
+      "n_pos": 1,
+      "n_neg": 14,
+      "z": -3.622478839300027,
+      "p_hyper_two_sided": 0.0003879640713725511,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "YMDS",
+      "code": 156055,
+      "prevalence": 15,
+      "n_pos": 1,
+      "n_neg": 14,
+      "z": -3.622478839300027,
+      "p_hyper_two_sided": 0.0003879640713725511,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "HGWG",
+      "code": 50365,
+      "prevalence": 46,
+      "n_pos": 32,
+      "n_neg": 14,
+      "z": 3.5934723427711073,
+      "p_hyper_two_sided": 0.000574873716185274,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "CPGA",
+      "code": 12900,
+      "prevalence": 23,
+      "n_pos": 19,
+      "n_neg": 4,
+      "z": 3.546496828075953,
+      "p_hyper_two_sided": 0.0006445329471894326,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "IDSD",
+      "code": 57102,
+      "prevalence": 23,
+      "n_pos": 4,
+      "n_neg": 19,
+      "z": -3.546496828075953,
+      "p_hyper_two_sided": 0.0006445329471894326,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "QPVT",
+      "code": 109156,
+      "prevalence": 23,
+      "n_pos": 19,
+      "n_neg": 4,
+      "z": 3.546496828075953,
+      "p_hyper_two_sided": 0.0006445329471894326,
+      "q_bh": 1.0
+    },
+    {
+      "kmer": "INVL",
+      "code": 60749,
+      "prevalence": 11,
+      "n_pos": 11,
+      "n_neg": 0,
+      "z": 3.4979930040209877,
+      "p_hyper_two_sided": 0.0005274841534096255,
+      "q_bh": 1.0
+    }
+  ]
+}

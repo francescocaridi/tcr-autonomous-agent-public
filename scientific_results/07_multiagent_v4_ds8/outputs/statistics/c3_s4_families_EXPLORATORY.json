@@ -1,0 +1,4850 @@
+{
+ "families": [
+  {
+   "fam_index": 114619,
+   "lists": [
+    "M_dn#7"
+   ],
+   "L": 12,
+   "j": 4,
+   "motif": "CASS.NRNTIYF",
+   "dominant_member_cache": "CASSLNRNTIYF",
+   "occ_cache": 82,
+   "occ_scan": 82,
+   "occ_match": true,
+   "max_member_incidence": 19,
+   "n_mem_cache": 17,
+   "n_mem_scan": 17,
+   "members_scan_incidence": [
+    [
+     "CASSLNRNTIYF",
+     19
+    ],
+    [
+     "CASSQNRNTIYF",
+     12
+    ],
+    [
+     "CASSFNRNTIYF",
+     10
+    ],
+    [
+     "CASSSNRNTIYF",
+     8
+    ],
+    [
+     "CASSENRNTIYF",
+     8
+    ],
+    [
+     "CASSPNRNTIYF",
+     6
+    ],
+    [
+     "CASSDNRNTIYF",
+     4
+    ],
+    [
+     "CASSINRNTIYF",
+     3
+    ],
+    [
+     "CASSRNRNTIYF",
+     3
+    ],
+    [
+     "CASSVNRNTIYF",
+     2
+    ],
+    [
+     "CASSYNRNTIYF",
+     2
+    ],
+    [
+     "CASSTNRNTIYF",
+     2
+    ],
+    [
+     "CASSKNRNTIYF",
+     2
+    ],
+    [
+     "CASSWNRNTIYF",
+     1
+    ],
+    [
+     "CASSMNRNTIYF",
+     1
+    ],
+    [
+     "CASSGNRNTIYF",
+     1
+    ],
+    [
+     "CASSANRNTIYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV12-03/12-04",
+     11
+    ],
+    [
+     "TCRBV05-06",
+     9
+    ],
+    [
+     "TCRBV28-01",
+     7
+    ],
+    [
+     "TCRBV14-01",
+     6
+    ]
+   ],
+   "z_M": -3.9214015007019043,
+   "z_C": -3.252023458480835,
+   "z_PC": -0.21988032758235931,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "14/131",
+    "FDR": "52/433",
+    "SDR": "5/46",
+    "T1D": "11/298"
+   },
+   "frac_pos": 0.03691275167785235,
+   "frac_neg": 0.11639344262295082
+  },
+  {
+   "fam_index": 114930,
+   "lists": [
+    "C_up#1"
+   ],
+   "L": 12,
+   "j": 4,
+   "motif": "CSAS.LNEKLFF",
+   "dominant_member_cache": "CSASGLNEKLFF",
+   "occ_cache": 28,
+   "occ_scan": 28,
+   "occ_match": true,
+   "max_member_incidence": 6,
+   "n_mem_cache": 12,
+   "n_mem_scan": 12,
+   "members_scan_incidence": [
+    [
+     "CSASGLNEKLFF",
+     6
+    ],
+    [
+     "CSASRLNEKLFF",
+     5
+    ],
+    [
+     "CSASLLNEKLFF",
+     4
+    ],
+    [
+     "CSASSLNEKLFF",
+     3
+    ],
+    [
+     "CSASMLNEKLFF",
+     2
+    ],
+    [
+     "CSASKLNEKLFF",
+     2
+    ],
+    [
+     "CSASNLNEKLFF",
+     2
+    ],
+    [
+     "CSASFLNEKLFF",
+     1
+    ],
+    [
+     "CSASDLNEKLFF",
+     1
+    ],
+    [
+     "CSASQLNEKLFF",
+     1
+    ],
+    [
+     "CSASYLNEKLFF",
+     1
+    ],
+    [
+     "CSASPLNEKLFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     16
+    ],
+    [
+     "TCRBV20-01",
+     13
+    ]
+   ],
+   "z_M": 4.008578777313232,
+   "z_C": 5.763564586639404,
+   "z_PC": -1.0715947151184082,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "7/433",
+    "SDR": "0/46",
+    "T1D": "19/298"
+   },
+   "frac_pos": 0.06375838926174497,
+   "frac_neg": 0.014754098360655738
+  },
+  {
+   "fam_index": 125238,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 12,
+   "j": 5,
+   "motif": "CSARP.AETQYF",
+   "dominant_member_cache": "CSARPGAETQYF",
+   "occ_cache": 31,
+   "occ_scan": 31,
+   "occ_match": true,
+   "max_member_incidence": 12,
+   "n_mem_cache": 11,
+   "n_mem_scan": 11,
+   "members_scan_incidence": [
+    [
+     "CSARPGAETQYF",
+     12
+    ],
+    [
+     "CSARPSAETQYF",
+     4
+    ],
+    [
+     "CSARPIAETQYF",
+     4
+    ],
+    [
+     "CSARPLAETQYF",
+     3
+    ],
+    [
+     "CSARPRAETQYF",
+     2
+    ],
+    [
+     "CSARPVAETQYF",
+     2
+    ],
+    [
+     "CSARPQAETQYF",
+     2
+    ],
+    [
+     "CSARPTAETQYF",
+     2
+    ],
+    [
+     "CSARPFAETQYF",
+     1
+    ],
+    [
+     "CSARPPAETQYF",
+     1
+    ],
+    [
+     "CSARPAAETQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     34
+    ]
+   ],
+   "z_M": -3.179589033126831,
+   "z_C": -1.3428308963775635,
+   "z_PC": 7.039906024932861,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "12/131",
+    "FDR": "16/433",
+    "SDR": "1/46",
+    "T1D": "2/298"
+   },
+   "frac_pos": 0.006711409395973154,
+   "frac_neg": 0.047540983606557376
+  },
+  {
+   "fam_index": 309941,
+   "lists": [
+    "M_up#3"
+   ],
+   "L": 13,
+   "j": 4,
+   "motif": "CASS.DESYEQYF",
+   "dominant_member_cache": "CASSLDESYEQYF",
+   "occ_cache": 86,
+   "occ_scan": 86,
+   "occ_match": true,
+   "max_member_incidence": 30,
+   "n_mem_cache": 15,
+   "n_mem_scan": 15,
+   "members_scan_incidence": [
+    [
+     "CASSLDESYEQYF",
+     30
+    ],
+    [
+     "CASSQDESYEQYF",
+     11
+    ],
+    [
+     "CASSRDESYEQYF",
+     10
+    ],
+    [
+     "CASSPDESYEQYF",
+     9
+    ],
+    [
+     "CASSWDESYEQYF",
+     6
+    ],
+    [
+     "CASSSDESYEQYF",
+     5
+    ],
+    [
+     "CASSFDESYEQYF",
+     4
+    ],
+    [
+     "CASSVDESYEQYF",
+     3
+    ],
+    [
+     "CASSYDESYEQYF",
+     3
+    ],
+    [
+     "CASSIDESYEQYF",
+     2
+    ],
+    [
+     "CASSGDESYEQYF",
+     2
+    ],
+    [
+     "CASSKDESYEQYF",
+     1
+    ],
+    [
+     "CASSTDESYEQYF",
+     1
+    ],
+    [
+     "CASSMDESYEQYF",
+     1
+    ],
+    [
+     "CASSEDESYEQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV12-03/12-04",
+     9
+    ],
+    [
+     "TCRBV05-01",
+     8
+    ],
+    [
+     "TCRBV07-09",
+     6
+    ],
+    [
+     "TCRBV19-01",
+     6
+    ]
+   ],
+   "z_M": 5.011633396148682,
+   "z_C": 3.3466246128082275,
+   "z_PC": -0.5673506855964661,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "25/433",
+    "SDR": "3/46",
+    "T1D": "49/298"
+   },
+   "frac_pos": 0.1644295302013423,
+   "frac_neg": 0.060655737704918035
+  },
+  {
+   "fam_index": 340205,
+   "lists": [
+    "M_dn#6"
+   ],
+   "L": 13,
+   "j": 4,
+   "motif": "CASS.QGANGYTF",
+   "dominant_member_cache": "CASSLQGANGYTF",
+   "occ_cache": 212,
+   "occ_scan": 212,
+   "occ_match": true,
+   "max_member_incidence": 54,
+   "n_mem_cache": 17,
+   "n_mem_scan": 17,
+   "members_scan_incidence": [
+    [
+     "CASSLQGANGYTF",
+     54
+    ],
+    [
+     "CASSPQGANGYTF",
+     36
+    ],
+    [
+     "CASSRQGANGYTF",
+     26
+    ],
+    [
+     "CASSFQGANGYTF",
+     23
+    ],
+    [
+     "CASSGQGANGYTF",
+     22
+    ],
+    [
+     "CASSSQGANGYTF",
+     20
+    ],
+    [
+     "CASSYQGANGYTF",
+     12
+    ],
+    [
+     "CASSIQGANGYTF",
+     9
+    ],
+    [
+     "CASSAQGANGYTF",
+     8
+    ],
+    [
+     "CASSQQGANGYTF",
+     8
+    ],
+    [
+     "CASSVQGANGYTF",
+     8
+    ],
+    [
+     "CASSEQGANGYTF",
+     6
+    ],
+    [
+     "CASSTQGANGYTF",
+     5
+    ],
+    [
+     "CASSDQGANGYTF",
+     3
+    ],
+    [
+     "CASSWQGANGYTF",
+     2
+    ],
+    [
+     "CASSHQGANGYTF",
+     1
+    ],
+    [
+     "CASSKQGANGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV18-01",
+     25
+    ],
+    [
+     "TCRBV27-01",
+     21
+    ],
+    [
+     "TCRBV06-05",
+     20
+    ],
+    [
+     "TCRBV28-01",
+     19
+    ]
+   ],
+   "z_M": -3.936716318130493,
+   "z_C": -3.488009214401245,
+   "z_PC": 0.00801083818078041,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "35/131",
+    "FDR": "124/433",
+    "SDR": "7/46",
+    "T1D": "46/298"
+   },
+   "frac_pos": 0.15436241610738255,
+   "frac_neg": 0.2721311475409836
+  },
+  {
+   "fam_index": 346828,
+   "lists": [
+    "M_dn#3"
+   ],
+   "L": 13,
+   "j": 4,
+   "motif": "CATS.PGRETQYF",
+   "dominant_member_cache": "CATSDPGRETQYF",
+   "occ_cache": 44,
+   "occ_scan": 44,
+   "occ_match": true,
+   "max_member_incidence": 20,
+   "n_mem_cache": 11,
+   "n_mem_scan": 11,
+   "members_scan_incidence": [
+    [
+     "CATSDPGRETQYF",
+     20
+    ],
+    [
+     "CATSSPGRETQYF",
+     7
+    ],
+    [
+     "CATSEPGRETQYF",
+     4
+    ],
+    [
+     "CATSAPGRETQYF",
+     4
+    ],
+    [
+     "CATSRPGRETQYF",
+     2
+    ],
+    [
+     "CATSGPGRETQYF",
+     2
+    ],
+    [
+     "CATSWPGRETQYF",
+     1
+    ],
+    [
+     "CATSQPGRETQYF",
+     1
+    ],
+    [
+     "CATSNPGRETQYF",
+     1
+    ],
+    [
+     "CATSVPGRETQYF",
+     1
+    ],
+    [
+     "CATSPPGRETQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV24-01",
+     35
+    ],
+    [
+     "TCRBV15-01",
+     9
+    ]
+   ],
+   "z_M": -4.092343807220459,
+   "z_C": -3.6841964721679688,
+   "z_PC": 1.4578264951705933,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "8/131",
+    "FDR": "31/433",
+    "SDR": "3/46",
+    "T1D": "2/298"
+   },
+   "frac_pos": 0.006711409395973154,
+   "frac_neg": 0.06885245901639345
+  },
+  {
+   "fam_index": 358901,
+   "lists": [
+    "C_dn#8"
+   ],
+   "L": 13,
+   "j": 4,
+   "motif": "CASS.FANYGYTF",
+   "dominant_member_cache": "CASSLFANYGYTF",
+   "occ_cache": 53,
+   "occ_scan": 53,
+   "occ_match": true,
+   "max_member_incidence": 17,
+   "n_mem_cache": 15,
+   "n_mem_scan": 15,
+   "members_scan_incidence": [
+    [
+     "CASSLFANYGYTF",
+     17
+    ],
+    [
+     "CASSEFANYGYTF",
+     6
+    ],
+    [
+     "CASSSFANYGYTF",
+     6
+    ],
+    [
+     "CASSPFANYGYTF",
+     5
+    ],
+    [
+     "CASSQFANYGYTF",
+     4
+    ],
+    [
+     "CASSFFANYGYTF",
+     3
+    ],
+    [
+     "CASSGFANYGYTF",
+     2
+    ],
+    [
+     "CASSYFANYGYTF",
+     2
+    ],
+    [
+     "CASSVFANYGYTF",
+     2
+    ],
+    [
+     "CASSAFANYGYTF",
+     2
+    ],
+    [
+     "CASSIFANYGYTF",
+     1
+    ],
+    [
+     "CASSMFANYGYTF",
+     1
+    ],
+    [
+     "CASSTFANYGYTF",
+     1
+    ],
+    [
+     "CASSHFANYGYTF",
+     1
+    ],
+    [
+     "CASSWFANYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV28-01",
+     8
+    ],
+    [
+     "TCRBV12-03/12-04",
+     7
+    ],
+    [
+     "TCRBV27-01",
+     6
+    ],
+    [
+     "TCRBV19-01",
+     5
+    ]
+   ],
+   "z_M": -2.8304708003997803,
+   "z_C": -4.038002967834473,
+   "z_PC": -0.36002060770988464,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "32/433",
+    "SDR": "4/46",
+    "T1D": "8/298"
+   },
+   "frac_pos": 0.026845637583892617,
+   "frac_neg": 0.07377049180327869
+  },
+  {
+   "fam_index": 414194,
+   "lists": [
+    "C_dn#2"
+   ],
+   "L": 13,
+   "j": 5,
+   "motif": "CASSN.PNQPQHF",
+   "dominant_member_cache": "CASSNGPNQPQHF",
+   "occ_cache": 42,
+   "occ_scan": 42,
+   "occ_match": true,
+   "max_member_incidence": 11,
+   "n_mem_cache": 14,
+   "n_mem_scan": 14,
+   "members_scan_incidence": [
+    [
+     "CASSNGPNQPQHF",
+     11
+    ],
+    [
+     "CASSNRPNQPQHF",
+     6
+    ],
+    [
+     "CASSNTPNQPQHF",
+     5
+    ],
+    [
+     "CASSNIPNQPQHF",
+     3
+    ],
+    [
+     "CASSNVPNQPQHF",
+     3
+    ],
+    [
+     "CASSNSPNQPQHF",
+     3
+    ],
+    [
+     "CASSNNPNQPQHF",
+     2
+    ],
+    [
+     "CASSNEPNQPQHF",
+     2
+    ],
+    [
+     "CASSNPPNQPQHF",
+     2
+    ],
+    [
+     "CASSNLPNQPQHF",
+     2
+    ],
+    [
+     "CASSNYPNQPQHF",
+     1
+    ],
+    [
+     "CASSNAPNQPQHF",
+     1
+    ],
+    [
+     "CASSNFPNQPQHF",
+     1
+    ],
+    [
+     "CASSNHPNQPQHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV19-01",
+     14
+    ],
+    [
+     "TCRBV06-05",
+     9
+    ],
+    [
+     "TCRBV06-02/06-03",
+     2
+    ],
+    [
+     "TCRBV04-02",
+     2
+    ]
+   ],
+   "z_M": -2.9541475772857666,
+   "z_C": -4.505523204803467,
+   "z_PC": 0.3653053343296051,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "6/131",
+    "FDR": "28/433",
+    "SDR": "3/46",
+    "T1D": "5/298"
+   },
+   "frac_pos": 0.016778523489932886,
+   "frac_neg": 0.060655737704918035
+  },
+  {
+   "fam_index": 462087,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 13,
+   "j": 6,
+   "motif": "CASSPK.NTEAFF",
+   "dominant_member_cache": "CASSPKGNTEAFF",
+   "occ_cache": 281,
+   "occ_scan": 281,
+   "occ_match": true,
+   "max_member_incidence": 70,
+   "n_mem_cache": 18,
+   "n_mem_scan": 18,
+   "members_scan_incidence": [
+    [
+     "CASSPKGNTEAFF",
+     70
+    ],
+    [
+     "CASSPKMNTEAFF",
+     45
+    ],
+    [
+     "CASSPKRNTEAFF",
+     39
+    ],
+    [
+     "CASSPKENTEAFF",
+     32
+    ],
+    [
+     "CASSPKLNTEAFF",
+     32
+    ],
+    [
+     "CASSPKVNTEAFF",
+     29
+    ],
+    [
+     "CASSPKPNTEAFF",
+     23
+    ],
+    [
+     "CASSPKANTEAFF",
+     19
+    ],
+    [
+     "CASSPKQNTEAFF",
+     14
+    ],
+    [
+     "CASSPKTNTEAFF",
+     13
+    ],
+    [
+     "CASSPKSNTEAFF",
+     10
+    ],
+    [
+     "CASSPKKNTEAFF",
+     8
+    ],
+    [
+     "CASSPKDNTEAFF",
+     7
+    ],
+    [
+     "CASSPKWNTEAFF",
+     5
+    ],
+    [
+     "CASSPKYNTEAFF",
+     3
+    ],
+    [
+     "CASSPKINTEAFF",
+     2
+    ],
+    [
+     "CASSPKFNTEAFF",
+     2
+    ],
+    [
+     "CASSPKNNTEAFF",
+     2
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV18-01",
+     160
+    ],
+    [
+     "TCRBV07-09",
+     28
+    ],
+    [
+     "TCRBV14-01",
+     14
+    ],
+    [
+     "TCRBV06-05",
+     13
+    ]
+   ],
+   "z_M": -0.7980053424835205,
+   "z_C": 1.2977001667022705,
+   "z_PC": 6.8918890953063965,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "59/131",
+    "FDR": "124/433",
+    "SDR": "11/46",
+    "T1D": "87/298"
+   },
+   "frac_pos": 0.29194630872483224,
+   "frac_neg": 0.3180327868852459
+  },
+  {
+   "fam_index": 467770,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 13,
+   "j": 6,
+   "motif": "CASSQK.NTEAFF",
+   "dominant_member_cache": "CASSQKGNTEAFF",
+   "occ_cache": 193,
+   "occ_scan": 193,
+   "occ_match": true,
+   "max_member_incidence": 61,
+   "n_mem_cache": 17,
+   "n_mem_scan": 17,
+   "members_scan_incidence": [
+    [
+     "CASSQKGNTEAFF",
+     61
+    ],
+    [
+     "CASSQKLNTEAFF",
+     23
+    ],
+    [
+     "CASSQKVNTEAFF",
+     21
+    ],
+    [
+     "CASSQKMNTEAFF",
+     19
+    ],
+    [
+     "CASSQKRNTEAFF",
+     17
+    ],
+    [
+     "CASSQKANTEAFF",
+     12
+    ],
+    [
+     "CASSQKTNTEAFF",
+     12
+    ],
+    [
+     "CASSQKQNTEAFF",
+     11
+    ],
+    [
+     "CASSQKENTEAFF",
+     11
+    ],
+    [
+     "CASSQKSNTEAFF",
+     10
+    ],
+    [
+     "CASSQKPNTEAFF",
+     7
+    ],
+    [
+     "CASSQKKNTEAFF",
+     7
+    ],
+    [
+     "CASSQKWNTEAFF",
+     6
+    ],
+    [
+     "CASSQKFNTEAFF",
+     3
+    ],
+    [
+     "CASSQKDNTEAFF",
+     2
+    ],
+    [
+     "CASSQKYNTEAFF",
+     1
+    ],
+    [
+     "CASSQKINTEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV03-01/03-02",
+     89
+    ],
+    [
+     "TCRBV04-01",
+     29
+    ],
+    [
+     "TCRBV14-01",
+     22
+    ],
+    [
+     "TCRBV04-03",
+     17
+    ]
+   ],
+   "z_M": 0.4590236246585846,
+   "z_C": 1.7511041164398193,
+   "z_PC": 6.956467151641846,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "29/131",
+    "FDR": "91/433",
+    "SDR": "7/46",
+    "T1D": "66/298"
+   },
+   "frac_pos": 0.2214765100671141,
+   "frac_neg": 0.2081967213114754
+  },
+  {
+   "fam_index": 480332,
+   "lists": [
+    "C_dn#9"
+   ],
+   "L": 13,
+   "j": 6,
+   "motif": "CSARDP.SGGYTF",
+   "dominant_member_cache": "CSARDPGSGGYTF",
+   "occ_cache": 15,
+   "occ_scan": 15,
+   "occ_match": true,
+   "max_member_incidence": 7,
+   "n_mem_cache": 9,
+   "n_mem_scan": 9,
+   "members_scan_incidence": [
+    [
+     "CSARDPGSGGYTF",
+     7
+    ],
+    [
+     "CSARDPSSGGYTF",
+     1
+    ],
+    [
+     "CSARDPASGGYTF",
+     1
+    ],
+    [
+     "CSARDPFSGGYTF",
+     1
+    ],
+    [
+     "CSARDPNSGGYTF",
+     1
+    ],
+    [
+     "CSARDPLSGGYTF",
+     1
+    ],
+    [
+     "CSARDPVSGGYTF",
+     1
+    ],
+    [
+     "CSARDPKSGGYTF",
+     1
+    ],
+    [
+     "CSARDPTSGGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     15
+    ]
+   ],
+   "z_M": -2.1739683151245117,
+   "z_C": -4.037820339202881,
+   "z_PC": 0.20774123072624207,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "5/131",
+    "FDR": "7/433",
+    "SDR": "2/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.022950819672131147
+  },
+  {
+   "fam_index": 590422,
+   "lists": [
+    "M_dn#9"
+   ],
+   "L": 13,
+   "j": 7,
+   "motif": "CASSRRG.QPQHF",
+   "dominant_member_cache": "CASSRRGNQPQHF",
+   "occ_cache": 170,
+   "occ_scan": 170,
+   "occ_match": true,
+   "max_member_incidence": 81,
+   "n_mem_cache": 15,
+   "n_mem_scan": 15,
+   "members_scan_incidence": [
+    [
+     "CASSRRGNQPQHF",
+     81
+    ],
+    [
+     "CASSRRGDQPQHF",
+     38
+    ],
+    [
+     "CASSRRGGQPQHF",
+     18
+    ],
+    [
+     "CASSRRGSQPQHF",
+     9
+    ],
+    [
+     "CASSRRGVQPQHF",
+     6
+    ],
+    [
+     "CASSRRGPQPQHF",
+     6
+    ],
+    [
+     "CASSRRGYQPQHF",
+     6
+    ],
+    [
+     "CASSRRGFQPQHF",
+     4
+    ],
+    [
+     "CASSRRGEQPQHF",
+     4
+    ],
+    [
+     "CASSRRGAQPQHF",
+     3
+    ],
+    [
+     "CASSRRGLQPQHF",
+     3
+    ],
+    [
+     "CASSRRGHQPQHF",
+     3
+    ],
+    [
+     "CASSRRGQQPQHF",
+     2
+    ],
+    [
+     "CASSRRGKQPQHF",
+     1
+    ],
+    [
+     "CASSRRGRQPQHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     18
+    ],
+    [
+     "TCRBV28-01",
+     17
+    ],
+    [
+     "TCRBV27-01",
+     17
+    ],
+    [
+     "TCRBV12-03/12-04",
+     17
+    ]
+   ],
+   "z_M": -3.765130043029785,
+   "z_C": -3.7378196716308594,
+   "z_PC": 1.1579360961914062,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "28/131",
+    "FDR": "91/433",
+    "SDR": "16/46",
+    "T1D": "35/298"
+   },
+   "frac_pos": 0.1174496644295302,
+   "frac_neg": 0.22131147540983606
+  },
+  {
+   "fam_index": 600741,
+   "lists": [
+    "M_dn#10"
+   ],
+   "L": 13,
+   "j": 7,
+   "motif": "CASSLEI.NEQFF",
+   "dominant_member_cache": "CASSLEIYNEQFF",
+   "occ_cache": 52,
+   "occ_scan": 52,
+   "occ_match": true,
+   "max_member_incidence": 22,
+   "n_mem_cache": 15,
+   "n_mem_scan": 15,
+   "members_scan_incidence": [
+    [
+     "CASSLEIYNEQFF",
+     22
+    ],
+    [
+     "CASSLEIGNEQFF",
+     5
+    ],
+    [
+     "CASSLEINNEQFF",
+     5
+    ],
+    [
+     "CASSLEIHNEQFF",
+     3
+    ],
+    [
+     "CASSLEIPNEQFF",
+     3
+    ],
+    [
+     "CASSLEIVNEQFF",
+     3
+    ],
+    [
+     "CASSLEITNEQFF",
+     2
+    ],
+    [
+     "CASSLEIDNEQFF",
+     2
+    ],
+    [
+     "CASSLEISNEQFF",
+     2
+    ],
+    [
+     "CASSLEILNEQFF",
+     2
+    ],
+    [
+     "CASSLEIRNEQFF",
+     1
+    ],
+    [
+     "CASSLEIINEQFF",
+     1
+    ],
+    [
+     "CASSLEIWNEQFF",
+     1
+    ],
+    [
+     "CASSLEIANEQFF",
+     1
+    ],
+    [
+     "CASSLEIMNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     9
+    ],
+    [
+     "TCRBV07-02",
+     8
+    ],
+    [
+     "TCRBV07-09",
+     5
+    ],
+    [
+     "TCRBV11",
+     5
+    ]
+   ],
+   "z_M": -3.6681246757507324,
+   "z_C": -2.8778491020202637,
+   "z_PC": 0.12894484400749207,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "12/131",
+    "FDR": "35/433",
+    "SDR": "0/46",
+    "T1D": "5/298"
+   },
+   "frac_pos": 0.016778523489932886,
+   "frac_neg": 0.07704918032786885
+  },
+  {
+   "fam_index": 717931,
+   "lists": [
+    "M_up#9"
+   ],
+   "L": 14,
+   "j": 4,
+   "motif": "CATS.VYSNQPQHF",
+   "dominant_member_cache": "CATSDVYSNQPQHF",
+   "occ_cache": 32,
+   "occ_scan": 32,
+   "occ_match": true,
+   "max_member_incidence": 9,
+   "n_mem_cache": 8,
+   "n_mem_scan": 8,
+   "members_scan_incidence": [
+    [
+     "CATSDVYSNQPQHF",
+     9
+    ],
+    [
+     "CATSGVYSNQPQHF",
+     7
+    ],
+    [
+     "CATSEVYSNQPQHF",
+     6
+    ],
+    [
+     "CATSRVYSNQPQHF",
+     4
+    ],
+    [
+     "CATSAVYSNQPQHF",
+     3
+    ],
+    [
+     "CATSSVYSNQPQHF",
+     2
+    ],
+    [
+     "CATSTVYSNQPQHF",
+     1
+    ],
+    [
+     "CATSVVYSNQPQHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV24-01",
+     24
+    ],
+    [
+     "TCRBV15-01",
+     9
+    ]
+   ],
+   "z_M": 4.787655353546143,
+   "z_C": 3.405224084854126,
+   "z_PC": -1.2488237619400024,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "1/131",
+    "FDR": "6/433",
+    "SDR": "2/46",
+    "T1D": "23/298"
+   },
+   "frac_pos": 0.07718120805369127,
+   "frac_neg": 0.014754098360655738
+  },
+  {
+   "fam_index": 775295,
+   "lists": [
+    "C_dn#3"
+   ],
+   "L": 14,
+   "j": 4,
+   "motif": "CAST.PGGNYGYTF",
+   "dominant_member_cache": "CASTPPGGNYGYTF",
+   "occ_cache": 40,
+   "occ_scan": 40,
+   "occ_match": true,
+   "max_member_incidence": 10,
+   "n_mem_cache": 11,
+   "n_mem_scan": 11,
+   "members_scan_incidence": [
+    [
+     "CASTPPGGNYGYTF",
+     10
+    ],
+    [
+     "CASTSPGGNYGYTF",
+     8
+    ],
+    [
+     "CASTRPGGNYGYTF",
+     5
+    ],
+    [
+     "CASTLPGGNYGYTF",
+     5
+    ],
+    [
+     "CASTTPGGNYGYTF",
+     3
+    ],
+    [
+     "CASTEPGGNYGYTF",
+     2
+    ],
+    [
+     "CASTDPGGNYGYTF",
+     2
+    ],
+    [
+     "CASTIPGGNYGYTF",
+     2
+    ],
+    [
+     "CASTNPGGNYGYTF",
+     1
+    ],
+    [
+     "CASTHPGGNYGYTF",
+     1
+    ],
+    [
+     "CASTGPGGNYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     8
+    ],
+    [
+     "TCRBV19-01",
+     7
+    ],
+    [
+     "TCRBV28-01",
+     6
+    ],
+    [
+     "TCRBV05-01",
+     4
+    ]
+   ],
+   "z_M": -3.1418869495391846,
+   "z_C": -4.239164352416992,
+   "z_PC": -0.6005659103393555,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "6/131",
+    "FDR": "28/433",
+    "SDR": "2/46",
+    "T1D": "4/298"
+   },
+   "frac_pos": 0.013422818791946308,
+   "frac_neg": 0.05901639344262295
+  },
+  {
+   "fam_index": 818836,
+   "lists": [
+    "C_up#4"
+   ],
+   "L": 14,
+   "j": 4,
+   "motif": "CASI.TGVNYGYTF",
+   "dominant_member_cache": "CASIRTGVNYGYTF",
+   "occ_cache": 14,
+   "occ_scan": 14,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 7,
+   "n_mem_scan": 7,
+   "members_scan_incidence": [
+    [
+     "CASIRTGVNYGYTF",
+     5
+    ],
+    [
+     "CASIQTGVNYGYTF",
+     2
+    ],
+    [
+     "CASIKTGVNYGYTF",
+     2
+    ],
+    [
+     "CASIGTGVNYGYTF",
+     2
+    ],
+    [
+     "CASIPTGVNYGYTF",
+     1
+    ],
+    [
+     "CASIVTGVNYGYTF",
+     1
+    ],
+    [
+     "CASISTGVNYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV12",
+     3
+    ],
+    [
+     "TCRBV06-05",
+     3
+    ],
+    [
+     "TCRBV19-01",
+     3
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ]
+   ],
+   "z_M": 3.098862886428833,
+   "z_C": 5.17879056930542,
+   "z_PC": 1.4975613355636597,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "0/131",
+    "FDR": "4/433",
+    "SDR": "0/46",
+    "T1D": "10/298"
+   },
+   "frac_pos": 0.03355704697986577,
+   "frac_neg": 0.006557377049180328
+  },
+  {
+   "fam_index": 823893,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 14,
+   "j": 4,
+   "motif": "CAWS.GRRQETQYF",
+   "dominant_member_cache": "CAWSVGRRQETQYF",
+   "occ_cache": 13,
+   "occ_scan": 13,
+   "occ_match": true,
+   "max_member_incidence": 6,
+   "n_mem_cache": 6,
+   "n_mem_scan": 6,
+   "members_scan_incidence": [
+    [
+     "CAWSVGRRQETQYF",
+     6
+    ],
+    [
+     "CAWSRGRRQETQYF",
+     3
+    ],
+    [
+     "CAWSSGRRQETQYF",
+     2
+    ],
+    [
+     "CAWSEGRRQETQYF",
+     1
+    ],
+    [
+     "CAWSPGRRQETQYF",
+     1
+    ],
+    [
+     "CAWSKGRRQETQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV30-01",
+     14
+    ]
+   ],
+   "z_M": -1.942310094833374,
+   "z_C": -0.4195185601711273,
+   "z_PC": 7.222165107727051,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "8/433",
+    "SDR": "2/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.019672131147540985
+  },
+  {
+   "fam_index": 876649,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 14,
+   "j": 5,
+   "motif": "CSARG.GSRYGYTF",
+   "dominant_member_cache": "CSARGGGSRYGYTF",
+   "occ_cache": 23,
+   "occ_scan": 23,
+   "occ_match": true,
+   "max_member_incidence": 11,
+   "n_mem_cache": 5,
+   "n_mem_scan": 5,
+   "members_scan_incidence": [
+    [
+     "CSARGGGSRYGYTF",
+     11
+    ],
+    [
+     "CSARGQGSRYGYTF",
+     7
+    ],
+    [
+     "CSARGAGSRYGYTF",
+     5
+    ],
+    [
+     "CSARGTGSRYGYTF",
+     3
+    ],
+    [
+     "CSARGSGSRYGYTF",
+     2
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     28
+    ]
+   ],
+   "z_M": -1.5952199697494507,
+   "z_C": 1.8590151071548462,
+   "z_PC": 8.17941951751709,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "9/433",
+    "SDR": "1/46",
+    "T1D": "4/298"
+   },
+   "frac_pos": 0.013422818791946308,
+   "frac_neg": 0.03114754098360656
+  },
+  {
+   "fam_index": 916359,
+   "lists": [
+    "M_dn#5"
+   ],
+   "L": 14,
+   "j": 5,
+   "motif": "CASSL.GITGELFF",
+   "dominant_member_cache": "CASSLGGITGELFF",
+   "occ_cache": 236,
+   "occ_scan": 236,
+   "occ_match": true,
+   "max_member_incidence": 49,
+   "n_mem_cache": 19,
+   "n_mem_scan": 19,
+   "members_scan_incidence": [
+    [
+     "CASSLGGITGELFF",
+     49
+    ],
+    [
+     "CASSLAGITGELFF",
+     43
+    ],
+    [
+     "CASSLTGITGELFF",
+     29
+    ],
+    [
+     "CASSLSGITGELFF",
+     23
+    ],
+    [
+     "CASSLVGITGELFF",
+     20
+    ],
+    [
+     "CASSLQGITGELFF",
+     14
+    ],
+    [
+     "CASSLRGITGELFF",
+     13
+    ],
+    [
+     "CASSLEGITGELFF",
+     13
+    ],
+    [
+     "CASSLDGITGELFF",
+     12
+    ],
+    [
+     "CASSLLGITGELFF",
+     12
+    ],
+    [
+     "CASSLPGITGELFF",
+     10
+    ],
+    [
+     "CASSLYGITGELFF",
+     8
+    ],
+    [
+     "CASSLMGITGELFF",
+     6
+    ],
+    [
+     "CASSLNGITGELFF",
+     5
+    ],
+    [
+     "CASSLKGITGELFF",
+     4
+    ],
+    [
+     "CASSLWGITGELFF",
+     4
+    ],
+    [
+     "CASSLIGITGELFF",
+     3
+    ],
+    [
+     "CASSLFGITGELFF",
+     2
+    ],
+    [
+     "CASSLHGITGELFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     34
+    ],
+    [
+     "TCRBV12",
+     34
+    ],
+    [
+     "TCRBV07-02",
+     25
+    ],
+    [
+     "TCRBV07-09",
+     22
+    ]
+   ],
+   "z_M": -3.938413381576538,
+   "z_C": -3.324554681777954,
+   "z_PC": 0.897536039352417,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "40/131",
+    "FDR": "126/433",
+    "SDR": "17/46",
+    "T1D": "53/298"
+   },
+   "frac_pos": 0.17785234899328858,
+   "frac_neg": 0.3
+  },
+  {
+   "fam_index": 924587,
+   "lists": [
+    "C_up#2"
+   ],
+   "L": 14,
+   "j": 5,
+   "motif": "CASSF.RETGELFF",
+   "dominant_member_cache": "CASSFDRETGELFF",
+   "occ_cache": 58,
+   "occ_scan": 58,
+   "occ_match": true,
+   "max_member_incidence": 8,
+   "n_mem_cache": 18,
+   "n_mem_scan": 18,
+   "members_scan_incidence": [
+    [
+     "CASSFDRETGELFF",
+     8
+    ],
+    [
+     "CASSFSRETGELFF",
+     7
+    ],
+    [
+     "CASSFRRETGELFF",
+     5
+    ],
+    [
+     "CASSFGRETGELFF",
+     5
+    ],
+    [
+     "CASSFFRETGELFF",
+     5
+    ],
+    [
+     "CASSFPRETGELFF",
+     4
+    ],
+    [
+     "CASSFNRETGELFF",
+     4
+    ],
+    [
+     "CASSFTRETGELFF",
+     3
+    ],
+    [
+     "CASSFQRETGELFF",
+     3
+    ],
+    [
+     "CASSFERETGELFF",
+     3
+    ],
+    [
+     "CASSFYRETGELFF",
+     2
+    ],
+    [
+     "CASSFVRETGELFF",
+     2
+    ],
+    [
+     "CASSFLRETGELFF",
+     2
+    ],
+    [
+     "CASSFARETGELFF",
+     2
+    ],
+    [
+     "CASSFMRETGELFF",
+     1
+    ],
+    [
+     "CASSFKRETGELFF",
+     1
+    ],
+    [
+     "CASSFHRETGELFF",
+     1
+    ],
+    [
+     "CASSFIRETGELFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV07-03",
+     8
+    ],
+    [
+     "TCRBV12",
+     7
+    ],
+    [
+     "TCRBV05-01",
+     7
+    ],
+    [
+     "TCRBV07-02",
+     6
+    ]
+   ],
+   "z_M": 4.033911228179932,
+   "z_C": 5.510340690612793,
+   "z_PC": -0.28962528705596924,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "6/131",
+    "FDR": "16/433",
+    "SDR": "3/46",
+    "T1D": "33/298"
+   },
+   "frac_pos": 0.11073825503355705,
+   "frac_neg": 0.040983606557377046
+  },
+  {
+   "fam_index": 993862,
+   "lists": [
+    "C_dn#4"
+   ],
+   "L": 14,
+   "j": 6,
+   "motif": "CASSQT.SSYEQYF",
+   "dominant_member_cache": "CASSQTGSSYEQYF",
+   "occ_cache": 198,
+   "occ_scan": 198,
+   "occ_match": true,
+   "max_member_incidence": 86,
+   "n_mem_cache": 17,
+   "n_mem_scan": 17,
+   "members_scan_incidence": [
+    [
+     "CASSQTGSSYEQYF",
+     86
+    ],
+    [
+     "CASSQTASSYEQYF",
+     18
+    ],
+    [
+     "CASSQTRSSYEQYF",
+     16
+    ],
+    [
+     "CASSQTPSSYEQYF",
+     15
+    ],
+    [
+     "CASSQTTSSYEQYF",
+     13
+    ],
+    [
+     "CASSQTVSSYEQYF",
+     13
+    ],
+    [
+     "CASSQTESSYEQYF",
+     12
+    ],
+    [
+     "CASSQTLSSYEQYF",
+     11
+    ],
+    [
+     "CASSQTDSSYEQYF",
+     7
+    ],
+    [
+     "CASSQTSSSYEQYF",
+     7
+    ],
+    [
+     "CASSQTYSSYEQYF",
+     5
+    ],
+    [
+     "CASSQTQSSYEQYF",
+     4
+    ],
+    [
+     "CASSQTWSSYEQYF",
+     3
+    ],
+    [
+     "CASSQTISSYEQYF",
+     2
+    ],
+    [
+     "CASSQTMSSYEQYF",
+     1
+    ],
+    [
+     "CASSQTHSSYEQYF",
+     1
+    ],
+    [
+     "CASSQTFSSYEQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV03-01/03-02",
+     40
+    ],
+    [
+     "TCRBV04-01",
+     29
+    ],
+    [
+     "TCRBV19-01",
+     14
+    ],
+    [
+     "TCRBV04-03",
+     14
+    ]
+   ],
+   "z_M": -2.9050464630126953,
+   "z_C": -4.215544700622559,
+   "z_PC": -0.8095511794090271,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "29/131",
+    "FDR": "113/433",
+    "SDR": "8/46",
+    "T1D": "48/298"
+   },
+   "frac_pos": 0.1610738255033557,
+   "frac_neg": 0.2459016393442623
+  },
+  {
+   "fam_index": 1004812,
+   "lists": [
+    "M_up#1"
+   ],
+   "L": 14,
+   "j": 6,
+   "motif": "CASSDS.GSYEQYF",
+   "dominant_member_cache": "CASSDSGGSYEQYF",
+   "occ_cache": 76,
+   "occ_scan": 76,
+   "occ_match": true,
+   "max_member_incidence": 31,
+   "n_mem_cache": 12,
+   "n_mem_scan": 12,
+   "members_scan_incidence": [
+    [
+     "CASSDSGGSYEQYF",
+     31
+    ],
+    [
+     "CASSDSSGSYEQYF",
+     14
+    ],
+    [
+     "CASSDSRGSYEQYF",
+     6
+    ],
+    [
+     "CASSDSAGSYEQYF",
+     6
+    ],
+    [
+     "CASSDSTGSYEQYF",
+     4
+    ],
+    [
+     "CASSDSVGSYEQYF",
+     4
+    ],
+    [
+     "CASSDSQGSYEQYF",
+     4
+    ],
+    [
+     "CASSDSKGSYEQYF",
+     3
+    ],
+    [
+     "CASSDSWGSYEQYF",
+     2
+    ],
+    [
+     "CASSDSLGSYEQYF",
+     2
+    ],
+    [
+     "CASSDSPGSYEQYF",
+     1
+    ],
+    [
+     "CASSDSEGSYEQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV25-01",
+     13
+    ],
+    [
+     "TCRBV12",
+     10
+    ],
+    [
+     "TCRBV02-01",
+     10
+    ],
+    [
+     "TCRBV06-01",
+     9
+    ]
+   ],
+   "z_M": 5.115873336791992,
+   "z_C": 3.995638847351074,
+   "z_PC": -0.6353787183761597,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "18/433",
+    "SDR": "4/46",
+    "T1D": "45/298"
+   },
+   "frac_pos": 0.15100671140939598,
+   "frac_neg": 0.05081967213114754
+  },
+  {
+   "fam_index": 1052604,
+   "lists": [
+    "C_dn#7"
+   ],
+   "L": 14,
+   "j": 6,
+   "motif": "CASSYS.GLTEAFF",
+   "dominant_member_cache": "CASSYSGGLTEAFF",
+   "occ_cache": 91,
+   "occ_scan": 91,
+   "occ_match": true,
+   "max_member_incidence": 21,
+   "n_mem_cache": 16,
+   "n_mem_scan": 16,
+   "members_scan_incidence": [
+    [
+     "CASSYSGGLTEAFF",
+     21
+    ],
+    [
+     "CASSYSTGLTEAFF",
+     13
+    ],
+    [
+     "CASSYSRGLTEAFF",
+     10
+    ],
+    [
+     "CASSYSPGLTEAFF",
+     10
+    ],
+    [
+     "CASSYSQGLTEAFF",
+     8
+    ],
+    [
+     "CASSYSAGLTEAFF",
+     8
+    ],
+    [
+     "CASSYSSGLTEAFF",
+     5
+    ],
+    [
+     "CASSYSEGLTEAFF",
+     4
+    ],
+    [
+     "CASSYSKGLTEAFF",
+     4
+    ],
+    [
+     "CASSYSIGLTEAFF",
+     3
+    ],
+    [
+     "CASSYSDGLTEAFF",
+     2
+    ],
+    [
+     "CASSYSVGLTEAFF",
+     2
+    ],
+    [
+     "CASSYSLGLTEAFF",
+     2
+    ],
+    [
+     "CASSYSNGLTEAFF",
+     2
+    ],
+    [
+     "CASSYSFGLTEAFF",
+     1
+    ],
+    [
+     "CASSYSYGLTEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     51
+    ],
+    [
+     "TCRBV06-02/06-03",
+     32
+    ],
+    [
+     "TCRBV06-06",
+     9
+    ],
+    [
+     "TCRBV06",
+     1
+    ]
+   ],
+   "z_M": -3.026329517364502,
+   "z_C": -4.072117328643799,
+   "z_PC": 0.2987646758556366,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "17/131",
+    "FDR": "51/433",
+    "SDR": "6/46",
+    "T1D": "17/298"
+   },
+   "frac_pos": 0.05704697986577181,
+   "frac_neg": 0.12131147540983607
+  },
+  {
+   "fam_index": 1073588,
+   "lists": [
+    "C_dn#10"
+   ],
+   "L": 14,
+   "j": 7,
+   "motif": "CSAGGQG.YNEQFF",
+   "dominant_member_cache": "CSAGGQGAYNEQFF",
+   "occ_cache": 30,
+   "occ_scan": 30,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 14,
+   "n_mem_scan": 14,
+   "members_scan_incidence": [
+    [
+     "CSAGGQGAYNEQFF",
+     5
+    ],
+    [
+     "CSAGGQGSYNEQFF",
+     5
+    ],
+    [
+     "CSAGGQGGYNEQFF",
+     4
+    ],
+    [
+     "CSAGGQGTYNEQFF",
+     2
+    ],
+    [
+     "CSAGGQGFYNEQFF",
+     2
+    ],
+    [
+     "CSAGGQGKYNEQFF",
+     2
+    ],
+    [
+     "CSAGGQGLYNEQFF",
+     2
+    ],
+    [
+     "CSAGGQGPYNEQFF",
+     2
+    ],
+    [
+     "CSAGGQGEYNEQFF",
+     1
+    ],
+    [
+     "CSAGGQGHYNEQFF",
+     1
+    ],
+    [
+     "CSAGGQGQYNEQFF",
+     1
+    ],
+    [
+     "CSAGGQGVYNEQFF",
+     1
+    ],
+    [
+     "CSAGGQGDYNEQFF",
+     1
+    ],
+    [
+     "CSAGGQGMYNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     27
+    ],
+    [
+     "TCRBV20-01",
+     2
+    ],
+    [
+     "TCRBV29-01",
+     1
+    ]
+   ],
+   "z_M": -2.705414295196533,
+   "z_C": -4.033527851104736,
+   "z_PC": -0.11998646706342697,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "5/131",
+    "FDR": "19/433",
+    "SDR": "3/46",
+    "T1D": "3/298"
+   },
+   "frac_pos": 0.010067114093959731,
+   "frac_neg": 0.04426229508196721
+  },
+  {
+   "fam_index": 1118817,
+   "lists": [
+    "C_dn#6"
+   ],
+   "L": 14,
+   "j": 7,
+   "motif": "CASSVGG.GYEQYF",
+   "dominant_member_cache": "CASSVGGQGYEQYF",
+   "occ_cache": 300,
+   "occ_scan": 300,
+   "occ_match": true,
+   "max_member_incidence": 60,
+   "n_mem_cache": 18,
+   "n_mem_scan": 18,
+   "members_scan_incidence": [
+    [
+     "CASSVGGQGYEQYF",
+     60
+    ],
+    [
+     "CASSVGGGGYEQYF",
+     44
+    ],
+    [
+     "CASSVGGSGYEQYF",
+     41
+    ],
+    [
+     "CASSVGGTGYEQYF",
+     38
+    ],
+    [
+     "CASSVGGRGYEQYF",
+     31
+    ],
+    [
+     "CASSVGGEGYEQYF",
+     30
+    ],
+    [
+     "CASSVGGVGYEQYF",
+     30
+    ],
+    [
+     "CASSVGGAGYEQYF",
+     27
+    ],
+    [
+     "CASSVGGPGYEQYF",
+     19
+    ],
+    [
+     "CASSVGGLGYEQYF",
+     16
+    ],
+    [
+     "CASSVGGDGYEQYF",
+     14
+    ],
+    [
+     "CASSVGGWGYEQYF",
+     5
+    ],
+    [
+     "CASSVGGKGYEQYF",
+     4
+    ],
+    [
+     "CASSVGGIGYEQYF",
+     4
+    ],
+    [
+     "CASSVGGFGYEQYF",
+     4
+    ],
+    [
+     "CASSVGGMGYEQYF",
+     4
+    ],
+    [
+     "CASSVGGHGYEQYF",
+     3
+    ],
+    [
+     "CASSVGGNGYEQYF",
+     3
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     336
+    ],
+    [
+     "TCRBV02-01",
+     7
+    ],
+    [
+     "TCRBV06",
+     5
+    ],
+    [
+     "TCRBV05-01",
+     3
+    ]
+   ],
+   "z_M": -2.621816635131836,
+   "z_C": -4.145268440246582,
+   "z_PC": -0.4894659221172333,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "54/131",
+    "FDR": "152/433",
+    "SDR": "13/46",
+    "T1D": "81/298"
+   },
+   "frac_pos": 0.27181208053691275,
+   "frac_neg": 0.3590163934426229
+  },
+  {
+   "fam_index": 1119498,
+   "lists": [
+    "C_up#9"
+   ],
+   "L": 14,
+   "j": 7,
+   "motif": "CASSWPG.TGELFF",
+   "dominant_member_cache": "CASSWPGGTGELFF",
+   "occ_cache": 10,
+   "occ_scan": 10,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 4,
+   "n_mem_scan": 4,
+   "members_scan_incidence": [
+    [
+     "CASSWPGGTGELFF",
+     5
+    ],
+    [
+     "CASSWPGNTGELFF",
+     3
+    ],
+    [
+     "CASSWPGVTGELFF",
+     1
+    ],
+    [
+     "CASSWPGQTGELFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     3
+    ],
+    [
+     "TCRBV28-01",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ],
+    [
+     "TCRBV05-01",
+     1
+    ]
+   ],
+   "z_M": 3.8701436519622803,
+   "z_C": 4.9503092765808105,
+   "z_PC": -0.411543607711792,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "0/131",
+    "FDR": "1/433",
+    "SDR": "0/46",
+    "T1D": "9/298"
+   },
+   "frac_pos": 0.030201342281879196,
+   "frac_neg": 0.001639344262295082
+  },
+  {
+   "fam_index": 1120448,
+   "lists": [
+    "M_up#5"
+   ],
+   "L": 14,
+   "j": 7,
+   "motif": "CASSLLE.DTEAFF",
+   "dominant_member_cache": "CASSLLEGDTEAFF",
+   "occ_cache": 22,
+   "occ_scan": 22,
+   "occ_match": true,
+   "max_member_incidence": 11,
+   "n_mem_cache": 8,
+   "n_mem_scan": 8,
+   "members_scan_incidence": [
+    [
+     "CASSLLEGDTEAFF",
+     11
+    ],
+    [
+     "CASSLLEEDTEAFF",
+     3
+    ],
+    [
+     "CASSLLERDTEAFF",
+     2
+    ],
+    [
+     "CASSLLEADTEAFF",
+     2
+    ],
+    [
+     "CASSLLEPDTEAFF",
+     1
+    ],
+    [
+     "CASSLLETDTEAFF",
+     1
+    ],
+    [
+     "CASSLLELDTEAFF",
+     1
+    ],
+    [
+     "CASSLLEFDTEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV03-01/03-02",
+     3
+    ],
+    [
+     "TCRBV07-09",
+     3
+    ],
+    [
+     "TCRBV07-06",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ]
+   ],
+   "z_M": 4.952178955078125,
+   "z_C": 2.7184135913848877,
+   "z_PC": -1.0249947309494019,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "0/131",
+    "FDR": "4/433",
+    "SDR": "0/46",
+    "T1D": "18/298"
+   },
+   "frac_pos": 0.06040268456375839,
+   "frac_neg": 0.006557377049180328
+  },
+  {
+   "fam_index": 1156632,
+   "lists": [
+    "M_up#7"
+   ],
+   "L": 14,
+   "j": 7,
+   "motif": "CASSVGR.STEAFF",
+   "dominant_member_cache": "CASSVGRGSTEAFF",
+   "occ_cache": 26,
+   "occ_scan": 26,
+   "occ_match": true,
+   "max_member_incidence": 12,
+   "n_mem_cache": 11,
+   "n_mem_scan": 11,
+   "members_scan_incidence": [
+    [
+     "CASSVGRGSTEAFF",
+     12
+    ],
+    [
+     "CASSVGRVSTEAFF",
+     3
+    ],
+    [
+     "CASSVGRESTEAFF",
+     2
+    ],
+    [
+     "CASSVGRTSTEAFF",
+     2
+    ],
+    [
+     "CASSVGRASTEAFF",
+     1
+    ],
+    [
+     "CASSVGRRSTEAFF",
+     1
+    ],
+    [
+     "CASSVGRHSTEAFF",
+     1
+    ],
+    [
+     "CASSVGRWSTEAFF",
+     1
+    ],
+    [
+     "CASSVGRSSTEAFF",
+     1
+    ],
+    [
+     "CASSVGRDSTEAFF",
+     1
+    ],
+    [
+     "CASSVGRFSTEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     12
+    ],
+    [
+     "TCRBV02-01",
+     6
+    ],
+    [
+     "TCRBV10-01",
+     3
+    ],
+    [
+     "TCRBV25-01",
+     1
+    ]
+   ],
+   "z_M": 4.8567280769348145,
+   "z_C": 3.7595489025115967,
+   "z_PC": -1.46493661403656,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "4/131",
+    "FDR": "2/433",
+    "SDR": "0/46",
+    "T1D": "20/298"
+   },
+   "frac_pos": 0.06711409395973154,
+   "frac_neg": 0.009836065573770493
+  },
+  {
+   "fam_index": 1211613,
+   "lists": [
+    "C_up#10"
+   ],
+   "L": 14,
+   "j": 8,
+   "motif": "CASSESAG.GTQYF",
+   "dominant_member_cache": "CASSESAGVGTQYF",
+   "occ_cache": 10,
+   "occ_scan": 10,
+   "occ_match": true,
+   "max_member_incidence": 2,
+   "n_mem_cache": 7,
+   "n_mem_scan": 7,
+   "members_scan_incidence": [
+    [
+     "CASSESAGVGTQYF",
+     2
+    ],
+    [
+     "CASSESAGKGTQYF",
+     2
+    ],
+    [
+     "CASSESAGGGTQYF",
+     2
+    ],
+    [
+     "CASSESAGYGTQYF",
+     1
+    ],
+    [
+     "CASSESAGIGTQYF",
+     1
+    ],
+    [
+     "CASSESAGAGTQYF",
+     1
+    ],
+    [
+     "CASSESAGSGTQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV10-01",
+     8
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ]
+   ],
+   "z_M": 2.5164878368377686,
+   "z_C": 4.905863285064697,
+   "z_PC": 0.48988038301467896,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "1/433",
+    "SDR": "0/46",
+    "T1D": "7/298"
+   },
+   "frac_pos": 0.02348993288590604,
+   "frac_neg": 0.004918032786885246
+  },
+  {
+   "fam_index": 1215141,
+   "lists": [
+    "C_up#5"
+   ],
+   "L": 14,
+   "j": 8,
+   "motif": "CASRPGQG.SEAFF",
+   "dominant_member_cache": "CASRPGQGASEAFF",
+   "occ_cache": 19,
+   "occ_scan": 19,
+   "occ_match": true,
+   "max_member_incidence": 4,
+   "n_mem_cache": 9,
+   "n_mem_scan": 9,
+   "members_scan_incidence": [
+    [
+     "CASRPGQGASEAFF",
+     4
+    ],
+    [
+     "CASRPGQGLSEAFF",
+     3
+    ],
+    [
+     "CASRPGQGISEAFF",
+     3
+    ],
+    [
+     "CASRPGQGRSEAFF",
+     2
+    ],
+    [
+     "CASRPGQGSSEAFF",
+     2
+    ],
+    [
+     "CASRPGQGGSEAFF",
+     2
+    ],
+    [
+     "CASRPGQGDSEAFF",
+     1
+    ],
+    [
+     "CASRPGQGPSEAFF",
+     1
+    ],
+    [
+     "CASRPGQGFSEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     5
+    ],
+    [
+     "TCRBV19-01",
+     2
+    ],
+    [
+     "TCRBV06",
+     2
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ]
+   ],
+   "z_M": 3.831704616546631,
+   "z_C": 5.118982315063477,
+   "z_PC": 0.47891125082969666,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "3/433",
+    "SDR": "0/46",
+    "T1D": "14/298"
+   },
+   "frac_pos": 0.04697986577181208,
+   "frac_neg": 0.00819672131147541
+  },
+  {
+   "fam_index": 1222876,
+   "lists": [
+    "M_up#10"
+   ],
+   "L": 14,
+   "j": 8,
+   "motif": "CASSPVGQ.YEQYF",
+   "dominant_member_cache": "CASSPVGQGYEQYF",
+   "occ_cache": 70,
+   "occ_scan": 70,
+   "occ_match": true,
+   "max_member_incidence": 22,
+   "n_mem_cache": 12,
+   "n_mem_scan": 12,
+   "members_scan_incidence": [
+    [
+     "CASSPVGQGYEQYF",
+     22
+    ],
+    [
+     "CASSPVGQTYEQYF",
+     16
+    ],
+    [
+     "CASSPVGQSYEQYF",
+     11
+    ],
+    [
+     "CASSPVGQPYEQYF",
+     5
+    ],
+    [
+     "CASSPVGQDYEQYF",
+     4
+    ],
+    [
+     "CASSPVGQIYEQYF",
+     4
+    ],
+    [
+     "CASSPVGQLYEQYF",
+     3
+    ],
+    [
+     "CASSPVGQFYEQYF",
+     3
+    ],
+    [
+     "CASSPVGQAYEQYF",
+     3
+    ],
+    [
+     "CASSPVGQYYEQYF",
+     2
+    ],
+    [
+     "CASSPVGQNYEQYF",
+     1
+    ],
+    [
+     "CASSPVGQRYEQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV18-01",
+     24
+    ],
+    [
+     "TCRBV12",
+     5
+    ],
+    [
+     "TCRBV28-01",
+     4
+    ],
+    [
+     "TCRBV05-01",
+     4
+    ]
+   ],
+   "z_M": 4.773700714111328,
+   "z_C": 2.8079659938812256,
+   "z_PC": -2.3688690662384033,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "19/433",
+    "SDR": "1/46",
+    "T1D": "41/298"
+   },
+   "frac_pos": 0.13758389261744966,
+   "frac_neg": 0.047540983606557376
+  },
+  {
+   "fam_index": 1258004,
+   "lists": [
+    "M_dn#4",
+    "C_dn#1"
+   ],
+   "L": 14,
+   "j": 8,
+   "motif": "CASSPPGT.YGYTF",
+   "dominant_member_cache": "CASSPPGTGYGYTF",
+   "occ_cache": 295,
+   "occ_scan": 295,
+   "occ_match": true,
+   "max_member_incidence": 60,
+   "n_mem_cache": 16,
+   "n_mem_scan": 16,
+   "members_scan_incidence": [
+    [
+     "CASSPPGTGYGYTF",
+     60
+    ],
+    [
+     "CASSPPGTNYGYTF",
+     59
+    ],
+    [
+     "CASSPPGTAYGYTF",
+     42
+    ],
+    [
+     "CASSPPGTDYGYTF",
+     41
+    ],
+    [
+     "CASSPPGTVYGYTF",
+     32
+    ],
+    [
+     "CASSPPGTSYGYTF",
+     23
+    ],
+    [
+     "CASSPPGTPYGYTF",
+     16
+    ],
+    [
+     "CASSPPGTYYGYTF",
+     15
+    ],
+    [
+     "CASSPPGTLYGYTF",
+     14
+    ],
+    [
+     "CASSPPGTTYGYTF",
+     10
+    ],
+    [
+     "CASSPPGTFYGYTF",
+     9
+    ],
+    [
+     "CASSPPGTHYGYTF",
+     9
+    ],
+    [
+     "CASSPPGTIYGYTF",
+     6
+    ],
+    [
+     "CASSPPGTEYGYTF",
+     5
+    ],
+    [
+     "CASSPPGTRYGYTF",
+     3
+    ],
+    [
+     "CASSPPGTQYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV18-01",
+     109
+    ],
+    [
+     "TCRBV28-01",
+     37
+    ],
+    [
+     "TCRBV07-09",
+     30
+    ],
+    [
+     "TCRBV06-05",
+     16
+    ]
+   ],
+   "z_M": -4.044717788696289,
+   "z_C": -4.69429874420166,
+   "z_PC": -0.7619001865386963,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "37/131",
+    "FDR": "174/433",
+    "SDR": "14/46",
+    "T1D": "70/298"
+   },
+   "frac_pos": 0.2348993288590604,
+   "frac_neg": 0.36885245901639346
+  },
+  {
+   "fam_index": 1315030,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 14,
+   "j": 9,
+   "motif": "CASSVAAQG.GYTF",
+   "dominant_member_cache": "CASSVAAQGDGYTF",
+   "occ_cache": 19,
+   "occ_scan": 19,
+   "occ_match": true,
+   "max_member_incidence": 7,
+   "n_mem_cache": 11,
+   "n_mem_scan": 11,
+   "members_scan_incidence": [
+    [
+     "CASSVAAQGDGYTF",
+     7
+    ],
+    [
+     "CASSVAAQGYGYTF",
+     6
+    ],
+    [
+     "CASSVAAQGFGYTF",
+     3
+    ],
+    [
+     "CASSVAAQGGGYTF",
+     2
+    ],
+    [
+     "CASSVAAQGNGYTF",
+     2
+    ],
+    [
+     "CASSVAAQGKGYTF",
+     1
+    ],
+    [
+     "CASSVAAQGMGYTF",
+     1
+    ],
+    [
+     "CASSVAAQGAGYTF",
+     1
+    ],
+    [
+     "CASSVAAQGRGYTF",
+     1
+    ],
+    [
+     "CASSVAAQGTGYTF",
+     1
+    ],
+    [
+     "CASSVAAQGSGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     26
+    ]
+   ],
+   "z_M": -2.5838193893432617,
+   "z_C": -1.0893601179122925,
+   "z_PC": 8.696309089660645,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "5/131",
+    "FDR": "13/433",
+    "SDR": "0/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.029508196721311476
+  },
+  {
+   "fam_index": 1357767,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 15,
+   "j": 4,
+   "motif": "CSAT.DSATNEKLFF",
+   "dominant_member_cache": "CSATLDSATNEKLFF",
+   "occ_cache": 10,
+   "occ_scan": 10,
+   "occ_match": true,
+   "max_member_incidence": 3,
+   "n_mem_cache": 5,
+   "n_mem_scan": 5,
+   "members_scan_incidence": [
+    [
+     "CSATLDSATNEKLFF",
+     3
+    ],
+    [
+     "CSATRDSATNEKLFF",
+     3
+    ],
+    [
+     "CSATQDSATNEKLFF",
+     2
+    ],
+    [
+     "CSATHDSATNEKLFF",
+     1
+    ],
+    [
+     "CSATIDSATNEKLFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV20",
+     10
+    ]
+   ],
+   "z_M": -2.2213077545166016,
+   "z_C": -0.3392907381057739,
+   "z_PC": 7.701272964477539,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "3/131",
+    "FDR": "6/433",
+    "SDR": "1/46",
+    "T1D": "0/298"
+   },
+   "frac_pos": 0.0,
+   "frac_neg": 0.01639344262295082
+  },
+  {
+   "fam_index": 1365365,
+   "lists": [
+    "M_dn#2"
+   ],
+   "L": 15,
+   "j": 4,
+   "motif": "CASS.GGATNEKLFF",
+   "dominant_member_cache": "CASSLGGATNEKLFF",
+   "occ_cache": 648,
+   "occ_scan": 648,
+   "occ_match": true,
+   "max_member_incidence": 303,
+   "n_mem_cache": 19,
+   "n_mem_scan": 19,
+   "members_scan_incidence": [
+    [
+     "CASSLGGATNEKLFF",
+     303
+    ],
+    [
+     "CASSVGGATNEKLFF",
+     136
+    ],
+    [
+     "CASSPGGATNEKLFF",
+     132
+    ],
+    [
+     "CASSFGGATNEKLFF",
+     78
+    ],
+    [
+     "CASSSGGATNEKLFF",
+     63
+    ],
+    [
+     "CASSQGGATNEKLFF",
+     58
+    ],
+    [
+     "CASSYGGATNEKLFF",
+     57
+    ],
+    [
+     "CASSRGGATNEKLFF",
+     52
+    ],
+    [
+     "CASSEGGATNEKLFF",
+     42
+    ],
+    [
+     "CASSIGGATNEKLFF",
+     38
+    ],
+    [
+     "CASSTGGATNEKLFF",
+     37
+    ],
+    [
+     "CASSGGGATNEKLFF",
+     26
+    ],
+    [
+     "CASSAGGATNEKLFF",
+     24
+    ],
+    [
+     "CASSKGGATNEKLFF",
+     18
+    ],
+    [
+     "CASSWGGATNEKLFF",
+     17
+    ],
+    [
+     "CASSDGGATNEKLFF",
+     15
+    ],
+    [
+     "CASSHGGATNEKLFF",
+     8
+    ],
+    [
+     "CASSMGGATNEKLFF",
+     6
+    ],
+    [
+     "CASSNGGATNEKLFF",
+     5
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     156
+    ],
+    [
+     "TCRBV28-01",
+     123
+    ],
+    [
+     "TCRBV05-01",
+     99
+    ],
+    [
+     "TCRBV05-04",
+     86
+    ]
+   ],
+   "z_M": -4.167335033416748,
+   "z_C": -3.1588919162750244,
+   "z_PC": 1.0482975244522095,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "98/131",
+    "FDR": "330/433",
+    "SDR": "34/46",
+    "T1D": "186/298"
+   },
+   "frac_pos": 0.6241610738255033,
+   "frac_neg": 0.7573770491803279
+  },
+  {
+   "fam_index": 1403084,
+   "lists": [
+    "M_up#2"
+   ],
+   "L": 15,
+   "j": 4,
+   "motif": "CASS.RLAAHNEQFF",
+   "dominant_member_cache": "CASSSRLAAHNEQFF",
+   "occ_cache": 20,
+   "occ_scan": 20,
+   "occ_match": true,
+   "max_member_incidence": 4,
+   "n_mem_cache": 10,
+   "n_mem_scan": 10,
+   "members_scan_incidence": [
+    [
+     "CASSSRLAAHNEQFF",
+     4
+    ],
+    [
+     "CASSLRLAAHNEQFF",
+     4
+    ],
+    [
+     "CASSARLAAHNEQFF",
+     3
+    ],
+    [
+     "CASSRRLAAHNEQFF",
+     2
+    ],
+    [
+     "CASSKRLAAHNEQFF",
+     2
+    ],
+    [
+     "CASSHRLAAHNEQFF",
+     1
+    ],
+    [
+     "CASSYRLAAHNEQFF",
+     1
+    ],
+    [
+     "CASSWRLAAHNEQFF",
+     1
+    ],
+    [
+     "CASSFRLAAHNEQFF",
+     1
+    ],
+    [
+     "CASSDRLAAHNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-04",
+     4
+    ],
+    [
+     "TCRBV09-01",
+     2
+    ],
+    [
+     "TCRBV12",
+     2
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ]
+   ],
+   "z_M": 5.0226640701293945,
+   "z_C": 2.9016411304473877,
+   "z_PC": -1.7193735837936401,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "3/131",
+    "FDR": "0/433",
+    "SDR": "0/46",
+    "T1D": "17/298"
+   },
+   "frac_pos": 0.05704697986577181,
+   "frac_neg": 0.004918032786885246
+  },
+  {
+   "fam_index": 1415000,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 15,
+   "j": 4,
+   "motif": "CASS.GQGPGNTIYF",
+   "dominant_member_cache": "CASSPGQGPGNTIYF",
+   "occ_cache": 272,
+   "occ_scan": 272,
+   "occ_match": true,
+   "max_member_incidence": 107,
+   "n_mem_cache": 19,
+   "n_mem_scan": 19,
+   "members_scan_incidence": [
+    [
+     "CASSPGQGPGNTIYF",
+     107
+    ],
+    [
+     "CASSLGQGPGNTIYF",
+     55
+    ],
+    [
+     "CASSSGQGPGNTIYF",
+     19
+    ],
+    [
+     "CASSQGQGPGNTIYF",
+     16
+    ],
+    [
+     "CASSVGQGPGNTIYF",
+     14
+    ],
+    [
+     "CASSYGQGPGNTIYF",
+     13
+    ],
+    [
+     "CASSFGQGPGNTIYF",
+     12
+    ],
+    [
+     "CASSRGQGPGNTIYF",
+     12
+    ],
+    [
+     "CASSAGQGPGNTIYF",
+     10
+    ],
+    [
+     "CASSWGQGPGNTIYF",
+     10
+    ],
+    [
+     "CASSGGQGPGNTIYF",
+     8
+    ],
+    [
+     "CASSEGQGPGNTIYF",
+     8
+    ],
+    [
+     "CASSIGQGPGNTIYF",
+     8
+    ],
+    [
+     "CASSTGQGPGNTIYF",
+     7
+    ],
+    [
+     "CASSMGQGPGNTIYF",
+     6
+    ],
+    [
+     "CASSHGQGPGNTIYF",
+     5
+    ],
+    [
+     "CASSNGQGPGNTIYF",
+     3
+    ],
+    [
+     "CASSKGQGPGNTIYF",
+     2
+    ],
+    [
+     "CASSDGQGPGNTIYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV11-03",
+     59
+    ],
+    [
+     "TCRBV09-01",
+     25
+    ],
+    [
+     "TCRBV18-01",
+     22
+    ],
+    [
+     "TCRBV05-01",
+     19
+    ]
+   ],
+   "z_M": -2.354541540145874,
+   "z_C": -1.1506435871124268,
+   "z_PC": 8.587499618530273,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "49/131",
+    "FDR": "134/433",
+    "SDR": "15/46",
+    "T1D": "74/298"
+   },
+   "frac_pos": 0.2483221476510067,
+   "frac_neg": 0.32459016393442625
+  },
+  {
+   "fam_index": 1447525,
+   "lists": [
+    "M_dn#1"
+   ],
+   "L": 15,
+   "j": 4,
+   "motif": "CASS.AGTGSEKLFF",
+   "dominant_member_cache": "CASSLAGTGSEKLFF",
+   "occ_cache": 93,
+   "occ_scan": 93,
+   "occ_match": true,
+   "max_member_incidence": 34,
+   "n_mem_cache": 15,
+   "n_mem_scan": 15,
+   "members_scan_incidence": [
+    [
+     "CASSLAGTGSEKLFF",
+     34
+    ],
+    [
+     "CASSQAGTGSEKLFF",
+     15
+    ],
+    [
+     "CASSPAGTGSEKLFF",
+     11
+    ],
+    [
+     "CASSSAGTGSEKLFF",
+     7
+    ],
+    [
+     "CASSVAGTGSEKLFF",
+     5
+    ],
+    [
+     "CASSFAGTGSEKLFF",
+     4
+    ],
+    [
+     "CASSRAGTGSEKLFF",
+     4
+    ],
+    [
+     "CASSEAGTGSEKLFF",
+     3
+    ],
+    [
+     "CASSTAGTGSEKLFF",
+     3
+    ],
+    [
+     "CASSYAGTGSEKLFF",
+     3
+    ],
+    [
+     "CASSKAGTGSEKLFF",
+     2
+    ],
+    [
+     "CASSAAGTGSEKLFF",
+     2
+    ],
+    [
+     "CASSIAGTGSEKLFF",
+     1
+    ],
+    [
+     "CASSMAGTGSEKLFF",
+     1
+    ],
+    [
+     "CASSDAGTGSEKLFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     17
+    ],
+    [
+     "TCRBV04-01",
+     10
+    ],
+    [
+     "TCRBV28-01",
+     8
+    ],
+    [
+     "TCRBV07-09",
+     8
+    ]
+   ],
+   "z_M": -4.315038204193115,
+   "z_C": -2.925811529159546,
+   "z_PC": 1.17497980594635,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "15/131",
+    "FDR": "57/433",
+    "SDR": "9/46",
+    "T1D": "12/298"
+   },
+   "frac_pos": 0.040268456375838924,
+   "frac_neg": 0.13278688524590163
+  },
+  {
+   "fam_index": 1510728,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 15,
+   "j": 5,
+   "motif": "CASSQ.GQETYGYTF",
+   "dominant_member_cache": "CASSQEGQETYGYTF",
+   "occ_cache": 16,
+   "occ_scan": 16,
+   "occ_match": true,
+   "max_member_incidence": 7,
+   "n_mem_cache": 6,
+   "n_mem_scan": 6,
+   "members_scan_incidence": [
+    [
+     "CASSQEGQETYGYTF",
+     7
+    ],
+    [
+     "CASSQDGQETYGYTF",
+     4
+    ],
+    [
+     "CASSQGGQETYGYTF",
+     3
+    ],
+    [
+     "CASSQAGQETYGYTF",
+     3
+    ],
+    [
+     "CASSQPGQETYGYTF",
+     1
+    ],
+    [
+     "CASSQYGQETYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV04-01",
+     16
+    ],
+    [
+     "TCRBV03-01/03-02",
+     1
+    ],
+    [
+     "TCRBV04-03",
+     1
+    ],
+    [
+     "TCRBV04-02",
+     1
+    ]
+   ],
+   "z_M": -2.2823145389556885,
+   "z_C": -1.0399428606033325,
+   "z_PC": 7.63193416595459,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "3/131",
+    "FDR": "10/433",
+    "SDR": "2/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.02459016393442623
+  },
+  {
+   "fam_index": 1656022,
+   "lists": [
+    "M_up#6"
+   ],
+   "L": 15,
+   "j": 6,
+   "motif": "CASSVG.GRYNEQFF",
+   "dominant_member_cache": "CASSVGGGRYNEQFF",
+   "occ_cache": 67,
+   "occ_scan": 67,
+   "occ_match": true,
+   "max_member_incidence": 19,
+   "n_mem_cache": 12,
+   "n_mem_scan": 12,
+   "members_scan_incidence": [
+    [
+     "CASSVGGGRYNEQFF",
+     19
+    ],
+    [
+     "CASSVGQGRYNEQFF",
+     12
+    ],
+    [
+     "CASSVGSGRYNEQFF",
+     11
+    ],
+    [
+     "CASSVGTGRYNEQFF",
+     8
+    ],
+    [
+     "CASSVGRGRYNEQFF",
+     4
+    ],
+    [
+     "CASSVGDGRYNEQFF",
+     3
+    ],
+    [
+     "CASSVGPGRYNEQFF",
+     2
+    ],
+    [
+     "CASSVGWGRYNEQFF",
+     2
+    ],
+    [
+     "CASSVGAGRYNEQFF",
+     2
+    ],
+    [
+     "CASSVGEGRYNEQFF",
+     2
+    ],
+    [
+     "CASSVGVGRYNEQFF",
+     1
+    ],
+    [
+     "CASSVGLGRYNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     54
+    ],
+    [
+     "TCRBV06",
+     3
+    ],
+    [
+     "TCRBV06-04",
+     2
+    ],
+    [
+     "TCRBV02-01",
+     2
+    ]
+   ],
+   "z_M": 4.866527080535889,
+   "z_C": 3.757545232772827,
+   "z_PC": -1.9232051372528076,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "7/131",
+    "FDR": "18/433",
+    "SDR": "2/46",
+    "T1D": "40/298"
+   },
+   "frac_pos": 0.1342281879194631,
+   "frac_neg": 0.04426229508196721
+  },
+  {
+   "fam_index": 1678887,
+   "lists": [
+    "M_up#4"
+   ],
+   "L": 15,
+   "j": 6,
+   "motif": "CASSQR.LSTDTQYF",
+   "dominant_member_cache": "CASSQRGLSTDTQYF",
+   "occ_cache": 35,
+   "occ_scan": 35,
+   "occ_match": true,
+   "max_member_incidence": 15,
+   "n_mem_cache": 13,
+   "n_mem_scan": 13,
+   "members_scan_incidence": [
+    [
+     "CASSQRGLSTDTQYF",
+     15
+    ],
+    [
+     "CASSQRDLSTDTQYF",
+     4
+    ],
+    [
+     "CASSQRALSTDTQYF",
+     2
+    ],
+    [
+     "CASSQRRLSTDTQYF",
+     2
+    ],
+    [
+     "CASSQRHLSTDTQYF",
+     2
+    ],
+    [
+     "CASSQRVLSTDTQYF",
+     2
+    ],
+    [
+     "CASSQRPLSTDTQYF",
+     2
+    ],
+    [
+     "CASSQRYLSTDTQYF",
+     1
+    ],
+    [
+     "CASSQRLLSTDTQYF",
+     1
+    ],
+    [
+     "CASSQRSLSTDTQYF",
+     1
+    ],
+    [
+     "CASSQRTLSTDTQYF",
+     1
+    ],
+    [
+     "CASSQRFLSTDTQYF",
+     1
+    ],
+    [
+     "CASSQRQLSTDTQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV03-01/03-02",
+     6
+    ],
+    [
+     "TCRBV14-01",
+     4
+    ],
+    [
+     "TCRBV04-01",
+     4
+    ],
+    [
+     "TCRBV19-01",
+     3
+    ]
+   ],
+   "z_M": 4.958314418792725,
+   "z_C": 2.7857487201690674,
+   "z_PC": -1.9615145921707153,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "5/131",
+    "FDR": "5/433",
+    "SDR": "0/46",
+    "T1D": "25/298"
+   },
+   "frac_pos": 0.08389261744966443,
+   "frac_neg": 0.01639344262295082
+  },
+  {
+   "fam_index": 1781378,
+   "lists": [
+    "M_up#8"
+   ],
+   "L": 15,
+   "j": 7,
+   "motif": "CAISESG.GSTEAFF",
+   "dominant_member_cache": "CAISESGQGSTEAFF",
+   "occ_cache": 14,
+   "occ_scan": 14,
+   "occ_match": true,
+   "max_member_incidence": 7,
+   "n_mem_cache": 5,
+   "n_mem_scan": 5,
+   "members_scan_incidence": [
+    [
+     "CAISESGQGSTEAFF",
+     7
+    ],
+    [
+     "CAISESGGGSTEAFF",
+     3
+    ],
+    [
+     "CAISESGRGSTEAFF",
+     2
+    ],
+    [
+     "CAISESGTGSTEAFF",
+     1
+    ],
+    [
+     "CAISESGEGSTEAFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV10-03",
+     14
+    ]
+   ],
+   "z_M": 4.818769454956055,
+   "z_C": 4.434261798858643,
+   "z_PC": -1.4998037815093994,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "0/131",
+    "FDR": "1/433",
+    "SDR": "0/46",
+    "T1D": "13/298"
+   },
+   "frac_pos": 0.0436241610738255,
+   "frac_neg": 0.001639344262295082
+  },
+  {
+   "fam_index": 1803344,
+   "lists": [
+    "C_up#3"
+   ],
+   "L": 15,
+   "j": 8,
+   "motif": "CASSYSQR.SYEQYF",
+   "dominant_member_cache": "CASSYSQRGSYEQYF",
+   "occ_cache": 19,
+   "occ_scan": 19,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 10,
+   "n_mem_scan": 10,
+   "members_scan_incidence": [
+    [
+     "CASSYSQRGSYEQYF",
+     5
+    ],
+    [
+     "CASSYSQRSSYEQYF",
+     4
+    ],
+    [
+     "CASSYSQRTSYEQYF",
+     2
+    ],
+    [
+     "CASSYSQRNSYEQYF",
+     2
+    ],
+    [
+     "CASSYSQRISYEQYF",
+     1
+    ],
+    [
+     "CASSYSQRPSYEQYF",
+     1
+    ],
+    [
+     "CASSYSQRVSYEQYF",
+     1
+    ],
+    [
+     "CASSYSQRESYEQYF",
+     1
+    ],
+    [
+     "CASSYSQRRSYEQYF",
+     1
+    ],
+    [
+     "CASSYSQRASYEQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     12
+    ],
+    [
+     "TCRBV06-02/06-03",
+     5
+    ],
+    [
+     "TCRBV06-06",
+     2
+    ]
+   ],
+   "z_M": 4.325206279754639,
+   "z_C": 5.300093650817871,
+   "z_PC": 0.25538352131843567,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "1/433",
+    "SDR": "1/46",
+    "T1D": "15/298"
+   },
+   "frac_pos": 0.050335570469798654,
+   "frac_neg": 0.006557377049180328
+  },
+  {
+   "fam_index": 1840640,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 15,
+   "j": 8,
+   "motif": "CASSWTGG.DQPQHF",
+   "dominant_member_cache": "CASSWTGGKDQPQHF",
+   "occ_cache": 31,
+   "occ_scan": 31,
+   "occ_match": true,
+   "max_member_incidence": 7,
+   "n_mem_cache": 10,
+   "n_mem_scan": 10,
+   "members_scan_incidence": [
+    [
+     "CASSWTGGKDQPQHF",
+     7
+    ],
+    [
+     "CASSWTGGLDQPQHF",
+     6
+    ],
+    [
+     "CASSWTGGIDQPQHF",
+     6
+    ],
+    [
+     "CASSWTGGFDQPQHF",
+     3
+    ],
+    [
+     "CASSWTGGYDQPQHF",
+     3
+    ],
+    [
+     "CASSWTGGVDQPQHF",
+     2
+    ],
+    [
+     "CASSWTGGGDQPQHF",
+     1
+    ],
+    [
+     "CASSWTGGWDQPQHF",
+     1
+    ],
+    [
+     "CASSWTGGQDQPQHF",
+     1
+    ],
+    [
+     "CASSWTGGPDQPQHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV06-05",
+     15
+    ],
+    [
+     "TCRBV05-01",
+     6
+    ],
+    [
+     "TCRBV02-01",
+     3
+    ],
+    [
+     "TCRBV12",
+     2
+    ]
+   ],
+   "z_M": -2.401613235473633,
+   "z_C": -0.5180273056030273,
+   "z_PC": 7.183318614959717,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "9/131",
+    "FDR": "15/433",
+    "SDR": "3/46",
+    "T1D": "4/298"
+   },
+   "frac_pos": 0.013422818791946308,
+   "frac_neg": 0.04426229508196721
+  },
+  {
+   "fam_index": 1856022,
+   "lists": [
+    "C_up#6"
+   ],
+   "L": 15,
+   "j": 8,
+   "motif": "CASSSWTG.NNEQFF",
+   "dominant_member_cache": "CASSSWTGVNNEQFF",
+   "occ_cache": 11,
+   "occ_scan": 11,
+   "occ_match": true,
+   "max_member_incidence": 2,
+   "n_mem_cache": 7,
+   "n_mem_scan": 7,
+   "members_scan_incidence": [
+    [
+     "CASSSWTGVNNEQFF",
+     2
+    ],
+    [
+     "CASSSWTGGNNEQFF",
+     2
+    ],
+    [
+     "CASSSWTGKNNEQFF",
+     2
+    ],
+    [
+     "CASSSWTGANNEQFF",
+     2
+    ],
+    [
+     "CASSSWTGSNNEQFF",
+     1
+    ],
+    [
+     "CASSSWTGPNNEQFF",
+     1
+    ],
+    [
+     "CASSSWTGRNNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     4
+    ],
+    [
+     "TCRBV07-02",
+     3
+    ],
+    [
+     "TCRBV27-01",
+     1
+    ],
+    [
+     "TCRBV06-06",
+     1
+    ]
+   ],
+   "z_M": 2.8344926834106445,
+   "z_C": 5.114313125610352,
+   "z_PC": 1.6039692163467407,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "2/131",
+    "FDR": "1/433",
+    "SDR": "0/46",
+    "T1D": "8/298"
+   },
+   "frac_pos": 0.026845637583892617,
+   "frac_neg": 0.004918032786885246
+  },
+  {
+   "fam_index": 1883450,
+   "lists": [
+    "C_up#8"
+   ],
+   "L": 15,
+   "j": 8,
+   "motif": "CASSLDGR.NYGYTF",
+   "dominant_member_cache": "CASSLDGRTNYGYTF",
+   "occ_cache": 61,
+   "occ_scan": 61,
+   "occ_match": true,
+   "max_member_incidence": 10,
+   "n_mem_cache": 13,
+   "n_mem_scan": 13,
+   "members_scan_incidence": [
+    [
+     "CASSLDGRTNYGYTF",
+     10
+    ],
+    [
+     "CASSLDGRGNYGYTF",
+     10
+    ],
+    [
+     "CASSLDGRANYGYTF",
+     10
+    ],
+    [
+     "CASSLDGRSNYGYTF",
+     9
+    ],
+    [
+     "CASSLDGRPNYGYTF",
+     8
+    ],
+    [
+     "CASSLDGRVNYGYTF",
+     4
+    ],
+    [
+     "CASSLDGRINYGYTF",
+     3
+    ],
+    [
+     "CASSLDGRENYGYTF",
+     2
+    ],
+    [
+     "CASSLDGRFNYGYTF",
+     1
+    ],
+    [
+     "CASSLDGRRNYGYTF",
+     1
+    ],
+    [
+     "CASSLDGRQNYGYTF",
+     1
+    ],
+    [
+     "CASSLDGRYNYGYTF",
+     1
+    ],
+    [
+     "CASSLDGRNNYGYTF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     15
+    ],
+    [
+     "TCRBV05-04",
+     7
+    ],
+    [
+     "TCRBV11",
+     7
+    ],
+    [
+     "TCRBV07-02",
+     6
+    ]
+   ],
+   "z_M": 3.944777488708496,
+   "z_C": 5.023221492767334,
+   "z_PC": -0.6390758156776428,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "8/131",
+    "FDR": "17/433",
+    "SDR": "2/46",
+    "T1D": "34/298"
+   },
+   "frac_pos": 0.11409395973154363,
+   "frac_neg": 0.04426229508196721
+  },
+  {
+   "fam_index": 2238333,
+   "lists": [
+    "M_dn#8",
+    "C_dn#5"
+   ],
+   "L": 16,
+   "j": 9,
+   "motif": "CASSLLGTG.YNEQFF",
+   "dominant_member_cache": "CASSLLGTGSYNEQFF",
+   "occ_cache": 85,
+   "occ_scan": 85,
+   "occ_match": true,
+   "max_member_incidence": 17,
+   "n_mem_cache": 17,
+   "n_mem_scan": 17,
+   "members_scan_incidence": [
+    [
+     "CASSLLGTGSYNEQFF",
+     17
+    ],
+    [
+     "CASSLLGTGGYNEQFF",
+     15
+    ],
+    [
+     "CASSLLGTGDYNEQFF",
+     10
+    ],
+    [
+     "CASSLLGTGVYNEQFF",
+     10
+    ],
+    [
+     "CASSLLGTGAYNEQFF",
+     9
+    ],
+    [
+     "CASSLLGTGTYNEQFF",
+     4
+    ],
+    [
+     "CASSLLGTGPYNEQFF",
+     4
+    ],
+    [
+     "CASSLLGTGFYNEQFF",
+     4
+    ],
+    [
+     "CASSLLGTGLYNEQFF",
+     3
+    ],
+    [
+     "CASSLLGTGIYNEQFF",
+     2
+    ],
+    [
+     "CASSLLGTGRYNEQFF",
+     2
+    ],
+    [
+     "CASSLLGTGQYNEQFF",
+     2
+    ],
+    [
+     "CASSLLGTGYYNEQFF",
+     2
+    ],
+    [
+     "CASSLLGTGHYNEQFF",
+     1
+    ],
+    [
+     "CASSLLGTGNYNEQFF",
+     1
+    ],
+    [
+     "CASSLLGTGEYNEQFF",
+     1
+    ],
+    [
+     "CASSLLGTGMYNEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV27-01",
+     17
+    ],
+    [
+     "TCRBV28-01",
+     14
+    ],
+    [
+     "TCRBV05-01",
+     12
+    ],
+    [
+     "TCRBV05-06",
+     7
+    ]
+   ],
+   "z_M": -3.854853391647339,
+   "z_C": -4.15556001663208,
+   "z_PC": 0.5527838468551636,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "14/131",
+    "FDR": "51/433",
+    "SDR": "8/46",
+    "T1D": "12/298"
+   },
+   "frac_pos": 0.040268456375838924,
+   "frac_neg": 0.11967213114754098
+  },
+  {
+   "fam_index": 2239026,
+   "lists": [
+    "C_up#7"
+   ],
+   "L": 16,
+   "j": 9,
+   "motif": "CASSLGTSG.VGEQFF",
+   "dominant_member_cache": "CASSLGTSGGVGEQFF",
+   "occ_cache": 10,
+   "occ_scan": 10,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 4,
+   "n_mem_scan": 4,
+   "members_scan_incidence": [
+    [
+     "CASSLGTSGGVGEQFF",
+     5
+    ],
+    [
+     "CASSLGTSGRVGEQFF",
+     2
+    ],
+    [
+     "CASSLGTSGSVGEQFF",
+     2
+    ],
+    [
+     "CASSLGTSGPVGEQFF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV05-01",
+     3
+    ],
+    [
+     "TCRBV05-04",
+     1
+    ],
+    [
+     "TCRBV07-09",
+     1
+    ],
+    [
+     "TCRBV25-01",
+     1
+    ]
+   ],
+   "z_M": 1.8396599292755127,
+   "z_C": 5.081510066986084,
+   "z_PC": 3.19415283203125,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "1/131",
+    "FDR": "3/433",
+    "SDR": "0/46",
+    "T1D": "6/298"
+   },
+   "frac_pos": 0.020134228187919462,
+   "frac_neg": 0.006557377049180328
+  },
+  {
+   "fam_index": 2251069,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 16,
+   "j": 9,
+   "motif": "CASSEGGRR.NQPQHF",
+   "dominant_member_cache": "CASSEGGRRSNQPQHF",
+   "occ_cache": 30,
+   "occ_scan": 30,
+   "occ_match": true,
+   "max_member_incidence": 13,
+   "n_mem_cache": 9,
+   "n_mem_scan": 9,
+   "members_scan_incidence": [
+    [
+     "CASSEGGRRSNQPQHF",
+     13
+    ],
+    [
+     "CASSEGGRRGNQPQHF",
+     7
+    ],
+    [
+     "CASSEGGRRVNQPQHF",
+     4
+    ],
+    [
+     "CASSEGGRRINQPQHF",
+     2
+    ],
+    [
+     "CASSEGGRRLNQPQHF",
+     2
+    ],
+    [
+     "CASSEGGRRRNQPQHF",
+     2
+    ],
+    [
+     "CASSEGGRRFNQPQHF",
+     1
+    ],
+    [
+     "CASSEGGRRENQPQHF",
+     1
+    ],
+    [
+     "CASSEGGRRANQPQHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV02-01",
+     30
+    ],
+    [
+     "TCRBV06-01",
+     2
+    ],
+    [
+     "TCRBV06",
+     1
+    ]
+   ],
+   "z_M": -3.4957990646362305,
+   "z_C": -1.4861171245574951,
+   "z_PC": 9.463152885437012,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "11/131",
+    "FDR": "16/433",
+    "SDR": "2/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.047540983606557376
+  },
+  {
+   "fam_index": 2302244,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 17,
+   "j": 6,
+   "motif": "CATSRV.GSSYNSPLHF",
+   "dominant_member_cache": "CATSRVRGSSYNSPLHF",
+   "occ_cache": 21,
+   "occ_scan": 21,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 9,
+   "n_mem_scan": 9,
+   "members_scan_incidence": [
+    [
+     "CATSRVRGSSYNSPLHF",
+     5
+    ],
+    [
+     "CATSRVAGSSYNSPLHF",
+     4
+    ],
+    [
+     "CATSRVTGSSYNSPLHF",
+     4
+    ],
+    [
+     "CATSRVQGSSYNSPLHF",
+     2
+    ],
+    [
+     "CATSRVSGSSYNSPLHF",
+     2
+    ],
+    [
+     "CATSRVKGSSYNSPLHF",
+     2
+    ],
+    [
+     "CATSRVGGSSYNSPLHF",
+     1
+    ],
+    [
+     "CATSRVPGSSYNSPLHF",
+     1
+    ],
+    [
+     "CATSRVVGSSYNSPLHF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV15-01",
+     22
+    ]
+   ],
+   "z_M": -2.7689359188079834,
+   "z_C": -0.8586775660514832,
+   "z_PC": 8.702249526977539,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "6/131",
+    "FDR": "12/433",
+    "SDR": "2/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.03278688524590164
+  },
+  {
+   "fam_index": 2322489,
+   "lists": [
+    "PC1_FWER"
+   ],
+   "L": 17,
+   "j": 10,
+   "motif": "CASSVEPSGG.TDTQYF",
+   "dominant_member_cache": "CASSVEPSGGSTDTQYF",
+   "occ_cache": 18,
+   "occ_scan": 18,
+   "occ_match": true,
+   "max_member_incidence": 5,
+   "n_mem_cache": 8,
+   "n_mem_scan": 8,
+   "members_scan_incidence": [
+    [
+     "CASSVEPSGGSTDTQYF",
+     5
+    ],
+    [
+     "CASSVEPSGGDTDTQYF",
+     3
+    ],
+    [
+     "CASSVEPSGGLTDTQYF",
+     3
+    ],
+    [
+     "CASSVEPSGGRTDTQYF",
+     2
+    ],
+    [
+     "CASSVEPSGGVTDTQYF",
+     2
+    ],
+    [
+     "CASSVEPSGGPTDTQYF",
+     2
+    ],
+    [
+     "CASSVEPSGGATDTQYF",
+     1
+    ],
+    [
+     "CASSVEPSGGYTDTQYF",
+     1
+    ]
+   ],
+   "top_v_calls_DISPLAY": [
+    [
+     "TCRBV09-01",
+     19
+    ]
+   ],
+   "z_M": -2.486821174621582,
+   "z_C": -1.1172704696655273,
+   "z_PC": 7.9848504066467285,
+   "padj_M": NaN,
+   "padj_C": NaN,
+   "occ_by_group_DISPLAY": {
+    "CTRL": "5/131",
+    "FDR": "11/433",
+    "SDR": "1/46",
+    "T1D": "1/298"
+   },
+   "frac_pos": 0.003355704697986577,
+   "frac_neg": 0.027868852459016394
+  }
+ ],
+ "overlaps": [
+  {
+   "a": 1258004,
+   "b": 1365365,
+   "a_motif": "CASSPPGT.YGYTF",
+   "b_motif": "CASS.GGATNEKLFF",
+   "jaccard": 0.317,
+   "shared_members": []
+  }
+ ],
+ "reference": {
+  "occ_quantiles": {
+   "10": 10.0,
+   "25": 12.0,
+   "50": 18.0,
+   "75": 33.0,
+   "90": 68.0,
+   "99": 300.0
+  },
+  "L_distribution": {
+   "7": 4.5665690153089894e-05,
+   "8": 0.00011214106189492961,
+   "9": 0.00038729129623506616,
+   "10": 0.0031463082468768137,
+   "11": 0.02087789110062406,
+   "12": 0.06844073055855497,
+   "13": 0.18080145020358804,
+   "14": 0.27709247128841985,
+   "15": 0.30232074193451425,
+   "16": 0.1240869752202936,
+   "17": 0.01973567080008601,
+   "18": 0.0026942757190323036,
+   "19": 0.0002508722724865951,
+   "20": 7.514607240381881e-06
+  },
+  "median_nmem": 8.0,
+  "top_M_up": {
+   "n": 10,
+   "median_occ": 33.5,
+   "median_L": 14.0,
+   "median_nmem": 11.5,
+   "occ_percentile_in_FAM_CONV": 75.31781008159707
+  },
+  "top_M_dn": {
+   "n": 10,
+   "median_occ": 131.5,
+   "median_L": 13.5,
+   "median_nmem": 16.5,
+   "occ_percentile_in_FAM_CONV": 95.25955453408278
+  },
+  "top_C_up": {
+   "n": 10,
+   "median_occ": 16.5,
+   "median_L": 14.0,
+   "median_nmem": 8.0,
+   "occ_percentile_in_FAM_CONV": 41.94737578354231
+  },
+  "top_C_dn": {
+   "n": 10,
+   "median_occ": 69.0,
+   "median_L": 14.0,
+   "median_nmem": 15.5,
+   "occ_percentile_in_FAM_CONV": 89.20919741682485
+  },
+  "PC1_FWER": {
+   "n": 13,
+   "median_occ": 23.0,
+   "median_L": 15.0,
+   "median_nmem": 9.0,
+   "occ_percentile_in_FAM_CONV": 61.58197511624519
+  }
+ },
+ "note": "EXPLORATORY: no H1-M/H1-C family is FWER-significant; PC1 families are HLA positive controls. occ_by_group is DISPLAY only."
+}

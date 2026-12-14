@@ -1,0 +1,23 @@
+{
+  "kind": "scientific_continuation_6",
+  "source_run": "20261129T133609Z_ma_scientific_2446",
+  "original_run": "20261127T152217Z_ma_scientific_4509",
+  "checkpoint_manifest_sha256": "e1dfed7581c73fc944d273e4cc3c82d229327fc73343e596e1cddf9af11d7683",
+  "checkpoint_files": 146,
+  "cycles_completed": 3,
+  "cycle_4": "in_progress",
+  "cycles_remaining": 1,
+  "specialist_delegations_attempted_so_far": 26,
+  "amended_maximum_total_specialist_delegations": 32,
+  "remaining_delegations": 6,
+  "d25_biology_completed": true,
+  "d26_statistics_completed": false,
+  "d26_interruption": "Claude five-hour HTTP 429",
+  "cycle4_real_label_test_performed": false,
+  "cycle4_formal_gate_completed": false,
+  "cycle4_preresults_reviewer_completed": false,
+  "independent_replication": false,
+  "holdout_used": false,
+  "researcher_cycle3_closure": "external, not agent output",
+  "inherited_files_immutable": true
+}

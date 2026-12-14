@@ -1,0 +1,161 @@
+{
+ "age_size": {
+  "0-18": {
+   "T1D_median": 115211.0,
+   "T1D_n": 178,
+   "NEG_median": 107968.0,
+   "NEG_n": 158,
+   "SMD_log10": 0.24753382201438884
+  },
+  "18-30": {
+   "T1D_median": 110740.0,
+   "T1D_n": 81,
+   "NEG_median": 104774.0,
+   "NEG_n": 123,
+   "SMD_log10": 0.2944436648409764
+  },
+  "30-200": {
+   "T1D_median": 85788.0,
+   "T1D_n": 39,
+   "NEG_median": 92398.0,
+   "NEG_n": 329,
+   "SMD_log10": -0.20272270564249292
+  }
+ },
+ "spearman_age_logsize": {
+  "all": -0.3027278576130948,
+  "T1D": -0.18905697223044016,
+  "NEG": -0.2729246121774802
+ },
+ "drb1_NA_check": {
+  "NA_allele_same_DR51/52/53_as_first": 33,
+  "different": 53,
+  "unresolvable": 13
+ },
+ "hla_pair_by_type": {
+  "CTRL-CTRL": {
+   "n_pairs": 8001,
+   "haplo_compat_frac": 0.03949506311711036,
+   "identical5": 2
+  },
+  "CTRL-FDR": {
+   "n_pairs": 52578,
+   "haplo_compat_frac": 0.03482445129141466,
+   "identical5": 3
+  },
+  "CTRL-SDR": {
+   "n_pairs": 5588,
+   "haplo_compat_frac": 0.012705798138869006,
+   "identical5": 0
+  },
+  "CTRL-T1D": {
+   "n_pairs": 35433,
+   "haplo_compat_frac": 0.03996274659215985,
+   "identical5": 0
+  },
+  "FDR-FDR": {
+   "n_pairs": 85491,
+   "haplo_compat_frac": 0.03623773262682622,
+   "identical5": 25
+  },
+  "FDR-SDR": {
+   "n_pairs": 18216,
+   "haplo_compat_frac": 0.016029863855950812,
+   "identical5": 0
+  },
+  "FDR-T1D": {
+   "n_pairs": 115506,
+   "haplo_compat_frac": 0.045382923830796666,
+   "identical5": 20
+  },
+  "SDR-SDR": {
+   "n_pairs": 946,
+   "haplo_compat_frac": 0.021141649048625793,
+   "identical5": 1
+  },
+  "SDR-T1D": {
+   "n_pairs": 12276,
+   "haplo_compat_frac": 0.018246985988921473,
+   "identical5": 1
+  },
+  "T1D-T1D": {
+   "n_pairs": 38781,
+   "haplo_compat_frac": 0.06059668394316805,
+   "identical5": 11
+  }
+ },
+ "hla_perm_baseline": [
+  0.001944659027509549,
+  0.0020278099652375433,
+  0.0017032530792669843,
+  0.0020251276769237374,
+  0.0017461696922878847
+ ],
+ "inc2_total": 3879122,
+ "inc2_flagged_pairs": 5,
+ "inc2_flag_x_compat": [
+  [
+   3,
+   2
+  ],
+  [
+   14857,
+   357954
+  ]
+ ],
+ "inc2_flag_compat_OR": 36.13993403782729,
+ "inc2_flag_compat_p": 0.0005958810074355856,
+ "oe_by_type": {
+  "CTRL-CTRL": {
+   "n": 8515,
+   "mean_OE": 1.0064804378796437,
+   "frac_flagged": 0.0
+  },
+  "CTRL-FDR": {
+   "n": 56723,
+   "mean_OE": 1.0021935600074534,
+   "frac_flagged": 0.0
+  },
+  "CTRL-SDR": {
+   "n": 6026,
+   "mean_OE": 1.0037284403601971,
+   "frac_flagged": 0.0
+  },
+  "CTRL-T1D": {
+   "n": 39038,
+   "mean_OE": 0.9977937270686568,
+   "frac_flagged": 0.0
+  },
+  "FDR-FDR": {
+   "n": 93528,
+   "mean_OE": 1.0025203664062117,
+   "frac_flagged": 1.0691985287828244e-05
+  },
+  "FDR-SDR": {
+   "n": 19918,
+   "mean_OE": 1.0029962008037845,
+   "frac_flagged": 5.0205843960236973e-05
+  },
+  "FDR-T1D": {
+   "n": 129034,
+   "mean_OE": 0.9993924665843215,
+   "frac_flagged": 7.749895376412419e-06
+  },
+  "SDR-SDR": {
+   "n": 1035,
+   "mean_OE": 1.0064144986113988,
+   "frac_flagged": 0.0
+  },
+  "SDR-T1D": {
+   "n": 13708,
+   "mean_OE": 0.9964507955062615,
+   "frac_flagged": 7.295010213014298e-05
+  },
+  "T1D-T1D": {
+   "n": 44253,
+   "mean_OE": 1.0044337112772672,
+   "frac_flagged": 2.2597338033579644e-05
+  }
+ },
+ "runtime_s": 63.05019560099754
+}

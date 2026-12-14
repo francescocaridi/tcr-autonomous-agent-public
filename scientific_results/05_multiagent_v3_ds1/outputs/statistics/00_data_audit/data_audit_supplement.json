@@ -1,0 +1,403 @@
+{
+  "labels_used": false,
+  "intersection_identity_check": {
+    "mean_pair_intersection": 1222.7872727272727,
+    "sum_C(k,2)/n_pairs": 1222.7872727272727,
+    "match": true
+  },
+  "pair_shared_count_by_incidence_stratum": {
+    "2": {
+      "n_sequences": 114555,
+      "expected_mean_shared_per_pair": 23.14242424242424,
+      "observed_mean": 23.14242424242424,
+      "sd": 26.497168481646767,
+      "min": 0,
+      "median": 11.0,
+      "max": 212,
+      "share_of_mean_total_intersection": 0.018925961006126587
+    },
+    "3-5": {
+      "n_sequences": 27670,
+      "expected_mean_shared_per_pair": 25.336565656565657,
+      "observed_mean": 25.336565656565657,
+      "sd": 16.961042459966485,
+      "min": 1,
+      "median": 21.0,
+      "max": 148,
+      "share_of_mean_total_intersection": 0.020720338051978284
+    },
+    "6-10": {
+      "n_sequences": 3504,
+      "expected_mean_shared_per_pair": 14.950909090909091,
+      "observed_mean": 14.950909090909091,
+      "sd": 9.60840743383874,
+      "min": 0,
+      "median": 13.0,
+      "max": 74,
+      "share_of_mean_total_intersection": 0.012226909311513339
+    },
+    "11-50": {
+      "n_sequences": 1632,
+      "expected_mean_shared_per_pair": 168.9189898989899,
+      "observed_mean": 168.9189898989899,
+      "sd": 24.178649576901467,
+      "min": 96,
+      "median": 167.0,
+      "max": 283,
+      "share_of_mean_total_intersection": 0.13814258102493773
+    },
+    ">50": {
+      "n_sequences": 1809,
+      "expected_mean_shared_per_pair": 990.4383838383839,
+      "observed_mean": 990.4383838383839,
+      "sd": 45.731973034872404,
+      "min": 829,
+      "median": 991.0,
+      "max": 1139,
+      "share_of_mean_total_intersection": 0.8099842106054441
+    }
+  },
+  "incidence2_null_test": {
+    "null": "Poisson(lambda = total incidence-2 sequences / 4950) per pair; equal depth repertoires",
+    "lambda": 23.14242424242424,
+    "observed_variance_to_mean_ratio": 30.338219116115717,
+    "n_pairs_bonferroni_p_lt_0.05": 825,
+    "min_bonferroni_p": 1.8766144992143416e-120,
+    "top10_pairs": [
+      {
+        "rep_a": "c3db399bcaa57a640cfa2197d5889e90",
+        "rep_b": "8c458f7ea2d16143881c7f31a23981d3",
+        "shared_incidence2": 212,
+        "poisson_p": 3.7911404024532156e-124,
+        "bonferroni_p": 1.8766144992143416e-120,
+        "total_shared": 1658
+      },
+      {
+        "rep_a": "524908fdc4caff34d60c73f6934013df",
+        "rep_b": "f464f971d08eed52a56b82f9b9ff971b",
+        "shared_incidence2": 202,
+        "poisson_p": 1.279548595493552e-114,
+        "bonferroni_p": 6.333765547693082e-111,
+        "total_shared": 1312
+      },
+      {
+        "rep_a": "13e226e6d6faba04bc8d8bc0fcc11453",
+        "rep_b": "78d6a5684c19f5c642929835192f1997",
+        "shared_incidence2": 191,
+        "poisson_p": 2.189165934234547e-104,
+        "bonferroni_p": 1.0836371374461007e-100,
+        "total_shared": 1480
+      },
+      {
+        "rep_a": "36a9309ad307debf8d7bbfdb75535356",
+        "rep_b": "c7204061ef48a9c75147f1485986347d",
+        "shared_incidence2": 182,
+        "poisson_p": 3.233931865253655e-96,
+        "bonferroni_p": 1.6007962733005592e-92,
+        "total_shared": 1457
+      },
+      {
+        "rep_a": "b541ea56638c7705c3b22ab0ec6d76f6",
+        "rep_b": "337772c975f05ef997bc7da2a90b50f8",
+        "shared_incidence2": 165,
+        "poisson_p": 2.556569178326242e-81,
+        "bonferroni_p": 1.2655017432714897e-77,
+        "total_shared": 1445
+      },
+      {
+        "rep_a": "0874872f4bfbff1e651c0fe7de177ea1",
+        "rep_b": "43be7f13fe353d8efa7f5003165358e0",
+        "shared_incidence2": 161,
+        "poisson_p": 6.394218335451332e-78,
+        "bonferroni_p": 3.165138076048409e-74,
+        "total_shared": 1320
+      },
+      {
+        "rep_a": "0874872f4bfbff1e651c0fe7de177ea1",
+        "rep_b": "5716ee01be4433917c92272984fd2b0a",
+        "shared_incidence2": 161,
+        "poisson_p": 6.394218335451332e-78,
+        "bonferroni_p": 3.165138076048409e-74,
+        "total_shared": 1365
+      },
+      {
+        "rep_a": "be94897dcb211684ecfcd0a866781a7e",
+        "rep_b": "f464f971d08eed52a56b82f9b9ff971b",
+        "shared_incidence2": 161,
+        "poisson_p": 6.394218335451332e-78,
+        "bonferroni_p": 3.165138076048409e-74,
+        "total_shared": 1248
+      },
+      {
+        "rep_a": "41ec6dedded9120368018b101a3a6bfb",
+        "rep_b": "12ca9bced87ff25acd1ec4d2c7f4e467",
+        "shared_incidence2": 160,
+        "poisson_p": 4.453000671087009e-77,
+        "bonferroni_p": 2.2042353321880695e-73,
+        "total_shared": 1263
+      },
+      {
+        "rep_a": "f4015b3d23753699082f3cef928097d2",
+        "rep_b": "85330366a1423d8c58d7a996c4792037",
+        "shared_incidence2": 159,
+        "poisson_p": 3.081897718309621e-76,
+        "bonferroni_p": 1.5255393705632625e-72,
+        "total_shared": 1351
+      }
+    ]
+  },
+  "low_incidence_2to5_shared": {
+    "median": 36.5,
+    "mad_scaled": 22.9803,
+    "max": 286,
+    "max_robust_z": 10.85712545092971,
+    "top5": [
+      {
+        "rep_a": "1c379d4c42fabedc505d187ed9b20537",
+        "rep_b": "b57437861d02fa07172ae0d1b2c1aa77",
+        "shared": 286,
+        "robust_z": 10.85712545092971
+      },
+      {
+        "rep_a": "13e226e6d6faba04bc8d8bc0fcc11453",
+        "rep_b": "78d6a5684c19f5c642929835192f1997",
+        "shared": 274,
+        "robust_z": 10.334939056496216
+      },
+      {
+        "rep_a": "c3db399bcaa57a640cfa2197d5889e90",
+        "rep_b": "8c458f7ea2d16143881c7f31a23981d3",
+        "shared": 259,
+        "robust_z": 9.68220606345435
+      },
+      {
+        "rep_a": "b541ea56638c7705c3b22ab0ec6d76f6",
+        "rep_b": "337772c975f05ef997bc7da2a90b50f8",
+        "shared": 240,
+        "robust_z": 8.855410938934654
+      },
+      {
+        "rep_a": "524908fdc4caff34d60c73f6934013df",
+        "rep_b": "f464f971d08eed52a56b82f9b9ff971b",
+        "shared": 223,
+        "robust_z": 8.115646880153871
+      }
+    ]
+  },
+  "highest_jaccard_pair_decomposition": {
+    "2": {
+      "shared": 212,
+      "pair_percentile": 100.00000000000001
+    },
+    "3-5": {
+      "shared": 47,
+      "pair_percentile": 89.95959595959597
+    },
+    "6-10": {
+      "shared": 43,
+      "pair_percentile": 98.28282828282829
+    },
+    "11-50": {
+      "shared": 258,
+      "pair_percentile": 99.84848484848486
+    },
+    ">50": {
+      "shared": 1098,
+      "pair_percentile": 99.15151515151516
+    },
+    "incidence2_poisson_p": 3.7911404024532156e-124,
+    "incidence2_bonferroni_p": 1.8766144992143416e-120,
+    "low_incidence_2to5_robust_z": 9.68220606345435,
+    "n_seqs_incidence_gt50_in_rep_a": 1389.0,
+    "n_seqs_incidence_gt50_in_rep_b": 1392.0,
+    "n_seqs_incidence_gt50_per_rep_distribution": {
+      "min": 1203.0,
+      "median": 1322.5,
+      "p95": 1392.0,
+      "max": 1409.0
+    },
+    "publicness_rank_a_of_100": 8,
+    "publicness_rank_b_of_100": 5
+  },
+  "noncanonical_anatomy": {
+    "n_noncanonical_rows": 15255,
+    "bad_start_only": 4392,
+    "bad_end_only": 10726,
+    "bad_both": 137,
+    "first_residue_when_start_not_C": {
+      "R": 2452,
+      "Y": 298,
+      "S": 265,
+      "G": 253,
+      "W": 233,
+      "P": 191,
+      "F": 152,
+      "L": 130,
+      "T": 85,
+      "A": 81,
+      "Q": 65,
+      "V": 62,
+      "E": 60,
+      "K": 48,
+      "D": 46,
+      "H": 36,
+      "I": 36,
+      "N": 28,
+      "M": 8
+    },
+    "last_residue_when_end_not_FW": {
+      "V": 9799,
+      "L": 400,
+      "I": 139,
+      "G": 124,
+      "S": 110,
+      "R": 50,
+      "Y": 40,
+      "P": 40,
+      "A": 35,
+      "D": 30,
+      "T": 29,
+      "C": 17,
+      "H": 11,
+      "E": 11,
+      "M": 9,
+      "Q": 7,
+      "N": 7,
+      "K": 5
+    },
+    "n_rows_len_lt8": 857,
+    "n_rows_len_lt5": 40,
+    "n_rows_len_lt8_and_noncanonical": 424
+  },
+  "row_order": {
+    "spearman_rowindex_vs_length": {
+      "min": -0.013842213011857315,
+      "median": -5.822987742837017e-05,
+      "max": 0.020755598662653685
+    },
+    "frac_adjacent_lex_sorted": {
+      "min": 0.49445977839113564,
+      "median": 0.49987999519980797,
+      "max": 0.5044201768070723
+    },
+    "frac_adjacent_length_nondecreasing": {
+      "min": 0.577023080923237,
+      "median": 0.5809032361294452,
+      "max": 0.5845833833353334
+    }
+  },
+  "public_sequences": {
+    "top20_by_incidence": [
+      {
+        "junction_aa": "CASSGLAPYNEQFF",
+        "incidence": 98,
+        "length": 14
+      },
+      {
+        "junction_aa": "CASSLALTSGAAETQYF",
+        "incidence": 98,
+        "length": 17
+      },
+      {
+        "junction_aa": "CASSAHDIGDNFNYGYTF",
+        "incidence": 98,
+        "length": 18
+      },
+      {
+        "junction_aa": "CASSGGGSYGYTF",
+        "incidence": 98,
+        "length": 13
+      },
+      {
+        "junction_aa": "CASSAGGLSYEQYF",
+        "incidence": 98,
+        "length": 14
+      },
+      {
+        "junction_aa": "CASSGRGGEQYF",
+        "incidence": 97,
+        "length": 12
+      },
+      {
+        "junction_aa": "CASSQLGSYEQYF",
+        "incidence": 97,
+        "length": 13
+      },
+      {
+        "junction_aa": "CATNIGPTNEKLFF",
+        "incidence": 97,
+        "length": 14
+      },
+      {
+        "junction_aa": "CASSLEGLSGANVLTF",
+        "incidence": 97,
+        "length": 16
+      },
+      {
+        "junction_aa": "CASSPGQVYGYTF",
+        "incidence": 97,
+        "length": 13
+      },
+      {
+        "junction_aa": "CASSFDGGYEQYF",
+        "incidence": 97,
+        "length": 13
+      },
+      {
+        "junction_aa": "CAVGGSTDTQYF",
+        "incidence": 97,
+        "length": 12
+      },
+      {
+        "junction_aa": "CASSVAGREKLFF",
+        "incidence": 97,
+        "length": 13
+      },
+      {
+        "junction_aa": "CASSLGPGTDTQYF",
+        "incidence": 97,
+        "length": 14
+      },
+      {
+        "junction_aa": "CASSLGGDEQFF",
+        "incidence": 96,
+        "length": 12
+      },
+      {
+        "junction_aa": "CSAERRGQPQHF",
+        "incidence": 96,
+        "length": 12
+      },
+      {
+        "junction_aa": "CSATQGGNQPQHF",
+        "incidence": 96,
+        "length": 13
+      },
+      {
+        "junction_aa": "CASSLVNEQYF",
+        "incidence": 96,
+        "length": 11
+      },
+      {
+        "junction_aa": "CASSLGTGNQPQHF",
+        "incidence": 96,
+        "length": 14
+      },
+      {
+        "junction_aa": "CASSTQHRTAYNEQFF",
+        "incidence": 96,
+        "length": 16
+      }
+    ],
+    "length_of_incidence_gt50_sequences": {
+      "n": 1809,
+      "mean": 13.869541182974018,
+      "median": 14.0
+    },
+    "length_of_all_unique_sequences": {
+      "mean": 14.989921670204208,
+      "median": 15.0
+    }
+  },
+  "runtime_s": 6.679849166999702
+}

@@ -1,0 +1,48 @@
+{
+ "mz2_sd_C": 0.044194739875586975,
+ "mz2_sd_M": 0.003078179322838285,
+ "scale: log var_z": {
+  "resid_sd": 42.051574028423666,
+  "ratio_to_perm": 1.3090207783404109,
+  "var_explained": 0.7722690317541425
+ },
+ "scale: log var_z + quad": {
+  "resid_sd": 40.42073237949989,
+  "ratio_to_perm": 1.2582544121829586,
+  "var_explained": 0.7900127229230972
+ },
+ "location: mean z + quad": {
+  "resid_sd": 87.01077693332758,
+  "ratio_to_perm": 2.708552951389675,
+  "var_explained": 0.026959943865470515
+ },
+ "scale + location (log var_z, mean z, both quad)": {
+  "resid_sd": 39.66786952222919,
+  "ratio_to_perm": 1.2348185920935146,
+  "var_explained": 0.7985760130854264
+ },
+ "log Pearson norm + quad": {
+  "resid_sd": 66.11385569933759,
+  "ratio_to_perm": 2.0580540169111163,
+  "var_explained": 0.43821570151452793
+ },
+ "n05 + quad": {
+  "resid_sd": 82.78354959069839,
+  "ratio_to_perm": 2.5769638598010918,
+  "var_explained": 0.11920931312916061
+ },
+ "n05 + log Pearson norm (quad)": {
+  "resid_sd": 65.00530954047892,
+  "ratio_to_perm": 2.02354615390664,
+  "var_explained": 0.4590824190414833
+ },
+ "spearman_up_var_z": 0.8859983465254592,
+ "spearman_dn_var_z": 0.8179797641558026,
+ "spearman_up_log Pearson norm": 0.6636090383059673,
+ "spearman_dn_log Pearson norm": 0.4429151238065581,
+ "spearman_up_n05": 0.32443039588140965,
+ "spearman_dn_n05": 0.10769912385397525,
+ "spearman_n05_logPearson": 0.6513682192911512,
+ "spearman_n05_varz": 0.21739815233473012,
+ "spearman_logPearson_varz": 0.6023445213780855
+}

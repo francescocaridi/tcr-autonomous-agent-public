@@ -1,0 +1,149 @@
+{
+ "tag": "_limit30_k3",
+ "nrep": 30,
+ "tstar": 55901,
+ "NT": 1419783,
+ "nonstd": 0,
+ "dup_exact_same_rep": 0,
+ "collided_kept_families": 0,
+ "n_rare": {
+  "min": 38028,
+  "median": 48396.0,
+  "max": 52494
+ },
+ "exact_inc_ge": {
+  "1": 1255224,
+  "2": 85225,
+  "5": 9410,
+  "10": 1717,
+  "50": 0,
+  "100": 0
+ },
+ "fam_occ_ge": {
+  "1": 9848664,
+  "2": 874539,
+  "5": 134603,
+  "10": 34094,
+  "20": 5637,
+  "50": 0,
+  "100": 0,
+  "300": 0
+ },
+ "kept_loose_k10": 269173,
+ "kept_conv_k10": 178118,
+ "ladder_counts": {
+  "3": {
+   "conv": 178118,
+   "loose": 269173,
+   "loose_nnz": 1449653
+  }
+ },
+ "K_conv": 3,
+ "K_loose": 3,
+ "saved_families": 269173,
+ "saved_conv": 178118,
+ "saved_nnz": 1449653,
+ "saved_conv_nnz": 1005663,
+ "nb_frac": {
+  "min": 0.20132165669063593,
+  "median": 0.22703783202877253,
+  "max": 0.24937345911693393
+ },
+ "pc2": [
+  {
+   "j": 3,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 4,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 5,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 6,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 5,
+   "n_mem": 2,
+   "members": [
+    "CAWSRDSGSGNTIYF",
+    "CAWSRDTGSGNTIYF"
+   ]
+  },
+  {
+   "j": 7,
+   "occ": 5,
+   "maxinc": 4,
+   "nent": 5,
+   "n_mem": 2,
+   "members": [
+    "CAWSRDSGSGNTIYF",
+    "CAWSRDSLSGNTIYF"
+   ]
+  },
+  {
+   "j": 8,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 5,
+   "n_mem": 2,
+   "members": [
+    "CAWSRDSGAGNTIYF",
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 9,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 10,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  },
+  {
+   "j": 11,
+   "occ": 4,
+   "maxinc": 4,
+   "nent": 4,
+   "n_mem": 1,
+   "members": [
+    "CAWSRDSGSGNTIYF"
+   ]
+  }
+ ],
+ "runtime_s": 7.75767953399918,
+ "peak_rss_mb": 187.87890625
+}

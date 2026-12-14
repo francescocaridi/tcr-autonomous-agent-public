@@ -1,0 +1,20 @@
+{
+ "fold_sizes": [
+  182,
+  182,
+  182,
+  181,
+  181
+ ],
+ "fam_build_sec": 7.1,
+ "fam_batch8_sec": 9.0,
+ "fam_max_abs_score_diff": 0.0,
+ "fam_nsel_equal": true,
+ "fam_PASS": true,
+ "exact_build_sec": 4.3,
+ "exact_batch8_sec": 6.3,
+ "exact_max_abs_score_diff": 0.0,
+ "exact_nsel_equal": true,
+ "exact_PASS": true,
+ "total_sec": 141.7
+}
