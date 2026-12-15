@@ -260,3 +260,8 @@ autonomous scientific investigation and its limitations.
 The [scientific investigation archive](scientific_results/README.md)
 contains selected original analysis scripts, notebooks,
 scientific reports, reviewer reports and numerical results.
+
+## Final presentation
+
+- Final Special Course presentation: [PDF](presentation/final_presentation.pdf) | [PowerPoint](presentation/final_presentation.pptx)
+- Extended presentation with additional details on the HLA investigation: [PDF](presentation/final_presentation_hla_extended.pdf) | [PowerPoint](presentation/final_presentation_hla_extended.pptx)
