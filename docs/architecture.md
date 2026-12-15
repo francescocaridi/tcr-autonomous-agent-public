@@ -73,7 +73,7 @@ independent computational reproduction.
 
 Original scientific role definitions are maintained in:
 
-`experiment_v0_1/multiagent_v0/.opencode/agents/`
+`prompts/roles/`
 
 The Claude runtime adapter reads these definitions, removes
 their original OpenCode frontmatter and adds version-specific
@@ -247,27 +247,34 @@ that an analysis is statistically correct.
 
 ## 10. Repository entry points
 
-All paths below are relative to
-`experiment_v0_1/multiagent_v0/`.
+All paths below are relative to the repository root.
 
-| File | Purpose |
+| File or directory | Purpose |
 |---|---|
-| `.opencode/agents/` | Scientific role definitions |
-| `infra/prepare_claude_runtime.py` | Claude configuration adapter |
-| `infra/claude_runtime_settings.json` | Runtime permission and sandbox configuration |
-| `infra/stage_scientific_pilot.sh` | Experiment preparation |
-| `infra/run_scientific_pilot.sh` | Main scientific launcher |
-| `infra/ds8_checkpoint.py` | Checkpoint creation and restoration |
-| `multiagent_pilot_v4_ds8_kmer_guided.md` | Final scientific protocol |
-| `scientific_pilot_prompt_v4_ds8_kmer_guided.txt` | Final investigation prompt |
+| `prompts/roles/` | Scientific role definitions |
+| `experiment_v0_1/multiagent_v0/infra/prepare_claude_runtime.py` | Claude configuration adapter |
+| `experiment_v0_1/multiagent_v0/infra/claude_runtime_settings.json` | Runtime permission and sandbox configuration |
+| `experiment_v0_1/multiagent_v0/infra/stage_scientific_pilot.sh` | Experiment preparation |
+| `experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh` | Main scientific launcher |
+| `experiment_v0_1/multiagent_v0/infra/ds8_checkpoint.py` | Checkpoint creation and restoration |
+| `protocols/multi_agent/multiagent_pilot_v4_ds8_kmer_guided.md` | Final scientific protocol |
+| `prompts/investigations/scientific_pilot_prompt_v4_ds8_kmer_guided.txt` | Final investigation prompt |
 
 The main launcher supports offline checks, new investigations
 and compatible checkpoint continuations.
 
 Both `--run` and `--resume` invoke the model.
 
-Historical paths and protocols are retained for experimental
-provenance and compatibility.
+The repository-side prompt and protocol paths differ from
+the paths used inside the staged scientific workspace.
+The workspace paths and original scientific instructions
+have been preserved.
+
+See the [prompt index](../prompts/README.md) and
+[protocol index](../protocols/README.md).
+
+The original repository layout remains available under the
+Git tag `special-course-final`.
 
 ## 11. Observed strengths and failure modes
 

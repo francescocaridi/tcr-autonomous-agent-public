@@ -129,27 +129,22 @@ independent validation cohort.
 
 ## Repository structure
 
-```text
-experiment_v0_1/
-    .opencode/          Original single-agent definitions
-    background/         Biological background and literature
-    infra/              Single-agent launchers and audit infrastructure
-    protocols/          Single-agent experimental protocols
-    prompt/             Agent package documentation
-    multiagent_v0/      Versioned multi-agent framework
-        .opencode/     Shared scientific role definitions
-        infra/         Runtime adapter, launchers and checkpoints
-        smoke_tests/   Historical integration tests
-researcher_only/        Researcher-side evaluation and audit documents
-docs/                   Framework and experiment documentation
-```
+| Directory | Purpose |
+|---|---|
+| [prompts/](prompts/README.md) | Agent roles and investigation prompts |
+| [protocols/](protocols/README.md) | Versioned scientific protocols |
+| [experiment_v0_1/](experiment_v0_1/) | Runtime implementation and infrastructure |
+| [scientific_results/](scientific_results/README.md) | Historical scientific investigation archive |
+| [researcher_only/](researcher_only/) | Researcher-side evaluation and audit documents |
+| [docs/](docs/) | Technical and scientific documentation |
+| [presentation/](presentation/) | Final Special Course presentations |
 
-The historical directory names are retained to preserve
-compatibility with existing launchers and experimental
-provenance.
+The prompt and protocol source files have been reorganized
+without altering their original contents.
 
-Despite its name, `multiagent_v0/` contains the later
-versioned multi-agent implementations, including V4.
+The runtime implementation currently retains its historical
+directory names. The original Special Course repository
+snapshot is preserved by the Git tag `special-course-final`.
 
 ## Final framework configuration
 
@@ -157,16 +152,16 @@ The final experimental configuration is:
 
 `v4_ds8_kmer_guided`
 
-Key source files are located under
-`experiment_v0_1/multiagent_v0/`:
+Key source files:
 
-- `multiagent_pilot_v4_ds8_kmer_guided.md`
-- `scientific_pilot_prompt_v4_ds8_kmer_guided.txt`
-- `infra/prepare_claude_runtime.py`
-- `infra/claude_runtime_settings.json`
-- `infra/run_scientific_pilot.sh`
-- `infra/stage_scientific_pilot.sh`
-- `infra/ds8_checkpoint.py`
+- [Final scientific protocol](protocols/multi_agent/multiagent_pilot_v4_ds8_kmer_guided.md)
+- [Final investigation prompt](prompts/investigations/scientific_pilot_prompt_v4_ds8_kmer_guided.txt)
+- [Agent role definitions](prompts/roles/)
+- [Claude runtime adapter](experiment_v0_1/multiagent_v0/infra/prepare_claude_runtime.py)
+- [Runtime settings](experiment_v0_1/multiagent_v0/infra/claude_runtime_settings.json)
+- [Main scientific launcher](experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh)
+- [Scientific staging](experiment_v0_1/multiagent_v0/infra/stage_scientific_pilot.sh)
+- [Checkpoint implementation](experiment_v0_1/multiagent_v0/infra/ds8_checkpoint.py)
 
 Final experimental framework commit: `4e7b64d`.
 

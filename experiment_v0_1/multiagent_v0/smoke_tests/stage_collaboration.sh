@@ -13,7 +13,7 @@ mkdir -p "$STAGE/tools" "$STAGE/background"
 
 cp "$ROOT/opencode.json" "$STAGE/opencode.json"
 
-cp "$HERE/collaboration_prompt.txt" \
+cp "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt" \
    "$STAGE/collaboration_prompt.txt"
 
 cp "$EXP_ROOT/background/biological_background_v1.md" \

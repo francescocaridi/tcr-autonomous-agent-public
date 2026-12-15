@@ -35,9 +35,9 @@ esac
 
 # All conditions use the same verified subset without duplicating data.
 INPUT="$ROOT/data/experiment_0_1_input"
-AGENT="$ROOT/.opencode/agents/tcr-scientist.md"
+AGENT="$ROOT/../prompts/roles/tcr-scientist.md"
 BACKGROUND="$ROOT/background/biological_background_v1.md"
-PROTOCOL_FILE="$ROOT/protocols/$PROTOCOL"
+PROTOCOL_FILE="$ROOT/../protocols/single_agent/$PROTOCOL"
 
 for file in "$INPUT/metadata.csv.gz" "$AGENT" "$BACKGROUND" "$PROTOCOL_FILE"; do
   if [[ ! -f "$file" ]]; then

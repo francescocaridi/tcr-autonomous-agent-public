@@ -16,7 +16,7 @@ case "$VERSION" in
     ;;
 esac
 
-PROTOCOL="$ROOT/multiagent_pilot_${VERSION}.md"
+PROTOCOL="$ROOT/../../protocols/multi_agent/multiagent_pilot_${VERSION}.md"
 BACKGROUND="$EXP_ROOT/background/biological_background_v1.md"
 
 # Require the verified scientific data contract.
@@ -54,7 +54,7 @@ if [[ "$VERSION" == v2 || "$VERSION" == v3 || "$VERSION" == v3_ds8 || "$VERSION"
   cp "$LIT_SOURCE/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.txt" "$LIT_STAGE/"
 fi
 
-cp "$ROOT"/.opencode/agents/tcr-ma-*.md \
+cp "$ROOT"/../../prompts/roles/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
 
 cp "$EXP_ROOT/infra/web_0_2c/literature_mcp.py" \

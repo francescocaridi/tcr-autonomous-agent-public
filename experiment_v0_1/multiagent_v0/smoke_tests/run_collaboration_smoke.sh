@@ -32,7 +32,7 @@ cleanup() {
 trap cleanup EXIT
 
 for file in "$HISTORIC" "$SUPERVISOR" "$STAGER" "$ROOT/opencode.json" \
-  "$HERE/collaboration_prompt.txt"; do
+  "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
 done
 

@@ -28,12 +28,12 @@ for name in \
   tcr-ma-reviewer
 do
   cp \
-    "$ROOT/.opencode/agents/$name.md" \
+    "$ROOT/../../prompts/roles/$name.md" \
     "$STAGE/.opencode/agents/$name.md"
 done
 
 cp \
-  "$ROOT/multiagent_pilot_v0.md" \
+  "$ROOT/../../protocols/multi_agent/multiagent_pilot_v0.md" \
   "$STAGE/protocols/multiagent_pilot_v0.md"
 
 cp \

@@ -17,15 +17,15 @@ esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
 ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
-PROTOCOL_SOURCE="$ROOT/multiagent_pilot_${PILOT_VERSION}.md"
+PROTOCOL_SOURCE="$ROOT/../../protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
 if [[ "$PILOT_VERSION" == v3 ]]; then
-  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v3.txt"
+  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v3.txt"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v2.txt"
+  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
-  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt_v1.txt"
+  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v1.txt"
 else
-  PROMPT_SOURCE="$ROOT/scientific_pilot_prompt.txt"
+  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt.txt"
 fi
 
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1

@@ -12,9 +12,9 @@ fi
 mkdir -p "$STAGE/.opencode/agents"
 
 cp "$ROOT/opencode.json" "$STAGE/opencode.json"
-cp "$ROOT"/.opencode/agents/tcr-ma-*.md \
+cp "$ROOT"/../../prompts/roles/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
-cp "$ROOT/smoke_tests/delegation_prompt.txt" \
+cp "$ROOT/../../prompts/smoke_tests/delegation_prompt.txt" \
    "$STAGE/delegation_prompt.txt"
 
 python3 - "$STAGE" <<'PY'
