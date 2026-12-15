@@ -12,14 +12,14 @@ RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_0_2a_deepseek_$$"
 INPUT="$ROOT/data/experiment_0_2_input"
 AGENT="$ROOT/../prompts/roles/tcr-scientist.md"
 PROTOCOL="$ROOT/../protocols/single_agent/experiment_0_2a_web.md"
-BACKGROUND="$ROOT/background/biological_background_v1.md"
+BACKGROUND="$ROOT/../background/biological_background_v1.md"
 LAUNCHER="${BASH_SOURCE[0]}"
 
 STAGE="$ROOT/staging/$RUN_ID"
 WORK="$ROOT/work/runs/$RUN_ID"
 RESULTS="$ROOT/results/runs/$RUN_ID"
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-SUPERVISOR="$ROOT/infra/audit_supervisor.sh"
+SUPERVISOR="$ROOT/../framework/audit/audit_supervisor.sh"
 
 for file in \
   "$INPUT/metadata.csv.gz" \

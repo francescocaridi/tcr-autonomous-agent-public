@@ -58,8 +58,8 @@ else
 fi
 
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-PROXY_SOURCE="$HERE/provider_proxy.py"
-SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
+PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
+SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   INPUT="${TCR_DS8_INPUT:?Set TCR_DS8_INPUT to the original Dataset 8 directory}"

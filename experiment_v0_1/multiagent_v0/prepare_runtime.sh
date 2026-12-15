@@ -37,11 +37,11 @@ cp \
   "$STAGE/protocols/multiagent_pilot_v0.md"
 
 cp \
-  "$EXP_ROOT/background/biological_background_v1.md" \
+  "$EXP_ROOT/../background/biological_background_v1.md" \
   "$STAGE/background/biological_background_v1.md"
 
 cp \
-  "$EXP_ROOT/infra/web_0_2c/literature_mcp.py" \
+  "$EXP_ROOT/../framework/tools/literature/literature_mcp.py" \
   "$STAGE/tools/literature_mcp.py"
 
 echo "=== STAGED RUNTIME ==="

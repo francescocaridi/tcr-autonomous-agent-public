@@ -3,8 +3,8 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/.." && pwd)"  # experiment_v0_1/multiagent_v0
-PROXY_SOURCE="$HERE/../infra/provider_proxy.py"
-SUPERVISOR="$ROOT/../infra/audit_supervisor.sh"
+PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
+SUPERVISOR="$ROOT/../../framework/audit/audit_supervisor.sh"
 STAGER="$HERE/stage_delegation.sh"
 MODEL="opencode/deepseek-v4.1-flash-free"
 IMAGE="tcr-opencode-ma:2.0.18-rg"

@@ -16,13 +16,13 @@ cp "$ROOT/opencode.json" "$STAGE/opencode.json"
 cp "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt" \
    "$STAGE/collaboration_prompt.txt"
 
-cp "$EXP_ROOT/background/biological_background_v1.md" \
+cp "$EXP_ROOT/../background/biological_background_v1.md" \
    "$STAGE/background/biological_background_v1.md"
 
-cp "$EXP_ROOT/infra/web_0_2c/literature_mcp.py" \
+cp "$EXP_ROOT/../framework/tools/literature/literature_mcp.py" \
    "$STAGE/tools/literature_mcp.py"
 
-cp "$EXP_ROOT/infra/web_0_2c/europepmc_gateway.py" \
+cp "$EXP_ROOT/../framework/tools/literature/europepmc_gateway.py" \
    "$STAGE/tools/europepmc_gateway.py"
 
 python3 - "$STAGE" <<'PY'

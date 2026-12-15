@@ -6,7 +6,7 @@ set -euo pipefail
 # Diagnostic version: does not launch scientific experiments.
 
 ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
-CAPTURE="$ROOT/experiment_v0_1/infra/audit_capture.py"
+CAPTURE="$ROOT/framework/audit/audit_capture.py"
 
 if (( $# < 4 )) || [[ "${3:-}" != "--" ]]; then
   echo "Usage: bash audit_supervisor.sh ARCHIVE_ROOT RUN_ID -- COMMAND [ARGS...]" >&2
