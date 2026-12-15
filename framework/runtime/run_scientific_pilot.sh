@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Multi-agent scientific pilot launcher (separate from historic single-agent runs).
-# DEFAULT IS OFFLINE. Only --run invokes Claude.
+# DEFAULT IS OFFLINE. --run and --resume invoke Claude.
 MODE="${1:---check}"
 RESUME_PARENT=""
 RESUME_INVESTIGATION=""
@@ -66,13 +66,13 @@ if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSIO
   INPUT="${TCR_DS8_INPUT:?Set TCR_DS8_INPUT to the original Dataset 8 directory}"
   DATA_MOUNT="/workspace/data/ds8"
 elif [[ "$PILOT_VERSION" == v3 ]]; then
-  INPUT="$EXP_ROOT/data/experiment_0_2_input"
+  INPUT="${TCR_DS1_BENCHMARK_INPUT:-$EXP_ROOT/data/experiment_0_2_input}"
   DATA_MOUNT="/workspace/data/benchmark_100"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  INPUT="$HOME/tcr_airrml25_discovery_320"
+  INPUT="${TCR_DS1_DISCOVERY_INPUT:-$HOME/tcr_airrml25_discovery_320}"
   DATA_MOUNT="/workspace/data/discovery_320"
 else
-  INPUT="$EXP_ROOT/data/experiment_0_2_input"
+  INPUT="${TCR_DS1_BENCHMARK_INPUT:-$EXP_ROOT/data/experiment_0_2_input}"
   DATA_MOUNT="/workspace/data/experiment_0_2_input"
 fi
 METADATA_FILE="metadata.csv.gz"
