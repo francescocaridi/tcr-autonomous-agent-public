@@ -178,6 +178,8 @@ the exact attribution has not been fully reconciled.
 
 ## Execution
 
+For installation, dataset preparation, offline checks and execution instructions, see the [Quickstart guide](docs/quickstart.md).
+
 The final launcher is:
 
 ```bash

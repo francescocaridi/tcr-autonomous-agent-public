@@ -42,12 +42,12 @@ case "${1:-}" in
     docker build \
       -f "$REPO_ROOT/environment/Dockerfile.single_agent" \
       -t tcr-opencode:2.0.18 \
-      "$REPO_ROOT"
+      "$REPO_ROOT/environment"
 
     docker build \
       -f "$REPO_ROOT/environment/Dockerfile.multiagent" \
       -t tcr-opencode-ma:2.3.2-claude \
-      "$REPO_ROOT"
+      "$REPO_ROOT/environment"
 
     echo "Runtime images built."
     ;;
