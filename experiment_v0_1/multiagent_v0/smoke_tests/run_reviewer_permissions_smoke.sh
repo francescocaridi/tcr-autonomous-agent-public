@@ -3,7 +3,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/.." && pwd)"  # experiment_v0_1/multiagent_v0
-HISTORIC="$ROOT/../infra/run_scientific_0_2c_web.sh"
+PROXY_SOURCE="$HERE/../infra/provider_proxy.py"
 SUPERVISOR="$ROOT/../infra/audit_supervisor.sh"
 STAGER="$HERE/stage_delegation.sh"
 MODEL="opencode/deepseek-v4.1-flash-free"
@@ -22,7 +22,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-for file in "$HISTORIC" "$SUPERVISOR" "$STAGER" "$ROOT/opencode.json"; do
+for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" "$ROOT/opencode.json"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
 done
 
@@ -69,19 +69,9 @@ print('Staged reviewer: diagnostic prompt and mode=all; permissions unchanged.')
 PY_REVIEWER
 
 
-# Reuse the *exact*, audited CONNECT-only proxy from the historic launcher.
-python3 - "$HISTORIC" "$STAGE/provider_proxy.py" <<'PY'
-from pathlib import Path
-import sys
-source = Path(sys.argv[1]).read_text()
-start = 'cat > "$STAGE/no_web_proxy.py" <<\'PYPROXY\'\n'
-end = '\nPYPROXY'
-assert source.count(start) == 1, 'Historic proxy marker changed'
-proxy = source.split(start, 1)[1].split(end, 1)[0]
-assert 'class ProxyHandler' in proxy and 'ALLOWED' in proxy
-Path(sys.argv[2]).write_text(proxy + '\n')
-print('Historic provider proxy reused unchanged.')
-PY
+# Reuse the standalone, byte-identical audited CONNECT-only proxy.
+cp "$PROXY_SOURCE" "$STAGE/provider_proxy.py"
+printf '%s\n' 'Original provider proxy reused unchanged.'
 
 # Initialize a fresh OpenCode schema without making a model call.
 (

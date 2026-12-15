@@ -29,7 +29,7 @@ else
 fi
 
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-HISTORIC="$EXP_ROOT/infra/run_scientific_0_2c_web.sh"
+PROXY_SOURCE="$HERE/provider_proxy.py"
 SUPERVISOR="$EXP_ROOT/infra/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3 ]]; then
@@ -169,7 +169,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-for file in "$HISTORIC" "$SUPERVISOR" "$STAGER" \
+for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" \
   "$PROMPT_SOURCE" "$INPUT/metadata.csv.gz" \
   "$PROTOCOL_SOURCE"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
@@ -547,20 +547,8 @@ print("Continuation prompt prepared")
 PY_CONT_PROMPT
 
 
-# Reuse the exact audited CONNECT-only proxy source; never edit the historic launcher.
-python3 - "$HISTORIC" "$STAGE/provider_proxy.py" <<'PY_PROXY'
-from pathlib import Path
-import sys
-source = Path(sys.argv[1]).read_text()
-start = 'cat > "$STAGE/no_web_proxy.py" <<\'PYPROXY\'\n'
-end = '\nPYPROXY'
-if source.count(start) != 1:
-    raise SystemExit('Historic proxy marker changed; refusing to run')
-proxy = source.split(start, 1)[1].split(end, 1)[0]
-if 'class ProxyHandler' not in proxy or 'ALLOWED' not in proxy:
-    raise SystemExit('Historic proxy source unexpected')
-Path(sys.argv[2]).write_text(proxy + '\n')
-PY_PROXY
+# Reuse the standalone, byte-identical audited CONNECT-only proxy.
+cp "$PROXY_SOURCE" "$STAGE/provider_proxy.py"
 
 # Prepare private temporary OpenCode state for Claude Agent.
 # Claude authentication will be configured separately.
