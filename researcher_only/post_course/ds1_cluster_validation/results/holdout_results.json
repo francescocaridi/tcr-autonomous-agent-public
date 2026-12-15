@@ -1,0 +1,17 @@
+{
+  "positive_carriers": 8,
+  "positive_noncarriers": 32,
+  "negative_carriers": 0,
+  "negative_noncarriers": 40,
+  "positive_prevalence": 0.2,
+  "negative_prevalence": 0.0,
+  "sample_odds_ratio": "inf",
+  "conditional_odds_ratio": "inf",
+  "exact_95ci": [
+    "1.9312666680192636",
+    "inf"
+  ],
+  "fisher_one_sided_p": 0.002653025836656841,
+  "significant": true,
+  "distinct_frozen_members_recovered": 9
+}

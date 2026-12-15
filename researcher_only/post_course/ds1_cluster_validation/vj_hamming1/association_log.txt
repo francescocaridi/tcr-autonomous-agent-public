@@ -1,0 +1,71 @@
+=== ORIGINAL CLUSTER RECOVERY ===
+Overlapping families: 1
+Exact cluster matches: 1
+Family ID: 1985
+Members: 38
+Carriers: 53
+
+=== BUILDING CARRIER MATRIX ===
+Matrix shape: (36822, 320)
+Original positive carriers: 47
+Original negative carriers: 6
+
+=== FISHER EXACT TESTS ===
+Families tested: 36822
+Residual families: 36821
+Original nominal p: 2.6297154471650254e-10
+
+=== PERMUTATION MIN-P CORRECTION ===
+Permutations: 256/1999 Elapsed: 1.1s
+Permutations: 512/1999 Elapsed: 1.2s
+Permutations: 768/1999 Elapsed: 1.4s
+Permutations: 1024/1999 Elapsed: 1.6s
+Permutations: 1280/1999 Elapsed: 1.8s
+Permutations: 1536/1999 Elapsed: 2.0s
+Permutations: 1792/1999 Elapsed: 2.1s
+Permutations: 1999/1999 Elapsed: 2.3s
+
+=== TOP 15 FAMILIES ===
+ID=1985 V=TRBV7-9 J=TRBJ2-7 members=38 POS=47 NEG=6 p=2.62972e-10 FWER=0.0005 original_overlap=True
+  Example members: ['CACSLALDPTKSSYEQYF', 'CAISLALDPTKSSYEQYF', 'CASNLALDPTKSSYEQYF']
+ID=2516 V=TRBV7-8 J=TRBJ1-5 members=12 POS=13 NEG=0 p=0.000189429 FWER=0.7810 original_overlap=False
+  Example members: ['CASSFDGQGGNQPQHF', 'CASSFSGISSNQPQHF', 'CASSFSGQGSNQPQHF']
+ID=35778 V=TRBV18 J=TRBJ2-5 members=30 POS=26 NEG=6 p=0.000272582 FWER=0.8910 original_overlap=False
+  Example members: ['CASSGGGPQETQYF', 'CASSKGGIQETQYF', 'CASSKGGPQETQYF']
+ID=27247 V=TRBV5-1 J=TRBJ1-2 members=8 POS=15 NEG=1 p=0.000383818 FWER=0.9495 original_overlap=False
+  Example members: ['CASSLEGHAYGYTF', 'CASSLEGRAYGYTF', 'CASSLEGRNYGYTF']
+ID=21464 V=TRBV11-2 J=TRBJ2-1 members=10 POS=0 NEG=12 p=0.000394218 FWER=0.9825 original_overlap=False
+  Example members: ['CASSFTSGRTYNEQFF', 'CASSLAPGRTYNEQFF', 'CASSLASGRPYNEQFF']
+ID=32744 V=TRBV5-4 J=TRBJ2-5 members=198 POS=127 NEG=149 p=0.00053062 FWER=0.9910 original_overlap=False
+  Example members: ['CASNVGGYQETQYF', 'CASSAQGRGETQYF', 'CASSASGYQETQYF']
+ID=33360 V=TRBV5-1 J=TRBJ2-2 members=52 POS=17 NEG=41 p=0.000744747 FWER=0.9980 original_overlap=False
+  Example members: ['CASGRTSGSTGELFF', 'CASRLTSGHTGELFF', 'CASSDGQGATGELFF']
+ID=7121 V=TRBV9 J=TRBJ2-3 members=10 POS=14 NEG=1 p=0.000754681 FWER=0.9995 original_overlap=False
+  Example members: ['CASSFAGSDTQYF', 'CASSVADSHTQYF', 'CASSVAGLDTQYF']
+ID=13335 V=TRBV2 J=TRBJ2-5 members=4 POS=14 NEG=1 p=0.000754681 FWER=0.9995 original_overlap=False
+  Example members: ['CASNPFGQETQYF', 'CASNPRGQETQYF', 'CASNPSGEETQYF']
+ID=2281 V=TRBV7-3 J=TRBJ1-6 members=7 POS=11 NEG=0 p=0.000817539 FWER=1.0000 original_overlap=False
+  Example members: ['CASSFRGRGNSPLHF', 'CASSFRGSGNSPLHF', 'CASSLRGRGGSPLHF']
+ID=4729 V=TRBV4-2 J=TRBJ1-5 members=3 POS=0 NEG=11 p=0.000817539 FWER=1.0000 original_overlap=False
+  Example members: ['CASSQDSGAGSNQPQHF', 'CASSQDSGQGSNQPQHF', 'CASSQVSGQGSNQPQHF']
+ID=14449 V=TRBV13 J=TRBJ2-7 members=9 POS=11 NEG=0 p=0.000817539 FWER=1.0000 original_overlap=False
+  Example members: ['CASSLAGGLSYEQYF', 'CASSLAGVLSYEQYF', 'CASSLAGVPSYEQYF']
+ID=16796 V=TRBV5-5 J=TRBJ2-7 members=36 POS=11 NEG=32 p=0.000872406 FWER=1.0000 original_overlap=False
+  Example members: ['CASSDGGSYEQYF', 'CASSDGQSYEQYF', 'CASSDGTGREQYF']
+ID=29597 V=TRBV20-1 J=TRBJ1-5 members=23 POS=4 NEG=20 p=0.00101984 FWER=1.0000 original_overlap=False
+  Example members: ['CSAGGGNRGNQPQHF', 'CSAGGLNRGNQPQHF', 'CSAGGRGRGNQPQHF']
+ID=30839 V=TRBV5-1 J=TRBJ2-5 members=8 POS=1 NEG=13 p=0.00147286 FWER=1.0000 original_overlap=False
+  Example members: ['CASSETATRQETQYF', 'CASSETGTDQETQYF', 'CASSETGTRQETQYF']
+
+=== FINAL SUMMARY ===
+Total families: 36822
+Nominal p < 0.05: 888
+FWER <= 0.05: 1
+Original cluster FWER: 0.0005
+Best residual family ID: 2516
+Best residual nominal p: 0.0001894294637659122
+Global residual p: 0.781
+Significant residual families: 0
+Elapsed seconds: 2.293761968612671
+
+Results saved successfully.

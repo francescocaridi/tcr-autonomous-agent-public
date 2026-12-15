@@ -1,0 +1,61 @@
+[
+  {
+    "score": "A_exact_presence",
+    "auroc": 0.6281249999999999,
+    "average_precision": 0.613620283018868,
+    "positive_carriers": 47,
+    "negative_carriers": 6,
+    "sensitivity": 0.29375,
+    "specificity": 0.9625
+  },
+  {
+    "score": "B_hamming1_presence",
+    "auroc": 0.63125,
+    "average_precision": 0.62075,
+    "positive_carriers": 46,
+    "negative_carriers": 4,
+    "sensitivity": 0.2875,
+    "specificity": 0.975
+  },
+  {
+    "score": "C_hamming2_presence",
+    "auroc": 0.63125,
+    "average_precision": 0.6166666666666667,
+    "positive_carriers": 48,
+    "negative_carriers": 6,
+    "sensitivity": 0.3,
+    "specificity": 0.9625
+  },
+  {
+    "score": "D_negative_min_distance",
+    "auroc": 0.650390625,
+    "average_precision": 0.6635748074046756
+  },
+  {
+    "score": "E_exact_count",
+    "auroc": 0.628828125,
+    "average_precision": 0.6178655660377359,
+    "positive_carriers": 47,
+    "negative_carriers": 6,
+    "sensitivity": 0.29375,
+    "specificity": 0.9625
+  },
+  {
+    "score": "F_hamming1_count",
+    "auroc": 0.63171875,
+    "average_precision": 0.6237499999999999,
+    "positive_carriers": 46,
+    "negative_carriers": 4,
+    "sensitivity": 0.2875,
+    "specificity": 0.975
+  },
+  {
+    "score": "G_hamming2_count",
+    "auroc": 0.631953125,
+    "average_precision": 0.6208333333333332,
+    "positive_carriers": 48,
+    "negative_carriers": 6,
+    "sensitivity": 0.3,
+    "specificity": 0.9625
+  }
+]

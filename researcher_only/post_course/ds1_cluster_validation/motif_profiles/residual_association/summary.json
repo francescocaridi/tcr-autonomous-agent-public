@@ -1,0 +1,267 @@
+{
+  "n_repertoires": 267,
+  "n_positive": 113,
+  "n_negative": 154,
+  "permutations": 4999,
+  "tests": [
+    {
+      "test": "vj",
+      "permutation_p": 0.1884,
+      "adjusted_p": 0.611
+    },
+    {
+      "test": "length",
+      "permutation_p": 0.4032,
+      "adjusted_p": 0.8982
+    },
+    {
+      "test": "length_max",
+      "permutation_p": 0.4294,
+      "adjusted_p": 0.9158
+    },
+    {
+      "test": "contiguous",
+      "permutation_p": 0.4592,
+      "adjusted_p": 0.9322
+    },
+    {
+      "test": "gapped",
+      "permutation_p": 0.6816,
+      "adjusted_p": 0.9918
+    }
+  ],
+  "length_details": [
+    {
+      "length": 4,
+      "positive_mean_count": 0.13274336283185842,
+      "negative_mean_count": 0.24675324675324675,
+      "difference": -0.11400988392138833,
+      "standardized_difference": 0.28352212169152236,
+      "within_length_fwer": 0.4294
+    },
+    {
+      "length": 13,
+      "positive_mean_count": 3254.5309734513276,
+      "negative_mean_count": 3243.6493506493507,
+      "difference": 10.881622801976846,
+      "standardized_difference": 0.22642243754899685,
+      "within_length_fwer": 0.846
+    },
+    {
+      "length": 29,
+      "positive_mean_count": 0.017699115044247787,
+      "negative_mean_count": 0.0,
+      "difference": 0.017699115044247787,
+      "standardized_difference": 0.2052697147216631,
+      "within_length_fwer": 0.9434
+    },
+    {
+      "length": 17,
+      "positive_mean_count": 2330.4867256637167,
+      "negative_mean_count": 2338.7597402597403,
+      "difference": -8.273014596023586,
+      "standardized_difference": 0.19517811459613404,
+      "within_length_fwer": 0.9672
+    },
+    {
+      "length": 21,
+      "positive_mean_count": 62.85840707964602,
+      "negative_mean_count": 64.46753246753246,
+      "difference": -1.6091253878864435,
+      "standardized_difference": 0.18985229241275237,
+      "within_length_fwer": 0.9762
+    },
+    {
+      "length": 25,
+      "positive_mean_count": 1.0884955752212389,
+      "negative_mean_count": 0.8961038961038961,
+      "difference": 0.19239167911734278,
+      "standardized_difference": 0.18246133182837407,
+      "within_length_fwer": 0.9878
+    },
+    {
+      "length": 11,
+      "positive_mean_count": 545.8141592920354,
+      "negative_mean_count": 549.1103896103896,
+      "difference": -3.296230318354219,
+      "standardized_difference": 0.1651395405728845,
+      "within_length_fwer": 0.997
+    },
+    {
+      "length": 22,
+      "positive_mean_count": 24.23008849557522,
+      "negative_mean_count": 23.376623376623378,
+      "difference": 0.8534651189518421,
+      "standardized_difference": 0.1606052663089983,
+      "within_length_fwer": 0.9982
+    },
+    {
+      "length": 30,
+      "positive_mean_count": 0.008849557522123894,
+      "negative_mean_count": 0.0,
+      "difference": 0.008849557522123894,
+      "standardized_difference": 0.1448745164977758,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 27,
+      "positive_mean_count": 0.168141592920354,
+      "negative_mean_count": 0.22727272727272727,
+      "difference": -0.05913113435237327,
+      "standardized_difference": 0.14004522287238783,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 19,
+      "positive_mean_count": 473.2654867256637,
+      "negative_mean_count": 476.0,
+      "difference": -2.7345132743362797,
+      "standardized_difference": 0.13288995045199106,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 10,
+      "positive_mean_count": 111.05309734513274,
+      "negative_mean_count": 111.98051948051948,
+      "difference": -0.9274221353867347,
+      "standardized_difference": 0.11113507258419665,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 20,
+      "positive_mean_count": 167.26548672566372,
+      "negative_mean_count": 165.97402597402598,
+      "difference": 1.291460751637743,
+      "standardized_difference": 0.09648298192749648,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 26,
+      "positive_mean_count": 0.4336283185840708,
+      "negative_mean_count": 0.38961038961038963,
+      "difference": 0.044017928973681175,
+      "standardized_difference": 0.08323942260562174,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 15,
+      "positive_mean_count": 6034.026548672567,
+      "negative_mean_count": 6039.194805194805,
+      "difference": -5.168256522238153,
+      "standardized_difference": 0.07296279330166429,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 16,
+      "positive_mean_count": 4402.274336283186,
+      "negative_mean_count": 4398.181818181818,
+      "difference": 4.092518101368114,
+      "standardized_difference": 0.07144382745771248,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 24,
+      "positive_mean_count": 3.9646017699115044,
+      "negative_mean_count": 3.9220779220779223,
+      "difference": 0.042523847833582096,
+      "standardized_difference": 0.06998341419200407,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 1,
+      "positive_mean_count": 0.02654867256637168,
+      "negative_mean_count": 0.03896103896103896,
+      "difference": -0.012412366394667279,
+      "standardized_difference": 0.06877565584159775,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 7,
+      "positive_mean_count": 5.867256637168142,
+      "negative_mean_count": 6.058441558441558,
+      "difference": -0.19118492127341646,
+      "standardized_difference": 0.06459563032147364,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 3,
+      "positive_mean_count": 0.13274336283185842,
+      "negative_mean_count": 0.11038961038961038,
+      "difference": 0.022353752442248034,
+      "standardized_difference": 0.06426290501236881,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 23,
+      "positive_mean_count": 9.08849557522124,
+      "negative_mean_count": 8.922077922077921,
+      "difference": 0.16641765314331813,
+      "standardized_difference": 0.06036038481527278,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 12,
+      "positive_mean_count": 1416.424778761062,
+      "negative_mean_count": 1414.6038961038962,
+      "difference": 1.8208826571658392,
+      "standardized_difference": 0.05163720740239335,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 14,
+      "positive_mean_count": 5020.973451327433,
+      "negative_mean_count": 5018.064935064935,
+      "difference": 2.908516262498779,
+      "standardized_difference": 0.0458489348372557,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 6,
+      "positive_mean_count": 1.5309734513274336,
+      "negative_mean_count": 1.5454545454545454,
+      "difference": -0.014481094127111849,
+      "standardized_difference": 0.03378618683424145,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 2,
+      "positive_mean_count": 0.07964601769911504,
+      "negative_mean_count": 0.07142857142857142,
+      "difference": 0.008217446270543619,
+      "standardized_difference": 0.031216532472853054,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 9,
+      "positive_mean_count": 27.699115044247787,
+      "negative_mean_count": 27.857142857142858,
+      "difference": -0.15802781289507095,
+      "standardized_difference": 0.02758607991088728,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 8,
+      "positive_mean_count": 11.274336283185841,
+      "negative_mean_count": 11.227272727272727,
+      "difference": 0.047063555913114286,
+      "standardized_difference": 0.020831476371133417,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 18,
+      "positive_mean_count": 1094.5575221238937,
+      "negative_mean_count": 1094.3831168831168,
+      "difference": 0.1744052407768777,
+      "standardized_difference": 0.005608761371620946,
+      "within_length_fwer": 1.0
+    },
+    {
+      "length": 5,
+      "positive_mean_count": 0.7256637168141593,
+      "negative_mean_count": 0.7402597402597403,
+      "difference": -0.014596023445580975,
+      "standardized_difference": 0.0016449745770105717,
+      "within_length_fwer": 1.0
+    }
+  ]
+}

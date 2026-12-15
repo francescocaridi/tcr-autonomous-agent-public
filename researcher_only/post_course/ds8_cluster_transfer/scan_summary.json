@@ -1,0 +1,22 @@
+{
+  "n_repertoires": 908,
+  "n_total_rows": 93636523,
+  "carrier_counts": {
+    "exact": 0,
+    "exact_vj": 0,
+    "hamming1": 0,
+    "hamming2": 0,
+    "hamming2_vj": 0
+  },
+  "matching_row_counts": {
+    "exact": 0,
+    "exact_vj": 0,
+    "hamming1": 0,
+    "hamming2": 0,
+    "hamming2_vj": 0
+  },
+  "distinct_frozen_members_found": 0,
+  "distinct_hamming2_sequences_found": 0,
+  "frozen_members_found": [],
+  "elapsed_seconds": 133.46628785133362
+}

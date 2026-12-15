@@ -1,0 +1,30 @@
+=== RESIDUAL PROFILE ASSOCIATIONS ===
+Repertoires: 267
+Positives: 113
+Negatives: 154
+Permutations: 4999
+vj active features: 711
+length active features: 29
+contiguous active features: 7978
+gapped active features: 7930
+
+=== GLOBAL TEST RESULTS ===
+vj              p=0.1884 adjusted_p=0.6110
+length          p=0.4032 adjusted_p=0.8982
+length_max      p=0.4294 adjusted_p=0.9158
+contiguous      p=0.4592 adjusted_p=0.9322
+gapped          p=0.6816 adjusted_p=0.9918
+
+=== TOP LENGTH DIFFERENCES ===
+Length= 4 POS=0.1327 NEG=0.2468 diff=-0.1140 FWER=0.4294
+Length=13 POS=3254.5310 NEG=3243.6494 diff=+10.8816 FWER=0.8460
+Length=29 POS=0.0177 NEG=0.0000 diff=+0.0177 FWER=0.9434
+Length=17 POS=2330.4867 NEG=2338.7597 diff=-8.2730 FWER=0.9672
+Length=21 POS=62.8584 NEG=64.4675 diff=-1.6091 FWER=0.9762
+Length=25 POS=1.0885 NEG=0.8961 diff=+0.1924 FWER=0.9878
+Length=11 POS=545.8142 NEG=549.1104 diff=-3.2962 FWER=0.9970
+Length=22 POS=24.2301 NEG=23.3766 diff=+0.8535 FWER=0.9982
+Length=30 POS=0.0088 NEG=0.0000 diff=+0.0088 FWER=1.0000
+Length=27 POS=0.1681 NEG=0.2273 diff=-0.0591 FWER=1.0000
+
+Results saved successfully.

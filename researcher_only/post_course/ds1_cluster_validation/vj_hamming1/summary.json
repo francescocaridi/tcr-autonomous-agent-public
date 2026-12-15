@@ -1,0 +1,9 @@
+{
+  "n_repertoires": 320,
+  "n_vj_length_groups": 11102,
+  "n_distinct_triples": 6329814,
+  "n_graph_edges": 1104958,
+  "n_components_ge2": 444681,
+  "n_candidate_families": 36822,
+  "elapsed_seconds": 70.76958441734314
+}

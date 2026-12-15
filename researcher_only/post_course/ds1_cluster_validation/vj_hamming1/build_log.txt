@@ -1,0 +1,36 @@
+=== READING ORIGINAL DISCOVERY ===
+Processed 40/320
+Processed 80/320
+Processed 120/320
+Processed 160/320
+Processed 200/320
+Processed 240/320
+Processed 280/320
+Processed 320/320
+
+=== INPUT SUMMARY ===
+V/J/length groups: 11102
+Distinct AA/V/J triples: 6329814
+
+=== BUILDING V/J-AWARE FAMILIES ===
+Groups: 2500/11102 Candidates: 3 Elapsed: 54.0s
+Groups: 6000/11102 Candidates: 352 Elapsed: 55.1s
+Groups: 7500/11102 Candidates: 1755 Elapsed: 56.2s
+Groups: 8000/11102 Candidates: 2842 Elapsed: 56.9s
+Groups: 8500/11102 Candidates: 4856 Elapsed: 57.7s
+Groups: 9000/11102 Candidates: 7517 Elapsed: 58.9s
+Groups: 9500/11102 Candidates: 11115 Elapsed: 60.4s
+Groups: 10000/11102 Candidates: 16673 Elapsed: 62.5s
+Groups: 10500/11102 Candidates: 23824 Elapsed: 65.4s
+Groups: 11000/11102 Candidates: 34213 Elapsed: 69.8s
+
+=== FINAL SUMMARY ===
+{
+  "n_repertoires": 320,
+  "n_vj_length_groups": 11102,
+  "n_distinct_triples": 6329814,
+  "n_graph_edges": 1104958,
+  "n_components_ge2": 444681,
+  "n_candidate_families": 36822,
+  "elapsed_seconds": 70.76958441734314
+}
