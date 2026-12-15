@@ -1,0 +1,44 @@
+=== FROZEN CLUSTER VERIFIED ===
+SHA256: 69e061cc4e0c47ea65bc192b6c2c9eb49b045b50d823f00a4e103d98d85397b1
+Members: 38
+Seed: CASSLALDPTKSSYEQYF
+
+=== SCANNING DS8 WITHOUT LABELS ===
+Processed 100/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=14.9s
+Processed 200/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=29.4s
+Processed 300/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=43.6s
+Processed 400/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=58.7s
+Processed 500/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=73.1s
+Processed 600/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=88.3s
+Processed 700/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=102.8s
+Processed 800/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=117.6s
+Processed 900/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=132.4s
+Processed 908/908 Exact carriers=0 Hamming-2 carriers=0 Elapsed=133.5s
+
+=== FINAL SCAN SUMMARY ===
+{
+  "n_repertoires": 908,
+  "n_total_rows": 93636523,
+  "carrier_counts": {
+    "exact": 0,
+    "exact_vj": 0,
+    "hamming1": 0,
+    "hamming2": 0,
+    "hamming2_vj": 0
+  },
+  "matching_row_counts": {
+    "exact": 0,
+    "exact_vj": 0,
+    "hamming1": 0,
+    "hamming2": 0,
+    "hamming2_vj": 0
+  },
+  "distinct_frozen_members_found": 0,
+  "distinct_hamming2_sequences_found": 0,
+  "frozen_members_found": [],
+  "elapsed_seconds": 133.46628785133362
+}
+
+=== FREEZE VERIFICATION ===
+All frozen hashes verified.
+Results saved successfully.

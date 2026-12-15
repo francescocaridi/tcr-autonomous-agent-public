@@ -1,0 +1,172 @@
+[
+  {
+    "subset": "full_discovery",
+    "model": "M1_vj",
+    "n_repertoires": 320,
+    "mean_fold_auc": 0.451171875,
+    "sd_fold_auc": 0.08164669908624407,
+    "mean_fold_ap": 0.5091029149176067,
+    "pooled_oof_auc": 0.44449218749999997,
+    "pooled_oof_ap": 0.480187606194469,
+    "selected_alphas": [
+      100,
+      100,
+      0.001,
+      100,
+      100
+    ]
+  },
+  {
+    "subset": "full_discovery",
+    "model": "M2_length",
+    "n_repertoires": 320,
+    "mean_fold_auc": 0.52890625,
+    "sd_fold_auc": 0.05118156516075576,
+    "mean_fold_ap": 0.5676137582338912,
+    "pooled_oof_auc": 0.516015625,
+    "pooled_oof_ap": 0.5168412821198782,
+    "selected_alphas": [
+      100,
+      0.001,
+      100,
+      1,
+      0.01
+    ]
+  },
+  {
+    "subset": "full_discovery",
+    "model": "M3_contiguous",
+    "n_repertoires": 320,
+    "mean_fold_auc": 0.51015625,
+    "sd_fold_auc": 0.12557014140550155,
+    "mean_fold_ap": 0.5342956165992264,
+    "pooled_oof_auc": 0.54015625,
+    "pooled_oof_ap": 0.5323172231374407,
+    "selected_alphas": [
+      0.001,
+      0.1,
+      100,
+      100,
+      0.001
+    ]
+  },
+  {
+    "subset": "full_discovery",
+    "model": "M4_gapped",
+    "n_repertoires": 320,
+    "mean_fold_auc": 0.5158203125,
+    "sd_fold_auc": 0.04696849400088252,
+    "mean_fold_ap": 0.5443187797231478,
+    "pooled_oof_auc": 0.51671875,
+    "pooled_oof_ap": 0.5174084392946338,
+    "selected_alphas": [
+      0.01,
+      100,
+      100,
+      100,
+      1
+    ]
+  },
+  {
+    "subset": "full_discovery",
+    "model": "M5_combined",
+    "n_repertoires": 320,
+    "mean_fold_auc": 0.540234375,
+    "sd_fold_auc": 0.06051300085688264,
+    "mean_fold_ap": 0.5766901914495384,
+    "pooled_oof_auc": 0.5369140625,
+    "pooled_oof_ap": 0.5265131586048535,
+    "selected_alphas": [
+      100,
+      10,
+      100,
+      100,
+      100
+    ]
+  },
+  {
+    "subset": "noncarriers",
+    "model": "M1_vj",
+    "n_repertoires": 267,
+    "mean_fold_auc": 0.5415997279952399,
+    "sd_fold_auc": 0.05457877147389195,
+    "mean_fold_ap": 0.4968638397812832,
+    "pooled_oof_auc": 0.5532122744512125,
+    "pooled_oof_ap": 0.4777720595096253,
+    "selected_alphas": [
+      10,
+      0.01,
+      10,
+      0.001,
+      100
+    ]
+  },
+  {
+    "subset": "noncarriers",
+    "model": "M2_length",
+    "n_repertoires": 267,
+    "mean_fold_auc": 0.5624990437332653,
+    "sd_fold_auc": 0.04421387596073809,
+    "mean_fold_ap": 0.5098178463926272,
+    "pooled_oof_auc": 0.5555683254798299,
+    "pooled_oof_ap": 0.4739114862028293,
+    "selected_alphas": [
+      100,
+      10,
+      100,
+      10,
+      100
+    ]
+  },
+  {
+    "subset": "noncarriers",
+    "model": "M3_contiguous",
+    "n_repertoires": 267,
+    "mean_fold_auc": 0.5387283777466105,
+    "sd_fold_auc": 0.0810358212185135,
+    "mean_fold_ap": 0.49684187517074047,
+    "pooled_oof_auc": 0.5239627629008159,
+    "pooled_oof_ap": 0.4539641137581858,
+    "selected_alphas": [
+      0.1,
+      0.001,
+      1,
+      0.1,
+      100
+    ]
+  },
+  {
+    "subset": "noncarriers",
+    "model": "M4_gapped",
+    "n_repertoires": 267,
+    "mean_fold_auc": 0.48957031748055596,
+    "sd_fold_auc": 0.038357240294699606,
+    "mean_fold_ap": 0.45015739908603314,
+    "pooled_oof_auc": 0.49270198827720957,
+    "pooled_oof_ap": 0.4138234441048869,
+    "selected_alphas": [
+      10,
+      1,
+      10,
+      0.01,
+      0.001
+    ]
+  },
+  {
+    "subset": "noncarriers",
+    "model": "M5_combined",
+    "n_repertoires": 267,
+    "mean_fold_auc": 0.5593556887245527,
+    "sd_fold_auc": 0.05868855989446415,
+    "mean_fold_ap": 0.5151882477407972,
+    "pooled_oof_auc": 0.5267210665440754,
+    "pooled_oof_ap": 0.4589640957087527,
+    "selected_alphas": [
+      0.001,
+      100,
+      100,
+      1,
+      100
+    ]
+  }
+]

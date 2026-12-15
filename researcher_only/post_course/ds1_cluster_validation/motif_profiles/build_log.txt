@@ -1,0 +1,105 @@
+=== BUILDING LABEL-FREE MOTIF PROFILES ===
+Processed 40/320 Elapsed: 5.8s
+Processed 80/320 Elapsed: 11.5s
+Processed 120/320 Elapsed: 17.1s
+Processed 160/320 Elapsed: 22.7s
+Processed 200/320 Elapsed: 28.1s
+Processed 240/320 Elapsed: 33.6s
+Processed 280/320 Elapsed: 38.9s
+Processed 320/320 Elapsed: 44.1s
+
+=== FEATURE SUMMARY ===
+contiguous {
+  "shape": [
+    320,
+    8000
+  ],
+  "observed_motifs": 7983,
+  "total_occurrences": 55022772,
+  "min_occurrences_per_repertoire": 171077,
+  "max_occurrences_per_repertoire": 172680
+}
+gapped {
+  "shape": [
+    320,
+    8000
+  ],
+  "observed_motifs": 7940,
+  "total_occurrences": 39044249,
+  "min_occurrences_per_repertoire": 121135,
+  "max_occurrences_per_repertoire": 122728
+}
+
+=== FINAL SUMMARY ===
+{
+  "n_repertoires": 320,
+  "alphabet": "ACDEFGHIKLMNPQRSTVWY",
+  "terminal_trim": 3,
+  "patterns": {
+    "contiguous": [
+      0,
+      1,
+      2
+    ],
+    "gapped": [
+      0,
+      2,
+      4
+    ]
+  },
+  "elapsed_seconds": 46.157785177230835,
+  "contiguous": {
+    "shape": [
+      320,
+      8000
+    ],
+    "observed_motifs": 7983,
+    "total_occurrences": 55022772,
+    "min_occurrences_per_repertoire": 171077,
+    "max_occurrences_per_repertoire": 172680
+  },
+  "gapped": {
+    "shape": [
+      320,
+      8000
+    ],
+    "observed_motifs": 7940,
+    "total_occurrences": 39044249,
+    "min_occurrences_per_repertoire": 121135,
+    "max_occurrences_per_repertoire": 122728
+  },
+  "distinct_vj_pairs": 712,
+  "distinct_lengths": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    29,
+    30
+  ]
+}
+
+Profiles saved successfully.

@@ -1,0 +1,13 @@
+{
+  "n_repertoires": 267,
+  "n_positive": 113,
+  "n_negative": 154,
+  "families_tested": 28436,
+  "significant_families": 0,
+  "global_min_p_adjusted": 0.437,
+  "observed_count_p_lt_001": 149,
+  "null_count_mean": 157.06503251625813,
+  "null_count_sd": 13.176933963588937,
+  "omnibus_p": 0.753,
+  "permutations": 1999
+}
