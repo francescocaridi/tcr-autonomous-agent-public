@@ -136,7 +136,8 @@ independent validation cohort.
 | [framework/](framework/) | Active multi-agent framework and shared infrastructure |
 | [background/](background/) | Biological background and scientific literature |
 | [environment/](environment/) | Runtime environment definitions |
-| [experiment_v0_1/](experiment_v0_1/) | Legacy launchers pending relocation |
+| [legacy/](legacy/README.md) | Historical experimental implementations |
+| [tests/](tests/README.md) | Framework integration and offline tests |
 | [scientific_results/](scientific_results/README.md) | Historical scientific investigation archive |
 | [researcher_only/](researcher_only/) | Researcher-side evaluation and audit documents |
 | [docs/](docs/) | Technical and scientific documentation |

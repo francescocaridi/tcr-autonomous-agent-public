@@ -11,22 +11,23 @@ case "$MODE" in
   *) echo "Usage: bash $0 [--preflight-only|--model-smoke-test]" >&2; exit 2 ;;
 esac
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1"
 MODEL="opencode/deepseek-v4.1-flash-free"
 IMAGE="tcr-opencode:2.0.18"
 RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_0_2b_deepseek_$$"
 
 INPUT="$ROOT/data/experiment_0_2_input"
-AGENT="$ROOT/../prompts/roles/tcr-scientist.md"
-PROTOCOL="$ROOT/../protocols/single_agent/experiment_0_2b_no_web.md"
-BACKGROUND="$ROOT/../background/biological_background_v1.md"
+AGENT="$REPO_ROOT/prompts/roles/tcr-scientist.md"
+PROTOCOL="$REPO_ROOT/protocols/single_agent/experiment_0_2b_no_web.md"
+BACKGROUND="$REPO_ROOT/background/biological_background_v1.md"
 LAUNCHER="${BASH_SOURCE[0]}"
 
 STAGE="$ROOT/staging/$RUN_ID"
 WORK="$ROOT/work/runs/$RUN_ID"
 RESULTS="$ROOT/results/runs/$RUN_ID"
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-SUPERVISOR="$ROOT/../framework/audit/audit_supervisor.sh"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
 PRIVATE_NET="tcr_0_2b_net_${RUN_ID}"
 PROXY_CONTAINER="tcr_0_2b_proxy_${RUN_ID}"
 PROXY_URL="http://tcr-proxy:3128"
@@ -566,7 +567,7 @@ if [[ -d "$AUDIT_DIR" ]]; then
     printf 'image=%s\n' "$IMAGE"
     printf 'agent_steps_max=30\n'
     printf 'scientific_cycles_max=5\n'
-    printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD)"
+    printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD)"
     date -u '+archived_at_utc=%Y-%m-%dT%H:%M:%SZ'
   } > "$AUDIT_DIR/run_metadata.txt"
 

@@ -2,9 +2,9 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ROOT="$(cd "$HERE/.." && pwd)"  # experiment_v0_1/multiagent_v0
-PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
-SUPERVISOR="$ROOT/../../framework/audit/audit_supervisor.sh"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+PROXY_SOURCE="$ROOT/framework/tools/provider_proxy.py"
+SUPERVISOR="$ROOT/framework/audit/audit_supervisor.sh"
 STAGER="$HERE/stage_delegation.sh"
 MODEL="opencode/deepseek-v4.1-flash-free"
 IMAGE="tcr-opencode-ma:2.0.18-rg"
@@ -22,7 +22,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" "$ROOT/../../framework/config/opencode.json"; do
+for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" "$ROOT/framework/config/opencode.json"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
 done
 

@@ -16,22 +16,23 @@ case "$PILOT_VERSION" in
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
-ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
-PROTOCOL_SOURCE="$ROOT/../../protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
+REPO_ROOT="$(cd "$HERE/../../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1/multiagent_v0"
+PROTOCOL_SOURCE="$REPO_ROOT/protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
 if [[ "$PILOT_VERSION" == v3 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v3.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v3.txt"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v2.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v1.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v1.txt"
 else
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt.txt"
 fi
 
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
-SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
-STAGER="$HERE/../../../framework/runtime/stage_scientific_pilot.sh"
+EXP_ROOT="$REPO_ROOT/experiment_v0_1"
+PROXY_SOURCE="$REPO_ROOT/framework/tools/provider_proxy.py"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
+STAGER="$REPO_ROOT/framework/runtime/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3 ]]; then
   INPUT="$EXP_ROOT/data/experiment_0_2_input"
   DATA_MOUNT="/workspace/data/benchmark_100"
@@ -711,8 +712,8 @@ echo "Claude MCP bridge: configured"
   exit 1
 }
 
-python3 "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
-cp "$HERE/../../../framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+python3 "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
+cp "$REPO_ROOT/framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
 
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
@@ -783,7 +784,7 @@ cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
 cp "$STAGE/claude_runtime/agents.json" "$AUDIT_DIR/runtime_claude_agents.json"
 cp "$STAGE/claude_runtime_settings.json" "$AUDIT_DIR/runtime_claude_settings.json"
 cp "$STAGE/claude_mcp.json" "$AUDIT_DIR/runtime_claude_mcp.json"
-cp "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
+cp "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
 cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"
@@ -800,7 +801,7 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
   printf 'mode=multiagent_scientific_pilot\nmodel=%s\nimage=%s\n' "$MODEL" "$IMAGE"
   printf 'max_wallclock_seconds=%s\n' "$MAX_RUNTIME_SECONDS"
   printf 'input_metadata_sha256=%s\n' "$(sha256sum "$INPUT/metadata.csv.gz" | cut -d' ' -f1)"
-  printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
+  printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
   printf 'producer_exit_status=%s\n' "$run_status"
   printf 'historical_results_mounted=no\nholdout_mounted=no\n'
 } > "$AUDIT_DIR/experiment_manifest.txt"

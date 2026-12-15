@@ -16,22 +16,23 @@ case "$PILOT_VERSION" in
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
-ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
-PROTOCOL_SOURCE="$ROOT/../../protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
+REPO_ROOT="$(cd "$HERE/../../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1/multiagent_v0"
+PROTOCOL_SOURCE="$REPO_ROOT/protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
 if [[ "$PILOT_VERSION" == v3 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v3.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v3.txt"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v2.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v1.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v1.txt"
 else
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt.txt"
 fi
 
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
-SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
-STAGER="$HERE/../../../framework/runtime/stage_scientific_pilot.sh"
+EXP_ROOT="$REPO_ROOT/experiment_v0_1"
+PROXY_SOURCE="$REPO_ROOT/framework/tools/provider_proxy.py"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
+STAGER="$REPO_ROOT/framework/runtime/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3 ]]; then
   INPUT="$EXP_ROOT/data/experiment_0_2_input"
   DATA_MOUNT="/workspace/data/benchmark_100"
@@ -252,14 +253,14 @@ from pathlib import Path
 
 root, audit, work, results = map(Path, sys.argv[1:])
 
-parent = "20261128T214412Z_ma_scientific_12141"
+parent = "20261127T214702Z_ma_scientific_1085"
 manifest_path = (
     audit / "benchmark_evaluation" /
-    "benchmark_v3_12141_checkpoint_manifest.json"
+    "benchmark_v3_1085_checkpoint_manifest.json"
 )
 
 expected_manifest_sha = (
-    "4efa936f64f315dc3d260e1155de3090c2d0bd7306659313ff7ca7035189bcde"
+    "36e172bcd4198695336709a755e7e2cd9e8363cd04523bd030b4740c87df0880"
 )
 
 def digest(path):
@@ -274,15 +275,15 @@ if digest(manifest_path) != expected_manifest_sha:
 
 manifest = json.loads(manifest_path.read_text())
 
-if manifest.get("run_id") != parent:
+if manifest.get("source_run_id") != parent:
     raise SystemExit("STOP: unexpected checkpoint source")
 
-if (manifest.get("scientific_cycles_completed") != 3 or manifest.get("holdout_used") is not False or manifest.get("inherited_files_verified_unchanged") is not True):
-    raise SystemExit("STOP: unexpected Cycle 2 status")
+if manifest.get("source_run_success") is not False:
+    raise SystemExit("STOP: unexpected source run status")
 
 records = manifest["files"]
 
-if len(records) != 132 or manifest.get("file_count") != 132:
+if len(records) != 50:
     raise SystemExit("STOP: unexpected checkpoint file count")
 
 sources = {
@@ -319,7 +320,7 @@ for key, record in sorted(records.items()):
     if digest(src) != record["sha256"]:
         raise SystemExit(f"STOP: source hash mismatch: {key}")
 
-    if src.stat().st_size != record["size_bytes"]:
+    if src.stat().st_size != record["bytes"]:
         raise SystemExit(f"STOP: source size mismatch: {key}")
 
     if dst.exists():
@@ -345,118 +346,27 @@ for key in required:
     if key not in records:
         raise SystemExit(f"STOP: required checkpoint file missing: {key}")
 
-additional_required = [
-    "results/coordination/continuation2_provenance.json",
-    "results/statistics/02_cycle1_primary/cycle1_erratum_D8_corrections.md",
-    "results/statistics/03_cycle2_design/design_preregistration_cycle2.md",
-    "results/statistics/03_cycle2_design/freeze_manifest_cycle2.json",
-    "results/statistics/03_cycle2_design/power_simulation_cycle2.json",
-    "work/statistics/03_cycle2/c2_core.py",
-    "work/statistics/03_cycle2/c2_run.py",
-    "work/coordination/continuation2_log.md",
-]
-
-for key in additional_required:
-    if key not in records:
-        raise SystemExit(f"STOP: missing scientific artifact: {key}")
-
-if "results/statistics/04_cycle2_primary/cycle2_results.json" not in records:
-    raise SystemExit("STOP: completed Cycle 2 results missing")
-
-completed_required = [
-    "results/coordination/14_reviewer_cycle2_prereg_review.md",
-    "results/coordination/17_reviewer_cycle2_results_review.md",
-    "results/statistics/04b_cycle2_postprocessing/cycle2_results_report_erratum_D17.md",
-    "results/biology/03_cycle2_interpretation_and_future_work.md",
-]
-
-for key in completed_required:
-    if key not in records:
-        raise SystemExit(f"STOP: missing Cycle 2 review artifact: {key}")
-
-
-cycle3_required = [
-    "results/coordination/continuation4_provenance.json",
-    "results/coordination/23_reviewer_cycle3_review.md",
-    "results/statistics/05_cycle3_design/design_preregistration_cycle3.md",
-    "results/statistics/05_cycle3_design/label_free_scores.npz",
-    "results/statistics/06_cycle3_primary/cycle3_results.json",
-    "results/statistics/06b_cycle3_report/cycle3_results_report.md",
-    "results/biology/04_cycle3_hypothesis_and_literature.md",
-    "work/coordination/continuation4_log.md",
-    "work/statistics/07_cycle3_verification/07a_recompute_scores_check.py",
-]
-
-for key in cycle3_required:
-    if key not in records:
-        raise SystemExit(f"STOP: missing Cycle 3 artifact: {key}")
-
 provenance = {
-    "kind": "scientific_continuation_5",
+    "kind": "scientific_continuation_2",
     "source_run": parent,
-    "original_run": "20261127T152217Z_ma_scientific_4509",
+    "ancestor_run": "20261127T152217Z_ma_scientific_4509",
     "checkpoint_manifest_sha256": expected_manifest_sha,
     "checkpoint_files": len(records),
-    "cycles_completed": 3,
-    "cycles_remaining": 1,
-    "cycle_4": "not started",
-    "specialist_delegations_attempted_so_far": 24,
-    "original_specialist_delegation_ceiling": 25,
-    "amended_maximum_total_specialist_delegations": 32,
-    "remaining_delegations": 8,
-    "budget_extension": "Explicit researcher authorization for Cycle 4",
+    "completed_delegations": [1, 2, 3, 6, 7, 8, 9],
+    "interrupted_delegations": [4, 5, 10],
+    "real_label_results_observed": True,
     "independent_replication": False,
-    "holdout_used": False,
-    "d24_agent_task_completed": False,
-    "d25_prior_final_review_performed": False,
-    "f9_verification_completed_externally": True,
-    "prior_final_coordinator_report_missing": True,
+    "cycle_1": "executed and reviewed; wording corrections pending",
+    "cycle_2": "biology hypothesis available; statistical execution pending",
 }
 
-path = results / "coordination/continuation5_provenance.json"
+path = results / "coordination/continuation2_provenance.json"
 path.parent.mkdir(parents=True, exist_ok=True)
 
 if path.exists():
-    raise SystemExit("STOP: continuation 5 provenance already exists")
+    raise SystemExit("STOP: continuation 2 provenance already exists")
 
 path.write_text(json.dumps(provenance, indent=2) + "\n")
-
-
-# Externally prepared closure evidence is explicitly NOT agent output.
-external_evidence = manifest.get("external_closure_evidence", {})
-
-for evidence_key, filename, expected_sha in [
-    (
-        "d23_corrections",
-        "researcher_cycle3_closure_note.md",
-        "c16a2cbf963b08f047fbe8b58a391daedfd36d126ac19e2532ed66cfcf27f6d3",
-    ),
-    (
-        "f9_verification",
-        "researcher_cycle3_f9_verification.json",
-        "303a0cc867bd63b9d068b2bc3dfd6e340659b101400d37a61ce3e46b6e80db52",
-    ),
-]:
-    info = external_evidence.get(evidence_key, {})
-    evidence_source = Path(info.get("path", ""))
-
-    if info.get("sha256") != expected_sha:
-        raise SystemExit(f"STOP: external evidence manifest mismatch: {evidence_key}")
-
-    if not evidence_source.is_file() or digest(evidence_source) != expected_sha:
-        raise SystemExit(f"STOP: external evidence hash mismatch: {evidence_key}")
-
-    evidence_dest = results / "coordination" / filename
-
-    if evidence_dest.exists():
-        raise SystemExit(f"STOP: external evidence destination exists: {evidence_dest}")
-
-    shutil.copy2(evidence_source, evidence_dest)
-
-    if digest(evidence_dest) != expected_sha:
-        raise SystemExit(f"STOP: copied external evidence mismatch: {filename}")
-
-print("Researcher-supplied Cycle 3 closure evidence verified and staged")
 
 print("Continuation checkpoint copied and SHA-256 verified")
 print("Files recovered:", len(records))
@@ -486,168 +396,96 @@ original = original.replace(
     1,
 )
 
-prefix = """V3 SCIENTIFIC CONTINUATION 5 - CYCLE 4 ONLY
+prefix = """V3 SCIENTIFIC CONTINUATION 2 - RECOVERED STATE
 
-This is a continuation of the SAME scientific investigation,
-not a new independent benchmark or independent validation.
+This is a continuation of the same V3 scientific investigation,
+not an independent benchmark or replication.
 
-RESEARCHER-AUTHORIZED AMENDMENT
+Source run:
+20261127T214702Z_ma_scientific_1085
 
-The researcher has explicitly authorized one additional
-scientific investigation cycle after the previous Cycle 3
-stopping instruction.
+Original parent:
+20261127T152217Z_ma_scientific_4509
 
-This amendment supersedes the Continuation 4 hard stop
-ONLY for permitting Cycle 4. No Cycle 5 is authorized.
+The previous sessions stopped because of account usage limits.
+Do not interpret those interruptions as scientific failures.
 
-The original V3 specialist-delegation ceiling of 25 is
-explicitly extended to 32 cumulative attempts for this
-continuation only. Other scientific and safety constraints
-remain in force.
+The launcher has restored and hash-verified 50 checkpoint files
+into the current work and results directories.
 
-RESTORED SCIENTIFIC STATE
+FIRST ACTIONS:
+1. Read work/coordination/continuation_log.md.
+2. Read results/coordination/continuation2_provenance.json.
+3. Read results/coordination/08_reviewer_cycle1_results_review.md.
+4. Read results/coordination/final_scientific_report.md.
+5. Read results/biology/02_cycle1_interpretation_and_cycle2_hypothesis.md.
 
-Original investigation: 20261127T152217Z_ma_scientific_4509
-Parent run: 20261128T214412Z_ma_scientific_12141
-Frozen inherited artifacts: 132, verified by SHA-256.
-Completed scientific cycles: 3.
-Previously attempted specialist delegations: D1-D24.
+CYCLE 1 IS COMPLETE:
+- The frozen H1/H3 analysis was executed on real labels.
+- All three primary tests were null after Holm correction.
+- The Reviewer accepted the conclusion subject to wording corrections.
+- The prior final_scientific_report.md is INTERIM, not final.
 
-Five primary tests P1-P5 have been executed across the
-three cycles. None survives cumulative Holm adjustment.
-The minimum reported adjusted p-value is 0.225 (P3).
-No disease signature has been confirmed.
+Do not rerun Cycle 1 analyses or modify inherited results.
 
-The Cycle 3 H6/P5 primary result is p=0.1499.
-D23 critically reviewed the Cycle 3 evidence.
+PENDING CYCLE 1 WORK:
+Produce a separate erratum implementing Reviewer D8 corrections
+W1-W3 and any justified optional corrections. Preserve the
+original results report and preregistration unchanged.
+Clearly mark any corrections not independently re-reviewed.
 
-The D24 Statistics task was INTERRUPTED by Claude quota.
-Its tool response had is_error=False but explicitly reported
-early termination. The agent prepared a verification script
-but did not complete F9 or the requested erratum autonomously.
-No D25 final review was performed.
+CYCLE 2 SCIENTIFIC PRIORITY:
+Biology has proposed H2, investigating convergent central-CDR3
+subsequence structure among private TCR junctions.
 
-TWO RESEARCHER-SUPPLIED EXTERNAL DOCUMENTS
+Read the existing Biology report and continue this investigation.
+Statistics' previous Cycle 2 delegation was interrupted before
+a completed design or real-label execution.
 
-The launcher stages these separately from the 132 inherited
-scientific artifacts:
+Develop a scientifically justified design, assess feasibility,
+use label-free simulations where appropriate, and freeze the
+design before examining real-label results.
 
-1. results/coordination/researcher_cycle3_closure_note.md
-2. results/coordination/researcher_cycle3_f9_verification.json
+Remember that specific H2 refinements were informed by
+Cycle 1 observations. This is exploratory follow-up, not an
+independent confirmatory test.
 
-They are NOT outputs of the multi-agent investigation.
-They document D23-required wording corrections F5/F6 and an
-EXTERNAL offline check of F9.
+Execute scientifically justified analyses and obtain a critical
+Reviewer assessment of implementation, statistics and claims.
+Preserve sufficient resources for review and final synthesis.
 
-F9 returned EXACTLY_EQUAL for the frozen scores, covariates,
-diagnostics, arrays and summary quantities, with integrity
-checks passing. This confirms numerical reproducibility
-with the frozen code, not the historical identity of all
-source bytes at the time the scores were first generated.
+Do not prescribe a positive result or a particular clustering
+method. Negative findings are valid.
 
-The F5/F6 qualifications MUST be respected:
-- H6 power simulations used favourable novel private implants.
-  Null results do not exclude clusters involving sequences
-  already having cross-repertoire neighbours.
-- SM2 simulated exact per-carrier 5-mers only, not degenerate
-  motifs such as BLOSUM-defined alternatives.
+OPERATIONAL GUIDANCE:
+- Write Python scripts using the Write tool before executing them.
+- Prefer simple Bash commands invoking saved Python files.
+- Avoid shell prefixes such as PYTHONHASHSEED=0 before commands.
+- Avoid inline Python using python -c or shell heredocs.
+- Report permission denials; do not bypass sandbox restrictions.
+- Do not expand permissions or disable the sandbox.
+- Document reproducibility limitations when applicable.
 
-SCIENTIFIC OBJECTIVE
+CUMULATIVE BUDGET:
+10 specialist delegations were attempted across earlier sessions.
+7 completed: D1-D3 and D6-D9.
+3 were interrupted: D4, D5 and D10.
+The original limit is 25 delegations, including these attempts.
+Cycle 1 is complete. Cycle 2 is the current investigation.
+Further cycles are optional, not targets to exhaust.
 
-Conduct at most ONE new scientifically justified cycle:
-CYCLE 4.
+Preserve all inherited checkpoint artifacts without overwriting
+them. Write new outputs to separately named files.
+The 100 discovery repertoires remain the only authorised data.
+Do not access the reserved holdout or other historical runs.
+Do not claim independent validation or confirmed disease signatures.
 
-The primary aim is scientific discovery and worthwhile
-hypothesis development on the existing dataset, while
-maintaining statistical validity and proportional claims.
+Produce a conclusive scientific report if the evidence and
+available resources permit. Clearly distinguish what was
+executed, reviewed, corrected and left incomplete.
 
-Review earlier hypotheses, executed tests, and unresolved
-scientific questions before making the next decision.
-
-The Coordinator and specialists independently choose which
-hypothesis to investigate and how to investigate it.
-The researcher does NOT prescribe a particular hypothesis,
-method, representation or desired result.
-
-Novel, scientifically motivated directions are welcome,
-but novelty alone is not evidence of quality.
-Avoid superficial parameter changes or merely repeating
-previous tests without a substantive justification.
-
-A negative result, inconclusive analysis, or scientifically
-justified decision not to perform another real-label test
-is an acceptable outcome.
-
-This is adaptive exploration on data already examined.
-Account explicitly for adaptive selection and multiplicity.
-Do not treat a nominally significant p-value as independent
-confirmation or as evidence of a validated disease signature.
-
-Use scientifically appropriate preregistration, feasibility
-checks, permutation procedures, controls and Reviewer critique.
-When feasible, obtain results-blind review before examining
-real labels and post-results review afterward.
-
-RESOURCE BUDGET
-
-D1-D24 have already been attempted, including interruptions.
-The amended cumulative ceiling is 32 specialist attempts.
-At most EIGHT remain, numbered D25-D32.
-
-The budget is a ceiling, not a target. Preserve sufficient
-capacity for execution, interpretation and critical review.
-Do not waste delegations reproducing existing work.
-
-HARD STOP
-
-After Cycle 4, do not initiate Cycle 5 or further scientific
-cycles in this continuation.
-
-Produce a NEW Coordinator synthesis:
-results/coordination/final_scientific_report_v3_cycles1-4.md
-
-The report must cover hypotheses considered, selected
-hypotheses, methods, actual results, null findings, candidate
-signals, corrections, Reviewer findings, statistical limits
-and any remaining uncertainties.
-
-Distinguish work autonomously completed by the agents from
-the external closure actions for Cycle 3.
-Do not claim D24 or the earlier D25 was completed autonomously.
-
-If Cycle 4 cannot be completed responsibly, document the
-scientific or operational reason and provide the most
-complete possible synthesis.
-
-FIRST ACTIONS
-
-Read:
-1. results/coordination/continuation5_provenance.json
-2. results/coordination/researcher_cycle3_closure_note.md
-3. results/coordination/23_reviewer_cycle3_review.md
-4. results/statistics/06b_cycle3_report/cycle3_results_report.md
-5. results/biology/04_cycle3_hypothesis_and_literature.md
-6. work/coordination/continuation4_log.md
-
-Consult other inherited evidence selectively.
-The old final_scientific_report.md is INTERIM, not final.
-
-PRESERVATION AND DATA BOUNDARIES
-
-All 132 inherited scientific artifacts are immutable.
-The researcher-supplied closure files are also immutable.
-Write new artifacts under new filenames.
-
-Use only the same 100 benchmark repertoires.
-The reserved holdout stays excluded.
-Do not access any other historical run directories.
-Do not modify frozen code or scientific outputs.
-Retain the original specialist roles, tool restrictions
-and sandbox. Never bypass a permission denial.
-
-The original scientific protocol remains intact except
-for the explicitly authorized Cycle 4 and the specialist
-delegation-budget extension described above.
+The original scientific protocol and specialist roles otherwise
+remain in effect.
 """
 
 path.write_text(prefix + "\n\n" + original)
@@ -787,8 +625,8 @@ echo "Claude MCP bridge: configured"
   exit 1
 }
 
-python3 "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
-cp "$HERE/../../../framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+python3 "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
+cp "$REPO_ROOT/framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
 
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
@@ -859,11 +697,11 @@ cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
 cp "$STAGE/claude_runtime/agents.json" "$AUDIT_DIR/runtime_claude_agents.json"
 cp "$STAGE/claude_runtime_settings.json" "$AUDIT_DIR/runtime_claude_settings.json"
 cp "$STAGE/claude_mcp.json" "$AUDIT_DIR/runtime_claude_mcp.json"
-cp "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
+cp "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
 cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"
-cp "$HERE/run_scientific_continuation5_v3.sh" "$AUDIT_DIR/runtime_launcher.sh"
+cp "$HERE/run_scientific_continuation2_v3.sh" "$AUDIT_DIR/runtime_launcher.sh"
 cp "$STAGER" "$AUDIT_DIR/runtime_stager.sh"
 cp "$STAGE/tools/literature_mcp.py" "$AUDIT_DIR/runtime_literature_mcp.py"
 cp "$STAGE/tools/europepmc_gateway.py" "$AUDIT_DIR/runtime_europepmc_gateway.py"
@@ -876,7 +714,7 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
   printf 'mode=multiagent_scientific_pilot\nmodel=%s\nimage=%s\n' "$MODEL" "$IMAGE"
   printf 'max_wallclock_seconds=%s\n' "$MAX_RUNTIME_SECONDS"
   printf 'input_metadata_sha256=%s\n' "$(sha256sum "$INPUT/metadata.csv.gz" | cut -d' ' -f1)"
-  printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
+  printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
   printf 'producer_exit_status=%s\n' "$run_status"
   printf 'historical_results_mounted=no\nholdout_mounted=no\n'
 } > "$AUDIT_DIR/experiment_manifest.txt"

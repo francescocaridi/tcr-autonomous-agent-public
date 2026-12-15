@@ -8,7 +8,8 @@ set -euo pipefail
 # Does not start a scientific agent run.
 # ============================================================
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1"
 EXP="${1:-}"
 
 case "$EXP" in
@@ -35,9 +36,9 @@ esac
 
 # All conditions use the same verified subset without duplicating data.
 INPUT="$ROOT/data/experiment_0_1_input"
-AGENT="$ROOT/../prompts/roles/tcr-scientist.md"
-BACKGROUND="$ROOT/../background/biological_background_v1.md"
-PROTOCOL_FILE="$ROOT/../protocols/single_agent/$PROTOCOL"
+AGENT="$REPO_ROOT/prompts/roles/tcr-scientist.md"
+BACKGROUND="$REPO_ROOT/background/biological_background_v1.md"
+PROTOCOL_FILE="$REPO_ROOT/protocols/single_agent/$PROTOCOL"
 
 for file in "$INPUT/metadata.csv.gz" "$AGENT" "$BACKGROUND" "$PROTOCOL_FILE"; do
   if [[ ! -f "$file" ]]; then

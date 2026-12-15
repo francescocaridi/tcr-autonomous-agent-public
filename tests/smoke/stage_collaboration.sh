@@ -2,8 +2,7 @@
 set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-ROOT="$(cd "$HERE/.." && pwd)"
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 STAGE="${1:?Provide a staging directory}"
 
 # Reuse the existing, validated staging procedure.
@@ -11,18 +10,18 @@ bash "$HERE/stage_delegation.sh" "$STAGE"
 
 mkdir -p "$STAGE/tools" "$STAGE/background"
 
-cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT/framework/config/opencode.json" "$STAGE/opencode.json"
 
-cp "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt" \
+cp "$ROOT/prompts/smoke_tests/collaboration_prompt.txt" \
    "$STAGE/collaboration_prompt.txt"
 
-cp "$EXP_ROOT/../background/biological_background_v1.md" \
+cp "$ROOT/background/biological_background_v1.md" \
    "$STAGE/background/biological_background_v1.md"
 
-cp "$EXP_ROOT/../framework/tools/literature/literature_mcp.py" \
+cp "$ROOT/framework/tools/literature/literature_mcp.py" \
    "$STAGE/tools/literature_mcp.py"
 
-cp "$EXP_ROOT/../framework/tools/literature/europepmc_gateway.py" \
+cp "$ROOT/framework/tools/literature/europepmc_gateway.py" \
    "$STAGE/tools/europepmc_gateway.py"
 
 python3 - "$STAGE" <<'PY'

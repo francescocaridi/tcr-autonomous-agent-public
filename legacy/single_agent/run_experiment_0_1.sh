@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT="/home/francesco/tcr_opencode/experiment_v0_1"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1"
 
 /usr/bin/docker run --rm \
   --network none \

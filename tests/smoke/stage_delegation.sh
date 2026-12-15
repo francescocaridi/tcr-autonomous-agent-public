@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
 STAGE="${1:?Provide a temporary staging directory}"
 
 if [[ -d "$STAGE" ]] && [[ -n "$(ls -A "$STAGE")" ]]; then
@@ -11,10 +11,10 @@ fi
 
 mkdir -p "$STAGE/.opencode/agents"
 
-cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
-cp "$ROOT"/../../prompts/roles/tcr-ma-*.md \
+cp "$ROOT/framework/config/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT"/prompts/roles/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
-cp "$ROOT/../../prompts/smoke_tests/delegation_prompt.txt" \
+cp "$ROOT/prompts/smoke_tests/delegation_prompt.txt" \
    "$STAGE/delegation_prompt.txt"
 
 python3 - "$STAGE" <<'PY'

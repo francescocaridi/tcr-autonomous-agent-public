@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1/multiagent_v0"
+EXP_ROOT="$REPO_ROOT/experiment_v0_1"
 STAGE="$(mktemp -d /tmp/tcr-ma-stage.XXXXXX)"
 
 trap 'rm -rf "$STAGE"' EXIT
@@ -19,7 +20,7 @@ mkdir -p \
   "$STAGE/results/biology" \
   "$STAGE/results/statistics"
 
-cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
+cp "$REPO_ROOT/framework/config/opencode.json" "$STAGE/opencode.json"
 
 for name in \
   tcr-ma-coordinator \
@@ -28,20 +29,20 @@ for name in \
   tcr-ma-reviewer
 do
   cp \
-    "$ROOT/../../prompts/roles/$name.md" \
+    "$REPO_ROOT/prompts/roles/$name.md" \
     "$STAGE/.opencode/agents/$name.md"
 done
 
 cp \
-  "$ROOT/../../protocols/multi_agent/multiagent_pilot_v0.md" \
+  "$REPO_ROOT/protocols/multi_agent/multiagent_pilot_v0.md" \
   "$STAGE/protocols/multiagent_pilot_v0.md"
 
 cp \
-  "$EXP_ROOT/../background/biological_background_v1.md" \
+  "$REPO_ROOT/background/biological_background_v1.md" \
   "$STAGE/background/biological_background_v1.md"
 
 cp \
-  "$EXP_ROOT/../framework/tools/literature/literature_mcp.py" \
+  "$REPO_ROOT/framework/tools/literature/literature_mcp.py" \
   "$STAGE/tools/literature_mcp.py"
 
 echo "=== STAGED RUNTIME ==="

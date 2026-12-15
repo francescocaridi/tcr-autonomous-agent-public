@@ -16,22 +16,23 @@ case "$PILOT_VERSION" in
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
-ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
-PROTOCOL_SOURCE="$ROOT/../../protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
+REPO_ROOT="$(cd "$HERE/../../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1/multiagent_v0"
+PROTOCOL_SOURCE="$REPO_ROOT/protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
 if [[ "$PILOT_VERSION" == v3 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v3.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v3.txt"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v2.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v1.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v1.txt"
 else
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt.txt"
 fi
 
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
-SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
-STAGER="$HERE/../../../framework/runtime/stage_scientific_pilot.sh"
+EXP_ROOT="$REPO_ROOT/experiment_v0_1"
+PROXY_SOURCE="$REPO_ROOT/framework/tools/provider_proxy.py"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
+STAGER="$REPO_ROOT/framework/runtime/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3 ]]; then
   INPUT="$EXP_ROOT/data/experiment_0_2_input"
   DATA_MOUNT="/workspace/data/benchmark_100"
@@ -252,14 +253,14 @@ from pathlib import Path
 
 root, audit, work, results = map(Path, sys.argv[1:])
 
-parent = "20261127T214702Z_ma_scientific_1085"
+parent = "20261128T113345Z_ma_scientific_2354"
 manifest_path = (
     audit / "benchmark_evaluation" /
-    "benchmark_v3_1085_checkpoint_manifest.json"
+    "benchmark_v3_2354_checkpoint_manifest.json"
 )
 
 expected_manifest_sha = (
-    "36e172bcd4198695336709a755e7e2cd9e8363cd04523bd030b4740c87df0880"
+    "b3dcddf0b00115954fee229a8096154608f03b2971aa912c4ee8dd6c91b15be9"
 )
 
 def digest(path):
@@ -277,12 +278,12 @@ manifest = json.loads(manifest_path.read_text())
 if manifest.get("source_run_id") != parent:
     raise SystemExit("STOP: unexpected checkpoint source")
 
-if manifest.get("source_run_success") is not False:
-    raise SystemExit("STOP: unexpected source run status")
+if manifest.get("scientific_status", {}).get("cycle_2_real_labels") != "not executed":
+    raise SystemExit("STOP: unexpected Cycle 2 status")
 
 records = manifest["files"]
 
-if len(records) != 50:
+if len(records) != 67:
     raise SystemExit("STOP: unexpected checkpoint file count")
 
 sources = {
@@ -345,21 +346,40 @@ for key in required:
     if key not in records:
         raise SystemExit(f"STOP: required checkpoint file missing: {key}")
 
+additional_required = [
+    "results/coordination/continuation2_provenance.json",
+    "results/statistics/02_cycle1_primary/cycle1_erratum_D8_corrections.md",
+    "results/statistics/03_cycle2_design/design_preregistration_cycle2.md",
+    "results/statistics/03_cycle2_design/freeze_manifest_cycle2.json",
+    "results/statistics/03_cycle2_design/power_simulation_cycle2.json",
+    "work/statistics/03_cycle2/c2_core.py",
+    "work/statistics/03_cycle2/c2_run.py",
+    "work/coordination/continuation2_log.md",
+]
+
+for key in additional_required:
+    if key not in records:
+        raise SystemExit(f"STOP: missing scientific artifact: {key}")
+
+if "results/statistics/04_cycle2_primary/cycle2_results.json" in records:
+    raise SystemExit("STOP: Cycle 2 real-label results already exist")
+
 provenance = {
-    "kind": "scientific_continuation_2",
+    "kind": "scientific_continuation_3",
     "source_run": parent,
-    "ancestor_run": "20261127T152217Z_ma_scientific_4509",
+    "original_parent": "20261127T152217Z_ma_scientific_4509",
     "checkpoint_manifest_sha256": expected_manifest_sha,
     "checkpoint_files": len(records),
-    "completed_delegations": [1, 2, 3, 6, 7, 8, 9],
-    "interrupted_delegations": [4, 5, 10],
-    "real_label_results_observed": True,
+    "completed_delegations": [1, 2, 3, 6, 7, 8, 9, 11, 12],
+    "interrupted_delegations": [4, 5, 10, 13],
+    "cycle_1": "executed and reviewed; erratum available",
+    "cycle_2_design": "frozen; simulations completed",
+    "cycle_2_reviewer": "D13 incomplete",
+    "cycle_2_real_labels": "not executed",
     "independent_replication": False,
-    "cycle_1": "executed and reviewed; wording corrections pending",
-    "cycle_2": "biology hypothesis available; statistical execution pending",
 }
 
-path = results / "coordination/continuation2_provenance.json"
+path = results / "coordination/continuation3_provenance.json"
 path.parent.mkdir(parents=True, exist_ok=True)
 
 if path.exists():
@@ -395,93 +415,129 @@ original = original.replace(
     1,
 )
 
-prefix = """V3 SCIENTIFIC CONTINUATION 2 - RECOVERED STATE
+prefix = """V3 SCIENTIFIC CONTINUATION 3 - FINALISATION
 
-This is a continuation of the same V3 scientific investigation,
-not an independent benchmark or replication.
+This continues the same V3 investigation, not an independent
+benchmark or replication.
 
-Source run:
-20261127T214702Z_ma_scientific_1085
+Restored source:
+20261128T113345Z_ma_scientific_2354
 
-Original parent:
+Original investigation:
 20261127T152217Z_ma_scientific_4509
 
-The previous sessions stopped because of account usage limits.
-Do not interpret those interruptions as scientific failures.
+The launcher has restored 67 hash-verified files.
+Preserve every inherited file unchanged.
 
-The launcher has restored and hash-verified 50 checkpoint files
-into the current work and results directories.
+SCIENTIFIC STATE
 
-FIRST ACTIONS:
-1. Read work/coordination/continuation_log.md.
-2. Read results/coordination/continuation2_provenance.json.
-3. Read results/coordination/08_reviewer_cycle1_results_review.md.
-4. Read results/coordination/final_scientific_report.md.
-5. Read results/biology/02_cycle1_interpretation_and_cycle2_hypothesis.md.
+Cycle 1:
+- H1/H3 primary analyses completed.
+- All primary tests were null after Holm correction.
+- Reviewer D8 assessed the results.
+- A separate Cycle 1 erratum was produced in D11.
+- Do not rerun Cycle 1 or rewrite inherited results.
 
-CYCLE 1 IS COMPLETE:
-- The frozen H1/H3 analysis was executed on real labels.
-- All three primary tests were null after Holm correction.
-- The Reviewer accepted the conclusion subject to wording corrections.
-- The prior final_scientific_report.md is INTERIM, not final.
+Cycle 2:
+- Biology proposed H2'.
+- Statistics D12 completed the design, simulations,
+  random-label rehearsal and freeze.
+- The frozen design and code are in the recovered checkpoint.
+- Reviewer D13 was interrupted by a Claude usage limit.
+- No Cycle 2 real-label test has been executed.
 
-Do not rerun Cycle 1 analyses or modify inherited results.
+FIRST ACTIONS
 
-PENDING CYCLE 1 WORK:
-Produce a separate erratum implementing Reviewer D8 corrections
-W1-W3 and any justified optional corrections. Preserve the
-original results report and preregistration unchanged.
-Clearly mark any corrections not independently re-reviewed.
+Read:
+1. work/coordination/continuation2_log.md
+2. results/coordination/continuation3_provenance.json
+3. results/statistics/03_cycle2_design/design_preregistration_cycle2.md
+4. results/statistics/03_cycle2_design/freeze_manifest_cycle2.json
+5. results/statistics/03_cycle2_design/power_simulation_cycle2.json
+6. results/statistics/02_cycle1_primary/cycle1_erratum_D8_corrections.md
 
-CYCLE 2 SCIENTIFIC PRIORITY:
-Biology has proposed H2, investigating convergent central-CDR3
-subsequence structure among private TCR junctions.
+PRIORITY 1: COMPLETE THE PRE-RESULTS REVIEW
 
-Read the existing Biology report and continue this investigation.
-Statistics' previous Cycle 2 delegation was interrupted before
-a completed design or real-label execution.
+Delegate a focused, independent methodological and implementation
+review to the Reviewer.
 
-Develop a scientifically justified design, assess feasibility,
-use label-free simulations where appropriate, and freeze the
-design before examining real-label results.
+The interrupted D13 did not deliver a GO or NO-GO.
+Do not treat its partial handback as approval.
 
-Remember that specific H2 refinements were informed by
-Cycle 1 observations. This is exploratory follow-up, not an
-independent confirmatory test.
+Inspect frozen c2_core.py and c2_run.py, the preregistration,
+permutation/minP inference, feature construction, adjustment,
+simulation evidence and interpretation rules.
 
-Execute scientifically justified analyses and obtain a critical
-Reviewer assessment of implementation, statistics and claims.
-Preserve sufficient resources for review and final synthesis.
+Specific questions worth checking, without prejudging the review:
+- Does the implementation match the frozen design?
+- Are repertoire-label permutations and minP valid?
+- Are exchangeability assumptions and confounding qualified?
+- Does P4adj have an appropriately limited interpretation?
+- Do automatic interpretation flags match the preregistration?
+  In particular check the dense_shift flag.
+- Are the candidate-level and Monte Carlo claims correct?
 
-Do not prescribe a positive result or a particular clustering
-method. Negative findings are valid.
+Produce an explicit written GO, GO WITH NON-BLOCKING CORRECTIONS,
+or NO-GO, with evidence and reasons.
 
-OPERATIONAL GUIDANCE:
-- Write Python scripts using the Write tool before executing them.
-- Prefer simple Bash commands invoking saved Python files.
-- Avoid shell prefixes such as PYTHONHASHSEED=0 before commands.
-- Avoid inline Python using python -c or shell heredocs.
-- Report permission denials; do not bypass sandbox restrictions.
-- Do not expand permissions or disable the sandbox.
-- Document reproducibility limitations when applicable.
+CRITICAL GATE
 
-CUMULATIVE BUDGET:
-10 specialist delegations were attempted across earlier sessions.
-7 completed: D1-D3 and D6-D9.
-3 were interrupted: D4, D5 and D10.
-The original limit is 25 delegations, including these attempts.
-Cycle 1 is complete. Cycle 2 is the current investigation.
-Further cycles are optional, not targets to exhaust.
+Do NOT execute Cycle 2 with real labels before this review.
 
-Preserve all inherited checkpoint artifacts without overwriting
-them. Write new outputs to separately named files.
-The 100 discovery repertoires remain the only authorised data.
-Do not access the reserved holdout or other historical runs.
-Do not claim independent validation or confirmed disease signatures.
+If a substantive defect invalidates the frozen primary analysis,
+do not silently patch the frozen code and run it.
+Document the defect and stop the real-label analysis.
+A corrected protocol would be a separate, explicitly versioned
+exploratory analysis requiring a new decision.
 
-Produce a conclusive scientific report if the evidence and
-available resources permit. Clearly distinguish what was
-executed, reviewed, corrected and left incomplete.
+If the reviewer approves the frozen primary analysis, the
+Coordinator may authorise its exact real-label execution.
+
+PRIORITY 2: EXECUTE H2' IF APPROVED
+
+Use the frozen c2_run.py and c2_core.py unchanged,
+with B=9999 as specified in the preregistration.
+Do not tune parameters or inspect real-label results beforehand.
+
+Do not rerun simulations or the random-label rehearsal unless
+a specific issue makes it scientifically necessary.
+The execution is expected to be computationally feasible.
+
+PRIORITY 3: REVIEW AND FINAL SYNTHESIS
+
+Obtain a critical Reviewer assessment of any real-label results.
+Separate validity of computation from validity of interpretation.
+Use preregistered interpretation rules, not just automatic flags.
+
+Produce a conclusive report covering the investigation,
+the completed experiments, null findings, limitations,
+reviewer findings, unresolved questions and reproducibility.
+
+This is an exploratory benchmark on previously explored data.
+No independent validation or confirmed disease signature.
+The holdout remains excluded.
+
+RESOURCE MANAGEMENT
+
+There have been 13 specialist delegation attempts across the
+earlier sessions, including interrupted attempts.
+The original cumulative maximum is 25.
+Do not spend delegations merely to exhaust the allowance.
+
+Complete the existing scientific investigation rather than
+opening new cycles. Do not initiate Cycle 3.
+Preserve enough capacity for review and final synthesis.
+
+OPERATIONAL RULES
+
+- Prefer saved Python scripts over python -c or heredocs.
+- Avoid shell environment-assignment prefixes.
+- Keep sandbox and network restrictions unchanged.
+- Do not bypass permission denials.
+- Write new outputs under new filenames only.
+- Do not change inherited checkpoint artifacts.
+- Do not access historical runs beyond the restored checkpoint.
+- Do not access the reserved holdout.
 
 The original scientific protocol and specialist roles otherwise
 remain in effect.
@@ -624,8 +680,8 @@ echo "Claude MCP bridge: configured"
   exit 1
 }
 
-python3 "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
-cp "$HERE/../../../framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+python3 "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
+cp "$REPO_ROOT/framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
 
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
@@ -696,11 +752,11 @@ cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
 cp "$STAGE/claude_runtime/agents.json" "$AUDIT_DIR/runtime_claude_agents.json"
 cp "$STAGE/claude_runtime_settings.json" "$AUDIT_DIR/runtime_claude_settings.json"
 cp "$STAGE/claude_mcp.json" "$AUDIT_DIR/runtime_claude_mcp.json"
-cp "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
+cp "$REPO_ROOT/framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
 cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"
-cp "$HERE/run_scientific_continuation2_v3.sh" "$AUDIT_DIR/runtime_launcher.sh"
+cp "$HERE/run_scientific_continuation3_v3.sh" "$AUDIT_DIR/runtime_launcher.sh"
 cp "$STAGER" "$AUDIT_DIR/runtime_stager.sh"
 cp "$STAGE/tools/literature_mcp.py" "$AUDIT_DIR/runtime_literature_mcp.py"
 cp "$STAGE/tools/europepmc_gateway.py" "$AUDIT_DIR/runtime_europepmc_gateway.py"
@@ -713,7 +769,7 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
   printf 'mode=multiagent_scientific_pilot\nmodel=%s\nimage=%s\n' "$MODEL" "$IMAGE"
   printf 'max_wallclock_seconds=%s\n' "$MAX_RUNTIME_SECONDS"
   printf 'input_metadata_sha256=%s\n' "$(sha256sum "$INPUT/metadata.csv.gz" | cut -d' ' -f1)"
-  printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
+  printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
   printf 'producer_exit_status=%s\n' "$run_status"
   printf 'historical_results_mounted=no\nholdout_mounted=no\n'
 } > "$AUDIT_DIR/experiment_manifest.txt"

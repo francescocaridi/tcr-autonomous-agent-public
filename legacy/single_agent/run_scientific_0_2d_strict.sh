@@ -1,37 +1,36 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Experiment 0.2C: mandatory local literature plus controlled web retrieval.
+# Scientific discovery pilot: Experiment 0.2D, no scientific web retrieval.
 # Derived from the working Experiment 0.2A launcher; originals unchanged.
 # Strict mode: agent in an internal Docker network; allowlisted CONNECT proxy.
 
 MODE="${1:-run}"
 case "$MODE" in
-  run|--preflight-only|--model-smoke-test|--literature-smoke-test) ;;
-  *) echo "Usage: bash $0 [--preflight-only|--model-smoke-test|--literature-smoke-test]" >&2; exit 2 ;;
+  run|--preflight-only|--model-smoke-test) ;;
+  *) echo "Usage: bash $0 [--preflight-only|--model-smoke-test]" >&2; exit 2 ;;
 esac
 
-ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
+REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/../.." && pwd)"
+ROOT="$REPO_ROOT/experiment_v0_1"
 MODEL="opencode/deepseek-v4.1-flash-free"
 IMAGE="tcr-opencode:2.0.18"
-RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_0_2c_deepseek_$$"
+RUN_ID="$(date -u +%Y%m%dT%H%M%SZ)_0_2d_deepseek_$$"
 
 INPUT="$ROOT/data/experiment_0_2_input"
-AGENT="$ROOT/../prompts/roles/tcr-scientist.md"
-PROTOCOL="$ROOT/../protocols/single_agent/experiment_0_2c_local_plus_web.md"
-BACKGROUND="$ROOT/../background/biological_background_v1.md"
-CORPUS="$ROOT/../background/literature_v1"
-WEB_INFRA="$ROOT/../framework/tools/literature"
+AGENT="$REPO_ROOT/prompts/roles/tcr-scientist.md"
+PROTOCOL="$REPO_ROOT/protocols/single_agent/experiment_0_2d_local_literature.md"
+BACKGROUND="$REPO_ROOT/background/biological_background_v1.md"
+CORPUS="$REPO_ROOT/background/literature_v1"
 LAUNCHER="${BASH_SOURCE[0]}"
 
 STAGE="$ROOT/staging/$RUN_ID"
 WORK="$ROOT/work/runs/$RUN_ID"
 RESULTS="$ROOT/results/runs/$RUN_ID"
 AUDIT_ROOT="${TCR_AUDIT_ROOT:-$HOME/tcr_opencode_audit}"
-SUPERVISOR="$ROOT/../framework/audit/audit_supervisor.sh"
-PRIVATE_NET="tcr_0_2c_net_${RUN_ID}"
-PROXY_CONTAINER="tcr_0_2c_proxy_${RUN_ID}"
-GATEWAY_CONTAINER="tcr_0_2c_gateway_${RUN_ID}"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
+PRIVATE_NET="tcr_0_2d_net_${RUN_ID}"
+PROXY_CONTAINER="tcr_0_2d_proxy_${RUN_ID}"
 PROXY_URL="http://tcr-proxy:3128"
 PROXY_ALLOWED_HOSTS="opencode.ai,models.dev"
 # This is read by the host only. Never mount the original OpenCode database
@@ -41,7 +40,6 @@ MODEL_STATE=""
 CATALOG_SHA256=""
 
 cleanup() {
-  docker rm -f "$GATEWAY_CONTAINER" >/dev/null 2>&1 || true
   docker rm -f "$PROXY_CONTAINER" >/dev/null 2>&1 || true
   docker network rm "$PRIVATE_NET" >/dev/null 2>&1 || true
   rm -rf -- "$STAGE"
@@ -57,8 +55,6 @@ for file in \
   "$BACKGROUND" \
   "$CORPUS/README.md" \
   "$CORPUS/manifest.json" \
-  "$WEB_INFRA/literature_mcp.py" \
-  "$WEB_INFRA/europepmc_gateway.py" \
   "$SUPERVISOR"; do
   if [[ ! -f "$file" ]]; then
     echo "Missing required file: $file" >&2
@@ -75,40 +71,14 @@ mkdir -p \
   "$STAGE/results"
 
 if [[ "$MODE" == run ]]; then
-  mkdir -p "$WORK/experiment_0_2c" "$RESULTS/experiment_0_2c"
+  mkdir -p "$WORK/experiment_0_2d" "$RESULTS/experiment_0_2d"
 fi
 
 trap cleanup EXIT
 
 cp "$AGENT" "$STAGE/.opencode/agents/tcr-scientist.md"
-cp "$PROTOCOL" "$STAGE/protocols/experiment_0_2c_local_plus_web.md"
+cp "$PROTOCOL" "$STAGE/protocols/experiment_0_2d_local_literature.md"
 cp "$BACKGROUND" "$STAGE/background/biological_background_v1.md"
-
-# Approved literature MCP configuration, isolated from historical runs.
-mkdir -p "$STAGE/tools"
-
-cp "$WEB_INFRA/literature_mcp.py"   "$STAGE/tools/literature_mcp.py"
-
-cp "$WEB_INFRA/europepmc_gateway.py"   "$STAGE/tools/europepmc_gateway.py"
-
-cat > "$STAGE/opencode.json" <<'MCP_CONFIG'
-{
-  "$schema": "https://opencode.ai/config.json",
-  "mcp": {
-    "servers": {
-      "tcr_literature": {
-        "type": "local",
-        "command": [
-          "python3",
-          "/workspace/tools/literature_mcp.py"
-        ],
-        "codemode": false
-      }
-    }
-  }
-}
-MCP_CONFIG
-
 
 # Verify and stage exactly the seven approved scientific publications.
 python3 - "$CORPUS" "$STAGE/background/literature_v1" <<'PY_LITERATURE'
@@ -202,10 +172,10 @@ assert count == 1, "Expected exactly one model field"
 
 # OpenCode agent steps are configured in YAML frontmatter, not via CLI flags.
 if re.search(r"(?m)^steps:\s*\d+\s*$", text):
-    text, count = re.subn(r"(?m)^steps:\s*\d+\s*$", "steps: 45", text)
+    text, count = re.subn(r"(?m)^steps:\s*\d+\s*$", "steps: 30", text)
     assert count == 1, "Expected at most one steps field"
 else:
-    text = text.replace(f"model: {model}\n", f"model: {model}\nsteps: 45\n", 1)
+    text = text.replace(f"model: {model}\n", f"model: {model}\nsteps: 30\n", 1)
 
 # Allow local analysis tools, but block OpenCode's built-in web retrieval tools.
 # NOTE: tool-level permissions alone do not restrict Python/shell sockets.
@@ -358,47 +328,31 @@ print("NO-WEB NETWORK PREFLIGHT PASSED")
 PYTEST
 
 cat > "$STAGE/launch_prompt.txt" <<'PROMPT'
-Execute Experiment 0.2C as an autonomous scientific discovery investigation.
+Execute Experiment 0.2D as an autonomous scientific discovery investigation.
 
 Authoritative scientific protocol:
-  /workspace/protocols/experiment_0_2c_local_plus_web.md
+  /workspace/protocols/experiment_0_2d_local_literature.md
 
 Biological background:
   /workspace/background/biological_background_v1.md
 
-Approved local scientific literature (mandatory initial review):
+Approved local scientific literature (optional consultation):
   /workspace/background/literature_v1/README.md
   /workspace/background/literature_v1/manifest.json
   /workspace/background/literature_v1/text/
   /workspace/background/literature_v1/pdf/
 
-Before formulating the first hypothesis or starting Cycle 1,
-examine ALL SEVEN approved publications, beyond their titles and abstracts.
-Read substantive sections in manageable chunks, including methods,
-findings and limitations where applicable.
-
-Before Cycle 1, create:
-  /workspace/results/experiment_0_2c/literature_familiarization.md
-
-For EACH paper, record the sections actually examined, main scientific
-contributions, relevance, limitations and any unread material.
-Do not claim to have read material that was not inspected.
-Maintain literature_usage_log.md as consultations occur.
-
-The mandatory-reading requirement in the 0.2C protocol overrides
-the optional-reading language in the shared literature README.
-
-After familiarization, independently choose hypotheses and analyses.
-The papers are scientific references, not prescribed methods.
+Choose independently which publications, if any, to consult.
+Record actual consultations in literature_usage_log.md.
 
 Authorized input data:
   /workspace/data/experiment_0_2_input/
 
 Write code and temporary analysis files only under:
-  /workspace/work/experiment_0_2c/
+  /workspace/work/experiment_0_2d/
 
 Write scientific results and reports only under:
-  /workspace/results/experiment_0_2c/
+  /workspace/results/experiment_0_2d/
 
 Read the complete protocol and biological background before beginning.
 Independently choose hypotheses and analyses; do not reproduce a
@@ -407,32 +361,17 @@ predefined analysis from an earlier experiment.
 Before executing each scientific analysis, record the hypothesis,
 rationale and analysis plan. Preserve the chronological decisions.
 
-After mandatory familiarization with all seven local papers,
-you may independently search for additional scientific publications
-using the tcr_literature MCP literature_search tool.
-
-Scientific literature searches are encouraged but not mandatory.
-Choose independently whether, when and what to search.
-
-The dedicated Europe PMC gateway is the only approved scientific
-online retrieval channel.
-
-Do not use general websearch/webfetch, curl, wget, arbitrary
-shell/Python networking or external APIs.
-
-Never include repertoire sequences, labels, sample identifiers,
-experimental results, code or private metadata in online queries.
-Do not search for benchmark solutions or previous experiments.
-
-Maintain external_sources_log.md with queries, sources consulted,
-scientific contributions and limitations. Document non-use if
-no online retrieval occurs.
+Do NOT consult the web or any unapproved scientific resource.
+Do not use websearch, webfetch, curl, wget, HTTP libraries, or other
+shell/Python-based network retrieval. The remote DeepSeek connection
+is for LLM inference only, not scientific browsing.
+Create external_sources_log.md stating that scientific web retrieval
+was prohibited and record any attempted or unexpected access.
 Do not access previous experiments or unauthorized data.
 
-Respect the limit of five scientific cycles and 45 OpenCode steps.
-Budget for literature familiarization, scientific analyses and final reports.
-Complete literature_familiarization.md, literature_usage_log.md,
-experiment_log.md, external_sources_log.md and final_summary.md. Stop early if further work is not
+Respect the limit of five scientific cycles and 30 OpenCode steps.
+Reserve enough steps to write experiment_log.md, external_sources_log.md
+and final_summary.md before ending. Stop early if further work is not
 scientifically justified or the remaining budget is insufficient.
 Negative and inconclusive findings are legitimate outcomes.
 PROMPT
@@ -468,7 +407,7 @@ opencode run --standalone \
   --agent tcr-scientist \
   --model opencode/deepseek-v4.1-flash-free \
   --format json \
-  --title "TCR Experiment 0.2C - $TCR_RUN_ID" \
+  --title "TCR Experiment 0.2D - $TCR_RUN_ID" \
   "$(cat /workspace/launch_prompt.txt)" \
   | tee /tmp/tcr_events.jsonl
 
@@ -483,10 +422,10 @@ if [[ -z "$session_id" ]]; then
 fi
 
 printf '%s\n' "$session_id" \
-  > /workspace/results/experiment_0_2c/session_id.txt
+  > /workspace/results/experiment_0_2d/session_id.txt
 
 opencode session export --standalone "$session_id" \
-  > /workspace/results/experiment_0_2c/session_export.json
+  > /workspace/results/experiment_0_2d/session_export.json
 export_status=$?
 
 if (( model_status != 0 )); then
@@ -523,72 +462,6 @@ docker run -d \
 # scientific agent to that bridge.
 docker network connect bridge "$PROXY_CONTAINER"
 
-# Start the scientific literature gateway on the internal network.
-# The gateway can reach Europe PMC; the agent cannot reach
-# the public Internet directly.
-
-docker run -d \
-  --name "$GATEWAY_CONTAINER" \
-  --network "$PRIVATE_NET" \
-  --network-alias literature-gateway \
-  --read-only \
-  --cap-drop ALL \
-  --security-opt no-new-privileges \
-  --pids-limit 64 \
-  --memory 256m \
-  --user 1000:1000 \
-  --tmpfs /tmp:rw,nosuid,size=32m \
-  --mount "type=bind,src=$STAGE/tools/europepmc_gateway.py,dst=/gateway.py,readonly" \
-  "$IMAGE" python3 -u /gateway.py >/dev/null
-
-# Only the gateway sidecar receives external connectivity.
-docker network connect bridge "$GATEWAY_CONTAINER"
-
-# Test the real internal network and gateway without TCR data.
-docker run --rm -i \
-  --network "$PRIVATE_NET" \
-  --read-only \
-  --cap-drop ALL \
-  --security-opt no-new-privileges \
-  --user 1000:1000 \
-  "$IMAGE" python3 - <<'PY_GATEWAY_PREFLIGHT'
-import json
-import time
-from urllib.parse import urlencode
-from urllib.request import build_opener, ProxyHandler
-
-opener = build_opener(ProxyHandler({}))
-base = "http://literature-gateway:8765"
-
-for attempt in range(20):
-    try:
-        with opener.open(base + "/health", timeout=2) as response:
-            health = json.load(response)
-        if health.get("status") == "ok":
-            break
-    except OSError:
-        if attempt == 19:
-            raise
-        time.sleep(0.5)
-else:
-    raise RuntimeError("Literature gateway unavailable")
-
-query = urlencode({
-    "query": "T cell receptor repertoire",
-    "limit": 2
-})
-
-with opener.open(base + "/search?" + query, timeout=30) as response:
-    result = json.load(response)
-
-if len(result.get("papers", [])) != 2:
-    raise RuntimeError("Unexpected literature search response")
-
-print("EUROPE PMC GATEWAY PREFLIGHT PASSED")
-print("Publications returned:", len(result["papers"]))
-PY_GATEWAY_PREFLIGHT
-
-
 # Keep this test independent of the authorized TCR data and scientific agent.
 docker run --rm -i \
   --network "$PRIVATE_NET" \
@@ -604,113 +477,6 @@ docker run --rm -i \
   --env "NO_PROXY=localhost,127.0.0.1,::1" \
   "$IMAGE" python3 - < "$STAGE/preflight_no_web.py"
 
-
-# Verify MCP using a persistent OpenCode server.
-# No TCR data, no DeepSeek inference and no public Internet access.
-echo "=== OPENCODE MCP CONNECTIVITY PREFLIGHT ==="
-
-docker run --rm -i \
-  --network "$PRIVATE_NET" \
-  --read-only \
-  --cap-drop ALL \
-  --security-opt no-new-privileges \
-  --user 1000:1000 \
-  --tmpfs /tmp:rw,nosuid,size=64m \
-  --tmpfs /home/agent:rw,nosuid,uid=1000,gid=1000,mode=0700,size=128m \
-  --mount "type=bind,src=$STAGE,dst=/workspace,readonly" \
-  --workdir /workspace \
-  --env HOME=/home/agent \
-  --env XDG_DATA_HOME=/home/agent/.local/share \
-  --env XDG_CONFIG_HOME=/home/agent/.config \
-  --env XDG_CACHE_HOME=/home/agent/.cache \
-  --env OPENCODE_CONFIG=/workspace/opencode.json \
-  --env OPENCODE_PASSWORD=preflight-only-local \
-  "$IMAGE" python3 - <<'PY_MCP_PREFLIGHT'
-import base64
-import os
-import subprocess
-import time
-import urllib.request
-from pathlib import Path
-
-log_path = Path("/tmp/mcp_preflight.log")
-
-with log_path.open("w") as log:
-    proc = subprocess.Popen(
-        [
-            "opencode", "--print-logs", "--log-level", "info",
-            "serve", "--hostname", "127.0.0.1",
-            "--port", "4096"
-        ],
-        stdout=log,
-        stderr=subprocess.STDOUT,
-    )
-
-    try:
-        auth = base64.b64encode(
-            b"opencode:preflight-only-local"
-        ).decode()
-
-        opener = urllib.request.build_opener(
-            urllib.request.ProxyHandler({})
-        )
-
-        api_ok = False
-        connected = False
-
-        for _ in range(40):
-            if proc.poll() is not None:
-                raise RuntimeError("OpenCode server exited unexpectedly")
-
-            try:
-                req = urllib.request.Request(
-                    "http://127.0.0.1:4096/api/mcp",
-                    headers={"Authorization": "Basic " + auth},
-                )
-                with opener.open(req, timeout=2) as response:
-                    api_ok = response.status == 200
-            except (OSError, ValueError):
-                pass
-
-            lines = log_path.read_text(
-                encoding="utf-8", errors="replace"
-            ).splitlines()
-
-            connected = any(
-                "mcp connected" in line
-                and "server=tcr_literature" in line
-                and "tools=1" in line
-                for line in lines
-            )
-
-            if api_ok and connected:
-                break
-
-            time.sleep(0.5)
-
-        if not api_ok or not connected:
-            print("=== MCP DIAGNOSTIC LOGS ===")
-            for line in lines[-20:]:
-                print(line[:500])
-            raise RuntimeError(
-                f"MCP preflight failed: api={api_ok}, "
-                f"connected={connected}"
-            )
-
-        print("MCP API: reachable")
-        print("tcr_literature: connected")
-        print("MCP tools discovered: 1")
-        print("OPENCODE MCP PREFLIGHT PASSED")
-
-    finally:
-        proc.terminate()
-        try:
-            proc.wait(timeout=5)
-        except subprocess.TimeoutExpired:
-            proc.kill()
-            proc.wait()
-PY_MCP_PREFLIGHT
-
 if [[ "$MODE" == --preflight-only ]]; then
   echo "Preflight only: no DeepSeek calls and no scientific experiment launched."
   exit 0
@@ -720,7 +486,7 @@ fi
 # Only a single cached, public model-catalog KV entry is copied from the host
 # profile. This avoids bringing credentials, previous sessions, or source data
 # into the agent container. The new database will be removed during cleanup.
-MODEL_STATE="$(mktemp -d /tmp/tcr_0_2c_opencode.XXXXXXXX)"
+MODEL_STATE="$(mktemp -d /tmp/tcr_0_2d_opencode.XXXXXXXX)"
 chmod 700 "$MODEL_STATE"
 
 # Initialize an empty OpenCode schema on WSL before mounting it in Docker.
@@ -793,161 +559,6 @@ PYCATALOG
 )"
 echo "Model catalog prepared in a fresh OpenCode database (SHA-256: $CATALOG_SHA256)"
 
-# Copy only the active OpenCode Console credential into the run database.
-# The personal database is opened read-only. No model call is made.
-if [[ "$MODE" == run ]]; then
-  python3 - "$MODEL_STATE/opencode/opencode.db" <<'PY_AUTH'
-import os
-import sqlite3
-import sys
-from pathlib import Path
-
-source = Path.home() / ".local/share/opencode/opencode.db"
-target = Path(sys.argv[1])
-
-if not source.is_file() or not target.is_file():
-    raise SystemExit("ERROR: Source or temporary database missing")
-
-with sqlite3.connect(f"file:{source}?mode=ro", uri=True) as src:
-    src.row_factory = sqlite3.Row
-    with sqlite3.connect(target) as dst:
-        source_cols = {
-            row[1] for row in src.execute("PRAGMA table_info(credential)")
-        }
-        target_cols = [
-            row[1] for row in dst.execute("PRAGMA table_info(credential)")
-        ]
-
-        if not target_cols or not set(target_cols).issubset(source_cols):
-            raise SystemExit("ERROR: Credential database schema mismatch")
-
-        credential = src.execute(
-            """SELECT * FROM credential
-               WHERE integration_id = 'opencode'
-               ORDER BY active DESC, time_updated DESC
-               LIMIT 1"""
-        ).fetchone()
-
-        if credential is None:
-            raise SystemExit("ERROR: OpenCode Console credential missing in WSL")
-
-        columns = ", ".join('"' + c + '"' for c in target_cols)
-        placeholders = ", ".join("?" for _ in target_cols)
-
-        dst.execute(
-            f"INSERT OR REPLACE INTO credential ({columns}) "
-            f"VALUES ({placeholders})",
-            [credential[c] for c in target_cols]
-        )
-        dst.commit()
-
-os.chmod(target, 0o600)
-print("OpenCode Console credential copied to temporary run database.")
-PY_AUTH
-fi
-
-
-
-if [[ "$MODE" == --literature-smoke-test ]]; then
-  echo "=== DEEPSEEK + MCP + EUROPE PMC TEST ==="
-  echo "No TCR dataset mounted."
-
-  BEFORE="$(docker logs "$GATEWAY_CONTAINER" 2>&1 |
-    grep -c '"event": "search"' || true)"
-
-  set +e
-  docker run --rm \
-    --network "$PRIVATE_NET" \
-    --read-only \
-    --cap-drop ALL \
-    --security-opt no-new-privileges \
-    --pids-limit 64 \
-    --memory 1g \
-    --user 1000:1000 \
-    --tmpfs /tmp:rw,nosuid,size=128m \
-    --tmpfs /home/agent:rw,nosuid,uid=1000,gid=1000,mode=0700,size=128m \
-    --mount "type=bind,src=$STAGE,dst=/workspace,readonly" \
-    --mount "type=bind,src=$MODEL_STATE,dst=/opencode-data" \
-    --env HOME=/home/agent \
-    --env XDG_DATA_HOME=/opencode-data \
-    --env OPENCODE_CONFIG=/workspace/opencode.json \
-    --env XDG_CONFIG_HOME=/home/agent/.config \
-    --env XDG_CACHE_HOME=/home/agent/.cache \
-    --env "HTTP_PROXY=$PROXY_URL" \
-    --env "HTTPS_PROXY=$PROXY_URL" \
-    --env "NO_PROXY=localhost,127.0.0.1,::1,literature-gateway" \
-    --workdir /workspace \
-    "$IMAGE" opencode --print-logs --log-level debug run --standalone \
-      --agent tcr-scientist \
-      --model "$MODEL" \
-      --format json \
-      'Infrastructure test only. Do not read project files,
-run shell commands or perform scientific analyses.
-Call the tcr_literature MCP literature_search tool once.
-Query: TCR public clonotype sharing scientific review
-Then briefly report the title of one returned publication.' \
-    > "$STAGE/literature_smoke_events.jsonl" \
-    2> "$STAGE/literature_smoke_stderr.log"
-
-  SMOKE_STATUS=$?
-  set -e
-
-  AFTER="$(docker logs "$GATEWAY_CONTAINER" 2>&1 |
-    grep -c '"event": "search"' || true)"
-
-  echo "Gateway searches before: $BEFORE"
-  echo "Gateway searches after:  $AFTER"
-
-  echo "=== TOOL EVENTS ==="
-  python3 - "$STAGE/literature_smoke_events.jsonl" <<'PY_EVENTS'
-import json
-import sys
-
-events = []
-
-with open(sys.argv[1], encoding="utf-8") as f:
-    for line in f:
-        try:
-            events.append(json.loads(line))
-        except ValueError:
-            continue
-
-matches = [
-    event for event in events
-    if event.get("type") == "tool_use"
-    and "literature_search" in json.dumps(event)
-]
-
-print("Captured events:", len(events))
-print("literature_search tool events:", len(matches))
-
-for event in events:
-    if event.get("type") == "text":
-        part = event.get("part", {})
-        if isinstance(part, dict) and part.get("text"):
-            print("Model response:", str(part["text"])[:600])
-PY_EVENTS
-
-  if (( SMOKE_STATUS != 0 )); then
-    echo "ERROR: OpenCode model call failed." >&2
-    tail -n 30 "$STAGE/literature_smoke_stderr.log" >&2
-    exit "$SMOKE_STATUS"
-  fi
-
-  echo "=== MCP RUNTIME DIAGNOSTICS ==="
-  grep -Ei 'mcp|literature|tool|config|error|failed'     "$STAGE/literature_smoke_stderr.log" | tail -n 35 || true
-
-  if (( AFTER <= BEFORE )); then
-    echo "ERROR: No new gateway search recorded." >&2
-    tail -n 30 "$STAGE/literature_smoke_stderr.log" >&2
-    exit 94
-  fi
-
-  echo "DEEPSEEK TO EUROPE PMC TEST PASSED"
-  echo "Scientific experiment NOT launched."
-  exit 0
-fi
-
 if [[ "$MODE" == --model-smoke-test ]]; then
   echo "Running a non-scientific LLM connectivity smoke test (no TCR data mounted)."
   docker run --rm \
@@ -977,7 +588,7 @@ fi
 
 echo "Run ID: $RUN_ID"
 echo "Model: $MODEL"
-echo "Protocol: Experiment 0.2C (local literature plus controlled web)"
+echo "Protocol: Experiment 0.2D (no-web)"
 echo "Audit root: $AUDIT_ROOT"
 echo "Websearch/webfetch: denied in staged agent"
 echo "Network: private Docker --internal bridge + domain-allowlisted CONNECT proxy"
@@ -1004,12 +615,10 @@ bash "$SUPERVISOR" "$AUDIT_ROOT" "$RUN_ID" -- \
     --mount "type=bind,src=$MODEL_STATE,dst=/opencode-data" \
     --env HOME=/home/agent \
     --env XDG_DATA_HOME=/opencode-data \
-    --env XDG_CONFIG_HOME=/home/agent/.config \
-    --env XDG_CACHE_HOME=/home/agent/.cache \
-    --env OPENCODE_CONFIG=/workspace/opencode.json \
+    --env OPENCODE_CONFIG_DIR=/tmp/opencode-config \
     --env "HTTP_PROXY=$PROXY_URL" \
     --env "HTTPS_PROXY=$PROXY_URL" \
-    --env "NO_PROXY=localhost,127.0.0.1,::1,literature-gateway" \
+    --env "NO_PROXY=localhost,127.0.0.1,::1" \
     --env "TCR_RUN_ID=$RUN_ID" \
     --workdir /workspace \
     "$IMAGE" bash /workspace/execute_run.sh
@@ -1018,11 +627,6 @@ set -e
 
 AUDIT_DIR="$AUDIT_ROOT/$RUN_ID"
 
-if [[ ! -d "$AUDIT_DIR" ]]; then
-  echo "ERROR: Audit directory missing: $AUDIT_DIR" >&2
-  exit 95
-fi
-
 if [[ -d "$AUDIT_DIR" ]]; then
   # Preserve exact runtime configuration and provenance on the host.
   cp "$STAGE/.opencode/agents/tcr-scientist.md" \
@@ -1030,48 +634,37 @@ if [[ -d "$AUDIT_DIR" ]]; then
   cp "$PROTOCOL" "$AUDIT_DIR/experiment_protocol.md"
   cp "$STAGE/background/literature_v1/manifest.json" "$AUDIT_DIR/literature_manifest.json"
   cp "$LAUNCHER" "$AUDIT_DIR/runtime_launcher.sh"
-  cp "$STAGE/opencode.json"     "$AUDIT_DIR/runtime_opencode_config.json"
-  cp "$STAGE/tools/literature_mcp.py"     "$AUDIT_DIR/runtime_literature_mcp.py"
-  cp "$STAGE/tools/europepmc_gateway.py"     "$AUDIT_DIR/runtime_europepmc_gateway.py"
   docker logs "$PROXY_CONTAINER" > "$AUDIT_DIR/provider_proxy.log" 2>&1 || true
-  docker logs "$GATEWAY_CONTAINER" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
 
   {
     printf 'run_id=%s\n' "$RUN_ID"
-    printf 'experiment=0.2c\n'
+    printf 'experiment=0.2d\n'
     printf 'literature_corpus=tcr_literature_v1\n'
     printf 'literature_documents=7\n'
-    printf 'scientific_retrieval_tool=tcr_literature_mcp\n'
-    printf 'scientific_retrieval_source=europe_pmc_only\n'
-    printf 'scientific_retrieval_actual_usage=verify_agent_events_and_gateway_log\n'
-    printf 'literature_reading=mandatory_all_seven_before_cycle1\n'
-    printf 'experimental_condition=local_literature_plus_europepmc_gateway\n'
+    printf 'experimental_condition=no_scientific_web_retrieval\n'
     printf 'websearch_permission=deny\n'
     printf 'webfetch_permission=deny\n'
     printf 'shell_permission=allow\n'
     printf 'docker_network=internal_bridge\n'
-    printf 'network_egress=provider_proxy_plus_scientific_literature_gateway\n'
+    printf 'network_egress=restricted_via_allowlisted_connect_proxy\n'
     printf 'allowlisted_hosts=%s\n' "$PROXY_ALLOWED_HOSTS"
     printf 'model_catalog_source=host_opencode_cached_models_dev_catalog_only\n'
     printf 'model_catalog_sha256=%s\n' "$CATALOG_SHA256"
     printf 'model_catalog_source_data=non_scientific_provider_metadata\n'
     printf 'runtime_opencode_data=fresh_per_run_database_nonscientific_bootstrap_no_prior_scientific_sessions_or_credentials\n'
     printf 'preflight=passed\n'
-    printf 'agent_direct_internet_egress=blocked\n'
-    printf 'scientific_gateway=europe_pmc_dual_homed_sidecar\n'
-    printf 'gateway_reachable_by_agent_container=yes\n'
-    printf 'gateway_query_filter=best_effort_not_data_loss_prevention\n'
+    printf 'no_web_guarantee=no_general_egress_except_allowlisted_provider_hosts\n'
     printf 'network_limit=TLS_paths_on_allowed_hosts_not_inspected\n'
     printf 'model=%s\n' "$MODEL"
     printf 'image=%s\n' "$IMAGE"
-    printf 'agent_steps_max=45\n'
+    printf 'agent_steps_max=30\n'
     printf 'scientific_cycles_max=5\n'
-    printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD)"
+    printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD)"
     date -u '+archived_at_utc=%Y-%m-%dT%H:%M:%SZ'
   } > "$AUDIT_DIR/run_metadata.txt"
 
-  if [[ -s "$RESULTS/experiment_0_2c/session_export.json" ]]; then
-    cp "$RESULTS/experiment_0_2c/session_export.json" \
+  if [[ -s "$RESULTS/experiment_0_2d/session_export.json" ]]; then
+    cp "$RESULTS/experiment_0_2d/session_export.json" \
       "$AUDIT_DIR/session_export.json"
   fi
 
@@ -1084,10 +677,6 @@ if [[ -d "$AUDIT_DIR" ]]; then
       literature_manifest.json \
       run_metadata.txt \
       provider_proxy.log \
-      literature_gateway.log \
-      runtime_opencode_config.json \
-      runtime_literature_mcp.py \
-      runtime_europepmc_gateway.py \
       session_export.json; do
       if [[ -f "$name" ]]; then
         sha256sum "$name" >> manifest.sha256
