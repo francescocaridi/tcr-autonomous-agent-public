@@ -31,7 +31,7 @@ cleanup() {
 }
 trap cleanup EXIT
 
-for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" "$ROOT/opencode.json" \
+for file in "$PROXY_SOURCE" "$SUPERVISOR" "$STAGER" "$ROOT/../../framework/config/opencode.json" \
   "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt"; do
   [[ -f "$file" ]] || { echo "Missing prerequisite: $file" >&2; exit 1; }
 done

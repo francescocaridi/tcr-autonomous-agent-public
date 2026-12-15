@@ -19,7 +19,7 @@ mkdir -p \
   "$STAGE/results/biology" \
   "$STAGE/results/statistics"
 
-cp "$ROOT/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
 
 for name in \
   tcr-ma-coordinator \

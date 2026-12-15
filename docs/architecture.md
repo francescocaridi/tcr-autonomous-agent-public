@@ -252,11 +252,11 @@ All paths below are relative to the repository root.
 | File or directory | Purpose |
 |---|---|
 | `prompts/roles/` | Scientific role definitions |
-| `experiment_v0_1/multiagent_v0/infra/prepare_claude_runtime.py` | Claude configuration adapter |
-| `experiment_v0_1/multiagent_v0/infra/claude_runtime_settings.json` | Runtime permission and sandbox configuration |
-| `experiment_v0_1/multiagent_v0/infra/stage_scientific_pilot.sh` | Experiment preparation |
-| `experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh` | Main scientific launcher |
-| `experiment_v0_1/multiagent_v0/infra/ds8_checkpoint.py` | Checkpoint creation and restoration |
+| `framework/runtime/prepare_claude_runtime.py` | Claude configuration adapter |
+| `framework/config/claude_runtime_settings.json` | Runtime permission and sandbox configuration |
+| `framework/runtime/stage_scientific_pilot.sh` | Experiment preparation |
+| `framework/runtime/run_scientific_pilot.sh` | Main scientific launcher |
+| `framework/checkpoint/ds8_checkpoint.py` | Checkpoint creation and restoration |
 | `protocols/multi_agent/multiagent_pilot_v4_ds8_kmer_guided.md` | Final scientific protocol |
 | `prompts/investigations/scientific_pilot_prompt_v4_ds8_kmer_guided.txt` | Final investigation prompt |
 

@@ -133,7 +133,10 @@ independent validation cohort.
 |---|---|
 | [prompts/](prompts/README.md) | Agent roles and investigation prompts |
 | [protocols/](protocols/README.md) | Versioned scientific protocols |
-| [experiment_v0_1/](experiment_v0_1/) | Runtime implementation and infrastructure |
+| [framework/](framework/) | Active multi-agent framework and shared infrastructure |
+| [background/](background/) | Biological background and scientific literature |
+| [environment/](environment/) | Runtime environment definitions |
+| [experiment_v0_1/](experiment_v0_1/) | Legacy launchers pending relocation |
 | [scientific_results/](scientific_results/README.md) | Historical scientific investigation archive |
 | [researcher_only/](researcher_only/) | Researcher-side evaluation and audit documents |
 | [docs/](docs/) | Technical and scientific documentation |
@@ -142,8 +145,8 @@ independent validation cohort.
 The prompt and protocol source files have been reorganized
 without altering their original contents.
 
-The runtime implementation currently retains its historical
-directory names. The original Special Course repository
+The active framework is located under `framework/`.
+Legacy launchers are retained separately. The original Special Course repository
 snapshot is preserved by the Git tag `special-course-final`.
 
 ## Final framework configuration
@@ -157,11 +160,11 @@ Key source files:
 - [Final scientific protocol](protocols/multi_agent/multiagent_pilot_v4_ds8_kmer_guided.md)
 - [Final investigation prompt](prompts/investigations/scientific_pilot_prompt_v4_ds8_kmer_guided.txt)
 - [Agent role definitions](prompts/roles/)
-- [Claude runtime adapter](experiment_v0_1/multiagent_v0/infra/prepare_claude_runtime.py)
-- [Runtime settings](experiment_v0_1/multiagent_v0/infra/claude_runtime_settings.json)
-- [Main scientific launcher](experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh)
-- [Scientific staging](experiment_v0_1/multiagent_v0/infra/stage_scientific_pilot.sh)
-- [Checkpoint implementation](experiment_v0_1/multiagent_v0/infra/ds8_checkpoint.py)
+- [Claude runtime adapter](framework/runtime/prepare_claude_runtime.py)
+- [Runtime settings](framework/config/claude_runtime_settings.json)
+- [Main scientific launcher](framework/runtime/run_scientific_pilot.sh)
+- [Scientific staging](framework/runtime/stage_scientific_pilot.sh)
+- [Checkpoint implementation](framework/checkpoint/ds8_checkpoint.py)
 
 Final experimental framework commit: `4e7b64d`.
 
@@ -177,7 +180,7 @@ the exact attribution has not been fully reconciled.
 The final launcher is:
 
 ```bash
-experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh
+framework/runtime/run_scientific_pilot.sh
 ```
 
 Supported execution modes:
@@ -260,3 +263,18 @@ scientific reports, reviewer reports and numerical results.
 
 - Final Special Course presentation: [PDF](presentation/final_presentation.pdf) | [PowerPoint](presentation/final_presentation.pptx)
 - Extended presentation with additional details on the HLA investigation: [PDF](presentation/final_presentation_hla_extended.pdf) | [PowerPoint](presentation/final_presentation_hla_extended.pptx)
+
+
+## Run storage
+
+Set `TCR_RUN_ROOT` to configure the directory containing
+`work/runs/` and `results/runs/`.
+
+For compatibility with existing local investigations, the
+default remains `experiment_v0_1/multiagent_v0/`.
+
+This setting changes storage paths, not the scientific
+workspace paths visible to the agents.
+
+Historical DS8 checkpoints remain subject to the original
+framework-commit and dataset-integrity checks.

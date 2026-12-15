@@ -3,7 +3,7 @@ set -euo pipefail
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 ROOT="$(cd "$HERE/.." && pwd)"
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"
+REPO_ROOT="$(cd "$HERE/../.." && pwd)"
 STAGE="${1:?Provide an empty staging directory}"
 
 VERSION="${2:-v0}"
@@ -16,8 +16,8 @@ case "$VERSION" in
     ;;
 esac
 
-PROTOCOL="$ROOT/../../protocols/multi_agent/multiagent_pilot_${VERSION}.md"
-BACKGROUND="$EXP_ROOT/../background/biological_background_v1.md"
+PROTOCOL="$REPO_ROOT/protocols/multi_agent/multiagent_pilot_${VERSION}.md"
+BACKGROUND="$REPO_ROOT/background/biological_background_v1.md"
 
 # Require the verified scientific data contract.
 grep -q '^## Verified pilot data contract' "$PROTOCOL" || {
@@ -37,7 +37,7 @@ mkdir -p \
   "$STAGE/background" \
   "$STAGE/tools"
 
-cp "$ROOT/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT/config/opencode.json" "$STAGE/opencode.json"
 cp "$PROTOCOL" "$STAGE/protocols/"
 if [[ "$VERSION" != v3_ds8 && "$VERSION" != v4_ds8 && "$VERSION" != v4_ds8_kmer_guided ]]; then
   cp "$BACKGROUND" "$STAGE/background/"
@@ -45,7 +45,7 @@ fi
 
 # V2/V3 offline scientific literature. Staged read-only in Bubblewrap.
 if [[ "$VERSION" == v2 || "$VERSION" == v3 || "$VERSION" == v3_ds8 || "$VERSION" == v4_ds8 || "$VERSION" == v4_ds8_kmer_guided ]]; then
-  LIT_SOURCE="$EXP_ROOT/../background/literature_v1/text"
+  LIT_SOURCE="$REPO_ROOT/background/literature_v1/text"
   LIT_STAGE="$STAGE/background/literature"
   mkdir -p "$LIT_STAGE"
 
@@ -54,13 +54,13 @@ if [[ "$VERSION" == v2 || "$VERSION" == v3 || "$VERSION" == v3_ds8 || "$VERSION"
   cp "$LIT_SOURCE/NeurIPS-2020-modern-hopfield-networks-and-attention-for-immune-repertoire-classification-Paper.txt" "$LIT_STAGE/"
 fi
 
-cp "$ROOT"/../../prompts/roles/tcr-ma-*.md \
+cp "$REPO_ROOT"/prompts/roles/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
 
-cp "$EXP_ROOT/../framework/tools/literature/literature_mcp.py" \
+cp "$REPO_ROOT/framework/tools/literature/literature_mcp.py" \
    "$STAGE/tools/literature_mcp.py"
 
-cp "$EXP_ROOT/../framework/tools/literature/europepmc_gateway.py" \
+cp "$REPO_ROOT/framework/tools/literature/europepmc_gateway.py" \
    "$STAGE/tools/europepmc_gateway.py"
 
 python3 - "$STAGE" "$VERSION" <<'PY'

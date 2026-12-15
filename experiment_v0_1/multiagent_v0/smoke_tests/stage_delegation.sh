@@ -11,7 +11,7 @@ fi
 
 mkdir -p "$STAGE/.opencode/agents"
 
-cp "$ROOT/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
 cp "$ROOT"/../../prompts/roles/tcr-ma-*.md \
    "$STAGE/.opencode/agents/"
 cp "$ROOT/../../prompts/smoke_tests/delegation_prompt.txt" \

@@ -23,7 +23,7 @@ roles = {
 agents = {}
 
 def load(role):
-    path = root.parent.parent / "prompts/roles" / f"tcr-ma-{role}.md"
+    path = root.parent / "prompts/roles" / f"tcr-ma-{role}.md"
     text = path.read_text()
     if not text.startswith("---\n") or "\n---\n" not in text:
         raise RuntimeError(f"Invalid agent source: {role}")

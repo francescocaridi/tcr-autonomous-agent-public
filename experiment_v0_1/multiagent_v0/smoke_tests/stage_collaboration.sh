@@ -11,7 +11,7 @@ bash "$HERE/stage_delegation.sh" "$STAGE"
 
 mkdir -p "$STAGE/tools" "$STAGE/background"
 
-cp "$ROOT/opencode.json" "$STAGE/opencode.json"
+cp "$ROOT/../../framework/config/opencode.json" "$STAGE/opencode.json"
 
 cp "$HERE/../../../prompts/smoke_tests/collaboration_prompt.txt" \
    "$STAGE/collaboration_prompt.txt"

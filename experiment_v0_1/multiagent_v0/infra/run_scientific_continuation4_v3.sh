@@ -31,7 +31,7 @@ fi
 EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
 PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
 SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
-STAGER="$HERE/stage_scientific_pilot.sh"
+STAGER="$HERE/../../../framework/runtime/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3 ]]; then
   INPUT="$EXP_ROOT/data/experiment_0_2_input"
   DATA_MOUNT="/workspace/data/benchmark_100"
@@ -663,8 +663,8 @@ echo "Claude MCP bridge: configured"
   exit 1
 }
 
-python3 "$HERE/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
-cp "$HERE/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+python3 "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
+cp "$HERE/../../../framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
 
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
@@ -735,7 +735,7 @@ cp "$STAGE/opencode.json" "$AUDIT_DIR/runtime_opencode_config.json"
 cp "$STAGE/claude_runtime/agents.json" "$AUDIT_DIR/runtime_claude_agents.json"
 cp "$STAGE/claude_runtime_settings.json" "$AUDIT_DIR/runtime_claude_settings.json"
 cp "$STAGE/claude_mcp.json" "$AUDIT_DIR/runtime_claude_mcp.json"
-cp "$HERE/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
+cp "$HERE/../../../framework/runtime/prepare_claude_runtime.py" "$AUDIT_DIR/runtime_claude_adapter.py"
 cp "$STAGE/scientific_pilot_prompt.txt" "$AUDIT_DIR/scientific_pilot_prompt.txt"
 cp "$STAGE/protocols/multiagent_pilot_${PILOT_VERSION}.md" "$AUDIT_DIR/experiment_protocol.md"
 cp "$STAGE"/.opencode/agents/tcr-ma-*.md "$AUDIT_DIR/"

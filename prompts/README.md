@@ -43,8 +43,8 @@ The source definitions retain their original OpenCode format.
 The Claude runtime adapter converts these definitions and adds
 version-specific instructions.
 
-See the [runtime adapter](../experiment_v0_1/multiagent_v0/infra/prepare_claude_runtime.py)
-and [scientific launcher](../experiment_v0_1/multiagent_v0/infra/run_scientific_pilot.sh).
+See the [runtime adapter](../framework/runtime/prepare_claude_runtime.py)
+and [scientific launcher](../framework/runtime/run_scientific_pilot.sh).
 
 Some continuation instructions are generated or appended by
 the launcher. Consequently, these source files do not

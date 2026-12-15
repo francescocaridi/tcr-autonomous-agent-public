@@ -43,23 +43,24 @@ case "$PILOT_VERSION" in
 esac
 
 HERE="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"    # multiagent_v0/infra
-ROOT="$(cd "$HERE/.." && pwd)"                         # multiagent_v0
-PROTOCOL_SOURCE="$ROOT/../../protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
+REPO_ROOT="$(cd "$HERE/../.." && pwd)"
+ROOT="$(realpath -m -- "${TCR_RUN_ROOT:-$REPO_ROOT/experiment_v0_1/multiagent_v0}")"
+PROTOCOL_SOURCE="$REPO_ROOT/protocols/multi_agent/multiagent_pilot_${PILOT_VERSION}.md"
 if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_${PILOT_VERSION}.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_${PILOT_VERSION}.txt"
 elif [[ "$PILOT_VERSION" == v3 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v3.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v3.txt"
 elif [[ "$PILOT_VERSION" == v2 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v2.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v2.txt"
 elif [[ "$PILOT_VERSION" == v1 ]]; then
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt_v1.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt_v1.txt"
 else
-  PROMPT_SOURCE="$ROOT/../../prompts/investigations/scientific_pilot_prompt.txt"
+  PROMPT_SOURCE="$REPO_ROOT/prompts/investigations/scientific_pilot_prompt.txt"
 fi
 
-EXP_ROOT="$(cd "$ROOT/.." && pwd)"                     # experiment_v0_1
-PROXY_SOURCE="$HERE/../../../framework/tools/provider_proxy.py"
-SUPERVISOR="$EXP_ROOT/../framework/audit/audit_supervisor.sh"
+EXP_ROOT="$REPO_ROOT/experiment_v0_1"
+PROXY_SOURCE="$REPO_ROOT/framework/tools/provider_proxy.py"
+SUPERVISOR="$REPO_ROOT/framework/audit/audit_supervisor.sh"
 STAGER="$HERE/stage_scientific_pilot.sh"
 if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
   INPUT="${TCR_DS8_INPUT:?Set TCR_DS8_INPUT to the original Dataset 8 directory}"
@@ -380,7 +381,7 @@ fi
 # Explicit --run requested. Persist scientific outputs even if inference fails.
 
 if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
-  REPO="$(git -C "$ROOT" rev-parse --show-toplevel)"
+  REPO="$(git -C "$REPO_ROOT" rev-parse --show-toplevel)"
 
   if ! git -C "$REPO" diff --quiet ||
      ! git -C "$REPO" diff --cached --quiet; then
@@ -388,12 +389,12 @@ if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSIO
     exit 1
   fi
 
-  git -C "$HERE" ls-files --error-unmatch ds8_checkpoint.py >/dev/null
+  git -C "$REPO_ROOT" ls-files --error-unmatch framework/checkpoint/ds8_checkpoint.py >/dev/null
 
-  DS8_COMMIT="$(git -C "$ROOT" rev-parse HEAD)"
+  DS8_COMMIT="$(git -C "$REPO_ROOT" rev-parse HEAD)"
 
   if [[ -n "$RESUME_PARENT" ]]; then
-    python3 "$HERE/ds8_checkpoint.py" restore \
+    python3 "$REPO_ROOT/framework/checkpoint/ds8_checkpoint.py" restore \
       --root "$ROOT" \
       --audit "$AUDIT_ROOT" \
       --version "$PILOT_VERSION" \
@@ -604,7 +605,7 @@ echo "Claude MCP bridge: configured"
 }
 
 python3 "$HERE/prepare_claude_runtime.py" "$STAGE/claude_runtime" "$PILOT_VERSION"
-cp "$HERE/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
+cp "$REPO_ROOT/framework/config/claude_runtime_settings.json"    "$STAGE/claude_runtime_settings.json"
 
 printf 'SCIENTIFIC PILOT RUN ID: %s\n' "$RUN_ID"
 printf 'Audit directory: %s/%s\n' "$AUDIT_ROOT" "$RUN_ID"
@@ -702,7 +703,7 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
     printf 'parent_run_id=%s\n' "${RESUME_PARENT:-none}"
     printf 'input_dataset_manifest_sha256=%s\n' "$(sha256sum "$AUDIT_DIR/dataset_input.sha256" | cut -d' ' -f1)"
   fi
-  printf 'git_commit=%s\n' "$(git -C "$ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
+  printf 'git_commit=%s\n' "$(git -C "$REPO_ROOT" rev-parse HEAD 2>/dev/null || echo unknown)"
   printf 'producer_exit_status=%s\n' "$run_status"
   printf 'historical_results_mounted=no\nholdout_mounted=no\n'
 } > "$AUDIT_DIR/experiment_manifest.txt"
@@ -722,14 +723,14 @@ docker logs "$GATEWAY" > "$AUDIT_DIR/literature_gateway.log" 2>&1 || true
 )
 
 if [[ "$PILOT_VERSION" == v3_ds8 || "$PILOT_VERSION" == v4_ds8 || "$PILOT_VERSION" == v4_ds8_kmer_guided ]]; then
-  cp "$HERE/ds8_checkpoint.py" "$AUDIT_DIR/runtime_ds8_checkpoint.py"
+  cp "$REPO_ROOT/framework/checkpoint/ds8_checkpoint.py" "$AUDIT_DIR/runtime_ds8_checkpoint.py"
 
   (
     cd "$AUDIT_DIR"
     sha256sum runtime_ds8_checkpoint.py >> manifest.sha256
   )
 
-  if python3 "$HERE/ds8_checkpoint.py" create \
+  if python3 "$REPO_ROOT/framework/checkpoint/ds8_checkpoint.py" create \
       --root "$ROOT" \
       --audit "$AUDIT_ROOT" \
       --version "$PILOT_VERSION" \
