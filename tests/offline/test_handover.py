@@ -5,12 +5,14 @@ from pathlib import Path
 import subprocess as sp
 import tempfile
 import hashlib
+import json
+import shutil
 import csv
 import sys
 
 REPO = Path(__file__).resolve().parents[2]
 
-BASELINE = "b98a9d68087db76ddc81545c94e0750368479908"
+BASELINE = "70c32b207b9b2fd2de0d93bd7df723ea06eea48c"
 
 VERSIONS = (
     "v0", "v1", "v2", "v3",
@@ -90,6 +92,38 @@ def test_staging(root):
         ["tar", "-xf", "-", "-C", str(original)],
         input=archive
     )
+
+    # Restore the historical literature corpus from local inputs.
+    # Third-party full texts are excluded from public Git history.
+    local_corpus = REPO / "background/literature_v1"
+    old_corpus = original / "experiment_v0_1/background/literature_v1"
+
+    manifest = json.loads(
+        (old_corpus / "manifest.json").read_text()
+    )
+
+    for paper in manifest["papers"]:
+        for kind in ("pdf", "text"):
+            source = local_corpus / paper[kind]
+            target = old_corpus / paper[kind]
+
+            if not source.is_file():
+                raise RuntimeError(
+                    f"Missing local literature: {source}. "
+                    "See background/literature_v1/README.md"
+                )
+
+            digest = hashlib.sha256(source.read_bytes()).hexdigest()
+
+            if digest != paper[f"{kind}_sha256"]:
+                raise RuntimeError(
+                    f"Historical literature hash mismatch: {source}"
+                )
+
+            target.parent.mkdir(parents=True, exist_ok=True)
+            shutil.copy2(source, target)
+
+    print("Historical literature integrity: PASSED")
 
     old_ma = original / "experiment_v0_1/multiagent_v0"
 

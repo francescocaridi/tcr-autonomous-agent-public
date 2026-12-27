@@ -31,3 +31,10 @@ __pycache__/
 !scientific_results/**/outputs/**/*.tsv.gz
 !scientific_results/**/outputs/**/*.csv
 !scientific_results/**/outputs/**/*.csv.gz
+
+
+# Local third-party scientific literature
+/background/literature_v1/pdf/
+/background/literature_v1/text/
+/experiment_v0_1/background/literature_v1/pdf/
+/experiment_v0_1/background/literature_v1/text/

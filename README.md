@@ -308,3 +308,45 @@ workspace paths visible to the agents.
 
 Historical DS8 checkpoints remain subject to the original
 framework-commit and dataset-integrity checks.
+
+## Dataset attribution
+
+The experiments use data from the AIRR-ML-25
+community challenge, including training datasets
+1 and 8.
+
+Kanduri, C. (2026). AIRR-ML-25 Phase-1 datasets
+[Data set]. NIRD RDA.
+https://doi.org/10.11582/2026.x86nnbwt
+
+The official dataset archive identifies its license
+as Creative Commons Attribution 4.0 (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/
+
+Competition source:
+https://www.kaggle.com/competitions/adaptive-immune-profiling-challenge-2025
+
+Challenge protocol:
+https://doi.org/10.6084/m9.figshare.31680751
+
+The archived experimental outputs include analyses,
+selected features and results derived from these data.
+Obtain the original datasets from their official sources.
+
+## Public repository and reproducibility
+
+This public edition preserves the development history
+and original scientific outputs of the Special Course,
+while excluding third-party publications and their
+extracted full texts from Git history.
+
+Historical commit identifiers have therefore changed.
+
+The literature corpus must be obtained locally as
+described in [the corpus documentation](background/literature_v1/README.md).
+
+Original file hashes are retained for reproducibility.
+
+The offline regression checks verify historical staging
+equivalence when the exact original literature inputs
+are supplied.
