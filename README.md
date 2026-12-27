@@ -24,6 +24,13 @@ than predictive performance alone.
 - Period: September-December 2026
 - Dataset source: AIRR-ML-25
 
+The original research idea and project design were
+conceived by Leon Eyrich Jessen (DTU, ImmunomicsLab).
+
+The framework was developed, implemented and
+experimentally evaluated by Francesco Caridi
+under his supervision.
+
 The project investigates whether AI agents can autonomously
 formulate scientific hypotheses, design and execute analyses,
 critically evaluate evidence and identify scientifically
